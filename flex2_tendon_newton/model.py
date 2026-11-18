@@ -35,7 +35,7 @@ def build(args):
         if not self_collision:
             for i in range(len(b.shape_flags)):
                 b.shape_flags[i] &= ~int(newton.ShapeFlags.COLLIDE_SHAPES)
-        cfg = material(kh=args.kh, mu=args.mu, resolution=32)
+        cfg = material(kh=args.kh, mu=args.mu, resolution=getattr(args, 'contact_sdf_resolution', None) or 32)
         pads = []
         if args.contact_geometry=='tacta':
             from tacta_geometry import add_tacta_contacts
@@ -48,7 +48,8 @@ def build(args):
                 pads.append(b.add_shape_capsule(body, radius=.006, half_height=.004,
                     xform=wp.transform(wp.vec3(*center),wp.quat_from_axis_angle(wp.vec3(0,1,0),wp.pi/2)),
                     cfg=cfg, color=(.18,.45,.55), label=f'{finger}_contact_pad'))
-        pose=wp.transform(wp.vec3(.045,.025,.315),wp.quat_identity())
+        center=getattr(args,'object_center_m',(.045,.025,.315))
+        pose=wp.transform(wp.vec3(*center),wp.quat_identity())
         if args.object == 'free':
             object_id=b.add_body(xform=pose,mass=.03,inertia=wp.mat33(np.eye(3)*(.4*.03*.04**2)),lock_inertia=True,label='sphere')
         else:

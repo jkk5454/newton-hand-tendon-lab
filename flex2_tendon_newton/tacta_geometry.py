@@ -49,7 +49,8 @@ def skin(points,normals,thickness=.0015):
 def add_tacta_contacts(builder,bodies,args):
     root=DEMO_ASSETS/'tactile'
     mapping=yaml.safe_load((root/'module_binding_template.yaml').read_text())
-    cfg=material(args.kh,args.mu,resolution=64)
+    resolution=getattr(args,'contact_sdf_resolution',None) or 64
+    cfg=material(args.kh,args.mu,resolution=resolution)
     cfg.sdf_max_resolution=None
     cfg.sdf_narrow_band_range=(-.1,.1)
     pads=[];body_ids=[];labels=[]
@@ -59,7 +60,7 @@ def add_tacta_contacts(builder,bodies,args):
         vertices,faces=skin(points,normals)
         body=bodies[spec['parent_link']]
         mesh=newton.Mesh(vertices=vertices,indices=faces.flatten())
-        mesh.build_sdf(max_resolution=64,narrow_band_range=(-.005,.005),margin=.0005,
+        mesh.build_sdf(max_resolution=resolution,narrow_band_range=(-.005,.005),margin=.0005,
                        cache_dir=str(ROOT/'.runtime/sdf_cache'))
         pads.append(builder.add_shape_mesh(body,mesh=mesh,
             cfg=cfg,color=(.3,.48,.55),label=f'Tacta_{name}'))

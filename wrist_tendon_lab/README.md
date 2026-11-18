@@ -34,3 +34,70 @@ bash run.sh --solver xpbd --drive native --wrist-sweep --viewer --seconds 0
 数值报告（`outputs/validation.json`） · 长度、包角、力臂及被动指节曲线（`outputs/wrist_coupling.png`） · Shadow Hand OVRTX 视频（`outputs/shadow_wrist_sweep.mp4`） · Flex2 OVRTX 视频（`outputs/flex2_wrist_sweep.mp4`）
 
 在工作区运行 `bash wrist_tendon_lab/verify.sh` 可重跑这些数值对照并生成曲线。以上腕指耦合基线和视频使用关闭自碰撞的配置。
+
+## Flex2 腱驱原理演示
+
+从仓库根目录依次运行以下命令。捕获脚本复用当前 Flex2 的 `Simulation`，将 Newton 刚体位姿和原生腱路径交给 OVStage 和 OVRTX。画面上的数值、曲线与关键点来自同一帧仿真采样。合成默认使用 Noto Sans CJK，也可指定 `--font` 与 `--bold-font`。视频输出到 `wrist_tendon_lab/outputs/tendon_principle/`。
+
+```bash
+for scene in actuation sweep contact; do
+  .venv/bin/python wrist_tendon_lab/capture_principle.py "$scene" || exit
+done
+.venv/bin/python wrist_tendon_lab/compose_principle.py
+```
+
+主动收线片段复用 Flex2 手势按钮的关节目标和平滑切换。锁线摆腕片段固定腱的收线端，只改变两轴腕姿。接触片段使用当前固定球与 Tacta 皮层的 Hydroelastic 接触。演示默认采用 VBD、零重力和手内自碰撞。只录前两段时，为合成脚本加 `--without-contact`。
+
+金线标记食指屈肌腱，其余腱线以青色显示。导向孔合力由孔前、孔后两段的张力矢量相加得到。几何力臂 `−∂L/∂q` 来自一次一轴的腕角扫描，收线端和其余关节在扫描时保持固定。`flex2_tendon_principle_telemetry.json` 保存采样的位移、几何、张力、指节角和接触指标。
+
+## 通用单指机构演示
+
+`single_finger_demo.py` 建立一个固定前臂、单轴手腕和三节可动指骨的独立模型。腕轴使用位置驱动，MCP、PIP、DIP 由两条原生拮抗腱驱动。前臂虚拟收线端沿轴向移动，腕孔和掌孔使用 `PINHOLE`，两者跟随腕掌刚体。每条腱沿指节偏置导向并锚定于末节。
+
+```bash
+.venv/bin/python wrist_tendon_lab/single_finger_demo.py
+```
+
+脚本用 SolverXPBD 录制各 4 秒的主动收线与锁线摆腕，输出 `wrist_tendon_lab/outputs/single_finger_demo.json`。记录了装配状态下的导向点、两侧张力、绕行转折角、瞬时几何力臂及三指节角。导向孔合力按孔两侧的张力方向推算。模型为零重力台架实验，聚焦传动和腕指耦合。
+
+## Shadow Hand 与 Flex2 的参数放大试验
+
+从仓库根目录运行。`tendon_experiments.py` 复用两只手的实际模型。零重力台架关闭手内碰撞以隔离变量，单独的 SDF 试验在固定姿态移动探针。各组参数用于放大可观测差异，供方案比较。重放 Shadow 抓握时，`--history` 指向先前录制的 `cylinder_wrist_5mm/vbd_bowden_on_hydro.json`，下方给出本工作区的路径。
+
+```bash
+for hand in shadow flex2; do
+  for section in native bowden released loaded hydro; do
+    .venv/bin/python wrist_tendon_lab/tendon_experiments.py "$hand" "$section" || exit
+  done
+done
+.venv/bin/python wrist_tendon_lab/report_tendon_study.py
+
+for hand in shadow flex2; do
+  .venv/bin/python wrist_tendon_lab/render_tendon_study.py "$hand" || exit
+  .venv/bin/python wrist_tendon_lab/render_tendon_study.py "$hand" --loaded-only || exit
+  .venv/bin/python wrist_tendon_lab/compose_tendon_study.py "$hand" || exit
+  .venv/bin/python wrist_tendon_lab/render_probe_study.py "$hand" || exit
+done
+
+.venv/bin/python wrist_tendon_lab/grasp_contact_study.py flex2 simulate
+.venv/bin/python wrist_tendon_lab/grasp_contact_study.py shadow replay-shadow \
+  --history /home/horde/Project/shadow_hand_tendon_newton/outputs/cylinder_wrist_5mm/vbd_bowden_on_hydro.json
+for hand in shadow flex2; do
+  .venv/bin/python wrist_tendon_lab/grasp_contact_study.py "$hand" render || exit
+done
+```
+
+结果位于 `outputs/parameter_study/`。`comparison.json` 为参数对照报告，两段 `*_ovrtx.mp4` 以同一顺序展示六项试验。抓握数据及渲染帧位于 `raw/{shadow,flex2}/grasp_contact.json` 和同目录的 `grasp/`。探针数据及渲染帧位于同一手模目录的 `probe_sweep.json` 和 `probe/`。
+
+本机另有离线交互汇报 `outputs/parameter_study/index.html`。接触面页默认展示手对固定物体的闭合与松开。OVRTX 画面叠加同一姿态的 Newton Hydroelastic 三角片，游标同步分指面积和曲线标记。切换「固定手姿的探针试验」可比较两档 SDF。
+
+抓握页的 Flex2 球心固定在世界坐标 `(45, 28, 322)` mm，四指屈曲目标取官方抓握参考的 `1.22` 倍。Shadow 复用此前将圆柱向手腕移动 5 mm 后验证过的 VBD/Bowden 动力学轨迹，含指尖刚体支撑，并在原轨迹姿态上重算 Hydroelastic 面片和静态合力。两条合力曲线都只统计 Hydroelastic 分量。
+
+- **松弛**。保持 24 mm 收线指令，在每条空间腱的第一段增加 0、7、14 mm 自由长度，以食指屈肌腱孔后张力首次超过 0.015 N 定义起拉。原生求解器记录非负张力。
+- **欠驱动**。对照自由弯曲和 10° PIP 等效机械止挡，并在止挡条件下给 DIP 加同一反向弹簧，比较 0.06 N 和 3 N 的绳段张力上限。核对 `τ = RᵀT`、独立路长差分和逐关节的力矩上界。Shadow 使用 XPBD，Flex2 使用 VBD 与细步长。该试验展示止挡后的自适应传动，接触面积由独立探针试验测量。
+- **Bowden**。固定手指角度，分别改变摩擦系数、包角、play 回差和 Dahl 参数。校验实际 Warp 传动力与 Capstan 衰减比。迟滞用同一电机行程上的收线和放线张力差表示。
+- **接口**。`experiment_control.py` 按关节名称选择位置目标坐标槽和力矩 DOF 槽。原生腱采用毫米行程输入。记录两只手的索引和由自由关节、铰链组成的异构索引测试。
+- **接触面**。Shadow 使用原指尖封闭面，Flex2 使用 Tacta 皮层。对同一压入位置比较 SDF 分辨率、原生负分离度三角片面积及接触缩减。角窗按同尺度投影完整三角补片；记录数量指接触管线输出行数。XPBD/VBD 的手模管线用显式接触力求值器累加 Hydroelastic 载荷。
+- **腕指耦合**。余绳 30 mm 放松对照与 0、0.8、3 N 锁线预紧使用同一双轴腕角命令。寄生力矩由实际绳段张力及其对腕轴下游子树截面的力矩重建。输出同时记录关节跟踪误差和零收线行程下的食指中节摆幅。
+
+比较基线为此前的关节位置驱动与 mimic 配置。Flex2 的既有 Isaac Sim、Isaac Lab 录制及其使用的控制函数见 [Flex2 复现说明](../flex2_tendon_newton/README.md)。本次比较关注所建模型的传动现象和观测量。PhysX SDK 提供空间腱，Newton 中空间路由与自定义 Bowden 模式的参数和求解路径见代码。 [PhysX Tendon Dynamics](https://nvidia-omniverse.github.io/PhysX/physx/5.6.1/_downloads/8dfa0dc4fd04a98c3c836b4564801277/SDK_Tendon_Dynamics.pdf) · [Newton 路由腱](https://newton-physics.github.io/newton/stable/tendons.html)
