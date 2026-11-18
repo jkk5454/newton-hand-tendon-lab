@@ -1,8 +1,12 @@
 newton[importers] @ git+https://github.com/newton-physics/newton.git@5e514c6022df1d97cf18d9ae2b665bd055b5241f
 warp-lang==1.19.0
 usd-core==26.11
+newton-usd-schemas==0.6.0
+resolve-robotics-uri-py==0.5.1
 numpy==2.5.3
 scipy==1.18.1
+trimesh==4.12.2
+mujoco==3.17.0
 pyglet==2.1.16
 imgui-bundle==1.92.900
 imageio==2.38.2

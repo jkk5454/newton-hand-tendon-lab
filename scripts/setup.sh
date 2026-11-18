@@ -10,3 +10,4 @@ fi
 source "$repo_root/scripts/newton_python.sh"
 "$NEWTON_PYTHON" "$repo_root/shadow_hand_tendon_newton/prepare_assets.py"
 "$NEWTON_PYTHON" "$repo_root/flex2_tendon_newton/prepare_assets.py"
+mkdir -p "$repo_root"/{shadow_hand_tendon_newton,flex2_tendon_newton,wrist_tendon_lab}/outputs
