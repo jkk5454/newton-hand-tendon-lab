@@ -1,0 +1,11 @@
+newton[importers] @ git+https://github.com/newton-physics/newton.git@5e514c6022df1d97cf18d9ae2b665bd055b5241f
+warp-lang==1.19.0
+usd-core==26.11
+numpy==2.5.3
+scipy==1.18.1
+pyglet==2.1.16
+imgui-bundle==1.92.900
+imageio==2.38.2
+imageio-ffmpeg==0.8.1
+matplotlib==3.11.0
+PyYAML>=6.0.2

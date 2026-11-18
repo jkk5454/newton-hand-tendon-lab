@@ -1,0 +1,30 @@
+{
+  "actual": {
+    "stiffness": 180.0,
+    "mu": 0.12,
+    "wrap": 3.14159265,
+    "wrap_gain": 0.15,
+    "slack": 0.0005,
+    "backlash": 0.0004,
+    "dahl_force": 0.15,
+    "dahl_length": 0.0007,
+    "preload": 0.1,
+    "max_force": 8.0,
+    "max_travel": 0.05,
+    "damping": 0.2
+  },
+  "estimate": {
+    "stiffness": 180.0,
+    "mu": 0.12,
+    "wrap": 3.14159265,
+    "wrap_gain": 0.15,
+    "slack": 0.0005,
+    "backlash": 0.0004,
+    "dahl_force": 0.15,
+    "dahl_length": 0.0007,
+    "preload": 0.1,
+    "max_force": 8.0,
+    "max_travel": 0.05,
+    "damping": 0.2
+  }
+}

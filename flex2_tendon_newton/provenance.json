@@ -1,0 +1,50 @@
+{
+  "releases": [
+    {
+      "tag": "sim-assets-v1.0.0",
+      "url": "https://github.com/xynova-tech/Flex2/releases/download/sim-assets-v1.0.0/Flex2.Xynova_Hand_Urdf-V1.0.0.zip",
+      "sha256": "32539d292cacd6f06bb51cbda26ac724db565dc1083b657d0e041a20c2297684",
+      "bytes": 189158093
+    },
+    {
+      "tag": "Demo-V1.1.0",
+      "url": "https://github.com/xynova-tech/Flex2/releases/download/Demo-V1.1.0/Xynova_Hand_Flex2_Demo_V1.1.0.zip",
+      "sha256": "c116141e7f47dd84ef2c311af09e746e70a30b944f11b619c7ec15b8953b3afd",
+      "bytes": 165758140
+    }
+  ],
+  "source_urdf_sha256": "52074bb55be2915d1f2ff764f531846bac9f6c64abf12c6ff5b832c960abaf0b",
+  "derived_urdf_changes": [
+    "resolve mesh paths",
+    "remove four mimic elements"
+  ],
+  "removed_mimics": [
+    {
+      "slave": "FF1",
+      "joint": "FF2",
+      "multiplier": "1",
+      "offset": "0"
+    },
+    {
+      "slave": "MF1",
+      "joint": "MF2",
+      "multiplier": "1",
+      "offset": "0"
+    },
+    {
+      "slave": "RF1",
+      "joint": "RF2",
+      "multiplier": "1",
+      "offset": "0"
+    },
+    {
+      "slave": "LF1",
+      "joint": "LF2",
+      "multiplier": "1",
+      "offset": "0"
+    }
+  ],
+  "newton_commit": "5e514c6022df1d97cf18d9ae2b665bd055b5241f",
+  "ported_pipeline_source": "../shadow_hand_tendon_newton",
+  "hardware_parameters_identified": false
+}

@@ -1,0 +1,31 @@
+{
+  "asset_origin": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.2/Isaac/Robots_Multiphysics/ShadowRobot/ShadowHandMultiPhysics_v0/right_hand/right_hand.usda",
+  "asset_bytes_unchanged": true,
+  "isaaclab_reference_commit": "e4a0bc01f5f1cf6f7bc4b0c138c99014c7e21aeb",
+  "physics_variant": "physics",
+  "collider_variant": "simplified",
+  "newton_repository": "https://github.com/newton-physics/newton.git",
+  "newton_commit": "5e514c6022df1d97cf18d9ae2b665bd055b5241f",
+  "packages": {
+    "newton": "1.9.0.dev0",
+    "warp-lang": "1.19.0",
+    "numpy": "2.5.3",
+    "usd-core": "26.11",
+    "imageio": "2.38.2",
+    "imageio-ffmpeg": "0.8.1",
+    "pyglet": "2.1.16"
+  },
+  "asset_sha256": {
+    "assets/payloads/Colliders/full.usda": "86500561a0360ec0342efaabeb10a3993cc8d7f6ca4cec305e6d6ae6f24a932e",
+    "assets/payloads/Colliders/simplified.usda": "d6983f1fe855655d75c06ef5a34bc3286ea7dfad6fe76ef6a55d26eddc435e95",
+    "assets/payloads/Physics/mujoco.usda": "6e487da9b8772df3514abf68efc93348224bfb591ec8c9552cb1577ca786c865",
+    "assets/payloads/Physics/physics.usda": "54806815c4c459f43ebc7fb3e0e4fe2c1956bc5aa56454d38007db6602d01ad0",
+    "assets/payloads/Physics/physx.usda": "5adf90cdd18bffc2accb8a67d364caa3fe8b0c146566e5aed53c813d8c2ee681",
+    "assets/payloads/base.usda": "4a95d16f79160e13e112b17ca73c64b7a2d0e92b8324de1c5b468ccbaab602f7",
+    "assets/payloads/geometries.usd": "33cb0d3ab37f76ae11d1e38d4c1adfe825b5aa421312033afe9ca17459a39f2e",
+    "assets/payloads/instances.usda": "59fced926b1b9e7833904957611c2be56ba5b8b3017d378324a37ed8117e6ea4",
+    "assets/payloads/materials.usda": "200e4b18d5e2b20c703c3a0556192163ca91282c41e8284095f8e9e16866eaa6",
+    "assets/payloads/robot.usda": "bb5a6780c03ca23673900e3757d1e499a152db1baeb272586e4c5a3c299085d9",
+    "assets/right_hand.usda": "6fef9e84ce3dd5b8c2f0e7ed1d2a9d4a1e364a838379fd1c65afedc3a72a6680"
+  }
+}

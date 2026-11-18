@@ -1,0 +1,10 @@
+/.venv/
+**/.runtime/
+**/__pycache__/
+*.py[cod]
+**/outputs/
+/flex2_tendon_newton/vendor/
+/flex2_tendon_newton/assets/flex2_right_no_mimic.urdf
+/shadow_hand_tendon_newton/assets/
+.env
+.env.*

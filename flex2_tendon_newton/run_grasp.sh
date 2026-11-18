@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+exec bash run.sh --scene grasp --grasp-controller force-stop "$@"

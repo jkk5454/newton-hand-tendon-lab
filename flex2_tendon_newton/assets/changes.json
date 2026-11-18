@@ -1,0 +1,34 @@
+{
+  "source_release": "sim-assets-v1.0.0",
+  "source_sha256": "52074bb55be2915d1f2ff764f531846bac9f6c64abf12c6ff5b832c960abaf0b",
+  "changes": [
+    "resolve mesh paths",
+    "remove four mimic elements"
+  ],
+  "removed_mimics": [
+    {
+      "slave": "FF1",
+      "joint": "FF2",
+      "multiplier": "1",
+      "offset": "0"
+    },
+    {
+      "slave": "MF1",
+      "joint": "MF2",
+      "multiplier": "1",
+      "offset": "0"
+    },
+    {
+      "slave": "RF1",
+      "joint": "RF2",
+      "multiplier": "1",
+      "offset": "0"
+    },
+    {
+      "slave": "LF1",
+      "joint": "LF2",
+      "multiplier": "1",
+      "offset": "0"
+    }
+  ]
+}
