@@ -1,0 +1,77 @@
+{
+  "taxel_frames": 32760,
+  "active_union_taxel_frames": 3260,
+  "mismatching_contact_bits": 0,
+  "contact_iou": 1.0,
+  "max_abs_error_mm": 2.2351741790771484e-05,
+  "rmse_mm": 1.2323462698387806e-06,
+  "original": {
+    "peak_active": 8,
+    "first_peak_s": 0.8333333333333334,
+    "peak_depth_mm": 0.8923560380935669,
+    "peak_depth_s": 0.8333333333333334,
+    "active_by_module_at_first_peak": {
+      "PT1": 0,
+      "TT1": 6,
+      "TT2": 0,
+      "FT1": 0,
+      "FT2": 0,
+      "FT3": 1,
+      "MT1": 0,
+      "MT2": 1,
+      "MT3": 0,
+      "RT1": 0,
+      "RT2": 0,
+      "RT3": 0,
+      "LT1": 0,
+      "LT2": 0,
+      "LT3": 0
+    }
+  },
+  "newton": {
+    "peak_active": 39,
+    "first_peak_s": 0.9,
+    "peak_depth_mm": 2.8859698213636875,
+    "peak_depth_s": 1.1333333333333333,
+    "active_by_module_at_first_peak": {
+      "PT1": 0,
+      "TT1": 20,
+      "TT2": 0,
+      "FT1": 0,
+      "FT2": 0,
+      "FT3": 6,
+      "MT1": 0,
+      "MT2": 6,
+      "MT3": 0,
+      "RT1": 7,
+      "RT2": 0,
+      "RT3": 0,
+      "LT1": 0,
+      "LT2": 0,
+      "LT3": 0
+    }
+  },
+  "genesis": {
+    "peak_active": 39,
+    "first_peak_s": 0.9,
+    "peak_depth_mm": 2.8859698213636875,
+    "peak_depth_s": 1.1333333333333333,
+    "active_by_module_at_first_peak": {
+      "PT1": 0,
+      "TT1": 20,
+      "TT2": 0,
+      "FT1": 0,
+      "FT2": 0,
+      "FT3": 6,
+      "MT1": 0,
+      "MT2": 6,
+      "MT3": 0,
+      "RT1": 7,
+      "RT2": 0,
+      "RT3": 0,
+      "LT1": 0,
+      "LT2": 0,
+      "LT3": 0
+    }
+  }
+}

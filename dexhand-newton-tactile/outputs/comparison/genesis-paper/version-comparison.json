@@ -1,0 +1,152 @@
+{
+  "timing": {
+    "paper_locked": {
+      "1": {
+        "genesis": {
+          "sync_ms_median": 1.5321829996537417,
+          "sync_ms_p10_p90": [
+            1.5075172006618232,
+            1.5534085949184373
+          ],
+          "hands_per_s": 665.6177641173565
+        },
+        "newton": {
+          "sync_ms_median": 0.038327998481690884,
+          "sync_ms_p10_p90": [
+            0.03785340522881597,
+            0.03954499843530357
+          ],
+          "hands_per_s": 30971.49208055426
+        }
+      },
+      "256": {
+        "genesis": {
+          "sync_ms_median": 1.519775003544055,
+          "sync_ms_p10_p90": [
+            1.4906922006048262,
+            1.5447003999724984
+          ],
+          "hands_per_s": 173014.18074872048
+        },
+        "newton": {
+          "sync_ms_median": 0.04024899681098759,
+          "sync_ms_p10_p90": [
+            0.040020994492806494,
+            0.04082359955646098
+          ],
+          "hands_per_s": 8069111.936525455
+        }
+      }
+    },
+    "wheel_locked": {
+      "1": {
+        "genesis": {
+          "sync_ms_median": 1.5336750075221062,
+          "sync_ms_p10_p90": [
+            1.512040407396853,
+            1.649524795357138
+          ],
+          "hands_per_s": 646.0667422684896
+        },
+        "newton": {
+          "sync_ms_median": 0.038088997825980186,
+          "sync_ms_p10_p90": [
+            0.03744899295270443,
+            0.04578579682856798
+          ],
+          "hands_per_s": 30146.399980266062
+        }
+      },
+      "256": {
+        "genesis": {
+          "sync_ms_median": 1.5222849906422198,
+          "sync_ms_p10_p90": [
+            1.4896890003001317,
+            1.5512245998252183
+          ],
+          "hands_per_s": 172009.98435256133
+        },
+        "newton": {
+          "sync_ms_median": 0.0407879997510463,
+          "sync_ms_p10_p90": [
+            0.04039699852000922,
+            0.042961398139595985
+          ],
+          "hands_per_s": 8054619.555325573
+        }
+      }
+    },
+    "wheel_previous": {
+      "1": {
+        "genesis": {
+          "sync_ms_median": 1.4736250013811514,
+          "sync_ms_p10_p90": [
+            1.4515983988530934,
+            1.5126640006201342
+          ],
+          "hands_per_s": 689.3934291417589
+        },
+        "newton": {
+          "sync_ms_median": 0.03798800753429532,
+          "sync_ms_p10_p90": [
+            0.037741000414825976,
+            0.03931300307158381
+          ],
+          "hands_per_s": 31537.841919598104
+        }
+      },
+      "256": {
+        "genesis": {
+          "sync_ms_median": 1.492619005148299,
+          "sync_ms_p10_p90": [
+            1.4756619988474995,
+            1.5290390088921413
+          ],
+          "hands_per_s": 173013.303776564
+        },
+        "newton": {
+          "sync_ms_median": 0.04068801354151219,
+          "sync_ms_p10_p90": [
+            0.04039900086354464,
+            0.041530601447448134
+          ],
+          "hands_per_s": 7950566.530588471
+        }
+      }
+    }
+  },
+  "readout_difference_vs_paper": {
+    "wheel_locked": {
+      "palm": {
+        "taxel_frames": 32760,
+        "depth_max_abs_mm": 0.0,
+        "force_component_max_abs_N": 0.0,
+        "force_vector_max_abs_N": 0.0,
+        "different_latched_samples": 0
+      },
+      "fingers": {
+        "taxel_frames": 32760,
+        "depth_max_abs_mm": 0.0,
+        "force_component_max_abs_N": 0.0,
+        "force_vector_max_abs_N": 0.0,
+        "different_latched_samples": 0
+      }
+    },
+    "wheel_previous": {
+      "palm": {
+        "taxel_frames": 32760,
+        "depth_max_abs_mm": 0.0,
+        "force_component_max_abs_N": 0.0,
+        "force_vector_max_abs_N": 0.0,
+        "different_latched_samples": 0
+      },
+      "fingers": {
+        "taxel_frames": 32760,
+        "depth_max_abs_mm": 0.0,
+        "force_component_max_abs_N": 0.0,
+        "force_vector_max_abs_N": 0.0,
+        "different_latched_samples": 0
+      }
+    }
+  }
+}

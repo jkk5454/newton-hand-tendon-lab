@@ -4,6 +4,7 @@
 
 - [Shadow Hand](shadow_hand_tendon_newton/README.md)包含开合、圆柱抓取、接触检查与 USD 导出。
 - [Xynova Flex2](flex2_tendon_newton/README.md)包含官方手势复现、腱驱迁移、球体抓取、触觉接触皮层与对照录制。
+- [Newton Tactile 全掌触觉报告](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.md)汇总 Flex2 的逐点读数、Genesis／TacMap／TacSL 对比、GPU 基准及复现实验。[触觉程序与抓球回放](dexhand-newton-tactile/README.md)
 - [腕指耦合实验](wrist_tendon_lab/README.md)包含共享腱路、自碰撞接入、几何扫描和验证脚本。
 
 ## 安装与准备模型

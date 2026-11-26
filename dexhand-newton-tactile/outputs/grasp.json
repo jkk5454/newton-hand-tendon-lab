@@ -1,0 +1,121 @@
+{
+  "mode": "grasp",
+  "newton": "1.8.0",
+  "warp": "1.17.0",
+  "device": "cuda:0",
+  "frames": 105,
+  "taxels": 312,
+  "readout": {
+    "stiffness": 180.0,
+    "normal_damping": 0.12,
+    "shear_damping": 0.8,
+    "friction": 0.7,
+    "engage_m": 0.0002,
+    "release_m": 0.0001
+  },
+  "probe": "sphere",
+  "sphere_radius_m": 0.03999999910593033,
+  "object_center_m": [
+    0.04500000178813934,
+    0.02500000037252903,
+    0.3149999976158142
+  ],
+  "fps": 30,
+  "substeps": 128,
+  "solver": "vbd",
+  "drive": "bowden",
+  "grasp_controller": "force-stop",
+  "reference": "/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/references/grasp.npz",
+  "joint_names": [
+    "WR1",
+    "WR2",
+    "TH4",
+    "TH3",
+    "TH2",
+    "TH1",
+    "FF4",
+    "FF3",
+    "FF2",
+    "FF1",
+    "MF4",
+    "MF3",
+    "MF2",
+    "MF1",
+    "RF4",
+    "RF3",
+    "RF2",
+    "RF1",
+    "LF5",
+    "LF4",
+    "LF3",
+    "LF2",
+    "LF1"
+  ],
+  "hydro_patch_capacity": 16384,
+  "active_taxels": 9,
+  "peak_simultaneous": 8,
+  "peak_depth_mm": 0.8930191397666931,
+  "by_module": {
+    "PT1": {
+      "taxels": 112,
+      "contacted": 0
+    },
+    "TT1": {
+      "taxels": 33,
+      "contacted": 6
+    },
+    "TT2": {
+      "taxels": 12,
+      "contacted": 0
+    },
+    "FT1": {
+      "taxels": 24,
+      "contacted": 0
+    },
+    "FT2": {
+      "taxels": 8,
+      "contacted": 0
+    },
+    "FT3": {
+      "taxels": 8,
+      "contacted": 2
+    },
+    "MT1": {
+      "taxels": 24,
+      "contacted": 0
+    },
+    "MT2": {
+      "taxels": 8,
+      "contacted": 1
+    },
+    "MT3": {
+      "taxels": 8,
+      "contacted": 0
+    },
+    "RT1": {
+      "taxels": 24,
+      "contacted": 0
+    },
+    "RT2": {
+      "taxels": 8,
+      "contacted": 0
+    },
+    "RT3": {
+      "taxels": 8,
+      "contacted": 0
+    },
+    "LT1": {
+      "taxels": 19,
+      "contacted": 0
+    },
+    "LT2": {
+      "taxels": 8,
+      "contacted": 0
+    },
+    "LT3": {
+      "taxels": 8,
+      "contacted": 0
+    }
+  },
+  "peak_hydro_patches": 13627
+}
