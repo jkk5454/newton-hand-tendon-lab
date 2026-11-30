@@ -32,7 +32,7 @@
 从本目录复现可运行以下命令。原始共用输入保存在两个场景目录的 `grasp.npz` 中，同目录的 `paired.npz` 保存三种深度、接触掩码和两种力场，可按相同帧号与触点号索引。
 
 ```bash
-PY=../../IsaacLab/.venv/bin/python
+PY="${NEWTON_PYTHON:-../.venv/bin/python}"
 "$PY" run.py grasp --record-motion --out outputs/comparison/fingers
 "$PY" run.py grasp --record-motion --center 0.0463 0.017 0.29 --out outputs/comparison/palm
 "$PY" compare_methods.py
@@ -61,8 +61,9 @@ Tactile Genesis 的 *Comparison with Previous Simulators* 分别比较力场和�
 一手次表示把一只手的 312 点全部更新一次。吞吐取 9 组预热后连续更新的中位数，每组末同步 GPU。延迟另计 15 次逐批同步的中位数。TacMap 和 TacSL 的接触开关由两段完整回放离线计算。性能计时仅覆盖各方法在表中列出的读数。仿真步进、相机成像、渲染和策略推理均在计时范围之外。显存用驱动报告的进程驻留 MiB，减去传感器初始化前、共用输入就绪时的基线。它包含保留的分配池，表示稳态增量。零增量表示已有分配足以容纳该工作量。4096 手的共同基线为 328 MiB。完整采样保存了总驻留量、基线、每组耗时及输出校验。每个批量抽查最多 12 只手的全部触点，与同帧配对深度和力比对。[性能 CSV](outputs/comparison/benchmark/performance.csv) · [原始计时与核对结果](outputs/comparison/benchmark/measurements.json)
 
 ```bash
-../../IsaacLab/.venv/bin/python benchmark_methods.py
-../../IsaacLab/.venv/bin/python plot_benchmark.py
+PY="${NEWTON_PYTHON:-../.venv/bin/python}"
+"$PY" benchmark_methods.py
+"$PY" plot_benchmark.py
 ```
 
 ## Genesis 1.4.1 发行版与 Newton 的同机原生传感器对照
@@ -100,12 +101,12 @@ Tactile Genesis 的 *Comparison with Previous Simulators* 分别比较力场和�
 在本项目目录中可直接复现。程序断言已导入的 `genesis` 来自指定的源码目录，读取快照中的 `tactile_params.yaml`，并随原始计时保存源文件和输入记录的哈希。
 
 ```bash
-PAPER=../../tactile-genesis
-PY="$PAPER/tactile_genesis/.venv/bin/python"
+PAPER="${TACTILE_GENESIS_DIR:-../../tactile-genesis}"
+GENESIS_PY="$PAPER/tactile_genesis/.venv/bin/python"
 OUT=outputs/comparison/genesis-paper
-"$PY" compare_genesis.py --reference "$PAPER" --batch 1 --out "$OUT"
-"$PY" compare_genesis.py --reference "$PAPER" --batch 256 --out "$OUT"
-"$PY" summarize_genesis.py --dir "$OUT"
+"$GENESIS_PY" compare_genesis.py --reference "$PAPER" --batch 1 --out "$OUT"
+"$GENESIS_PY" compare_genesis.py --reference "$PAPER" --batch 256 --out "$OUT"
+"$GENESIS_PY" summarize_genesis.py --dir "$OUT"
 ```
 
 新建环境时，从论文快照的 `tactile_genesis/` 子目录运行 `uv sync --frozen --python 3.12`，再运行 `uv pip install --python .venv/bin/python newton==1.8.0 warp-lang==1.17.0`。作者的检查也从该子目录运行，命令为 `.venv/bin/python scripts/check_experiment_runtime.py --task grasp_lift --robot allegro --sensors actual-hand/force`。
@@ -137,25 +138,26 @@ OUT=outputs/comparison/genesis-paper
 在本目录运行下列命令可复现配对回放。实时运行 `run.py grasp --finite-probes` 会在同一份 NPZ 中另外保存 `probe_depth_m` 和 `probe_contact`，原配置的输出仍用 `depth_m` 和 `contact`。
 
 ```bash
-PY=../../tactile-genesis/tactile_genesis/.venv/bin/python
-"$PY" compare_sphere_probes.py --batch 1
-"$PY" compare_sphere_probes.py --batch 256
-../../IsaacLab/.venv/bin/python plot_sphere_probes.py
-../../IsaacLab/.venv/bin/python run.py grasp --finite-probes --record-motion --center 0.0463 0.017 0.29 --out outputs/comparison/aligned-probes/live-palm
-"$PY" compare_sphere_probes.py --batch 1 --verify-live-palm outputs/comparison/aligned-probes/live-palm
+PY="${NEWTON_PYTHON:-../.venv/bin/python}"
+GENESIS_PY="${TACTILE_GENESIS_DIR:-../../tactile-genesis}/tactile_genesis/.venv/bin/python"
+"$GENESIS_PY" compare_sphere_probes.py --batch 1
+"$GENESIS_PY" compare_sphere_probes.py --batch 256
+"$PY" plot_sphere_probes.py
+"$PY" run.py grasp --finite-probes --record-motion --center 0.0463 0.017 0.29 --out outputs/comparison/aligned-probes/live-palm
+"$GENESIS_PY" compare_sphere_probes.py --batch 1 --verify-live-palm outputs/comparison/aligned-probes/live-palm
 ```
 
 ## OVRTX 抓球视频
 
 视频前 3.5 秒为指部抓球，后 3.5 秒为掌面贴球。左侧的手、球和皮肤触点由 Newton ViewerRTX 使用 OVRTX 渲染。右侧用同一帧的记录绘制触觉图，橙点表示触发接触开关，最大压入量以毫米显示。球遮住掌面时仍可从右图看到相应触点。[观看 OVRTX 视频](outputs/ovrtx/flex2-tactile.mp4) · [指部峰值帧](outputs/ovrtx/fingers-peak.png) · [掌面峰值帧](outputs/ovrtx/palm-peak.png)
 
-在本项目目录运行 `../../IsaacLab/.venv/bin/python render_ovrtx.py` 可用原始 NPZ 重渲染。程序按实测关节角更新手姿，读取球心和各触点的世界坐标，并通过 imageio-ffmpeg 提供的 FFmpeg 编码为 H.264 MP4。渲染器、GPU、输入文件和峰值帧记录在[渲染参数](outputs/ovrtx/render.json)中。
+在本项目目录运行 `"${NEWTON_PYTHON:-../.venv/bin/python}" render_ovrtx.py` 可用原始 NPZ 重渲染。程序按实测关节角更新手姿，读取球心和各触点的世界坐标，并通过 imageio-ffmpeg 提供的 FFmpeg 编码为 H.264 MP4。渲染器、GPU、输入文件和峰值帧记录在[渲染参数](outputs/ovrtx/render.json)中。
 
 ## 在 VS Code 中交互预览
 
 在资源管理器中选中 [flex2-grasp.vscode.html](outputs/flex2-grasp.vscode.html)，运行 HTML Preview 扩展的 `HTML: Open Preview` 命令。两组球位、时间轴、三维旋转和手动移球均由同目录的 [flex2-grasp.vscode.js](outputs/flex2-grasp.vscode.js) 驱动。
 
-HTML Preview 0.2.5 的 Strict 策略会拦截 HTML 内联脚本。导出器为编辑器入口生成独立的工作区脚本，并使用该扩展支持的本地资源 URI。请在包含这两个文件的工作区中预览。若将工程移到其他路径，重新运行 `../../IsaacLab/.venv/bin/python export_replay.py` 可更新资源 URI。系统浏览器仍可使用下方的单文件版。
+HTML Preview 0.2.5 的 Strict 策略会拦截 HTML 内联脚本。导出器为编辑器入口生成独立的工作区脚本，并使用该扩展支持的本地资源 URI。请在包含这两个文件的工作区中预览。若将工程移到其他路径，重新运行 `"${NEWTON_PYTHON:-../.venv/bin/python}" export_replay.py` 可更新资源 URI。系统浏览器仍可使用下方的单文件版。
 
 ## 在浏览器中看 Flex2 抓球
 
@@ -172,17 +174,18 @@ HTML Preview 0.2.5 的 Strict 策略会拦截 HTML 内联脚本。导出器为�
 从本项目目录可重新生成网页。自定义记录需要配套的同名 JSON，可重复使用 `--recording` 和 `--title` 对照多个球位。
 
 ```bash
-../../IsaacLab/.venv/bin/python export_replay.py
-../../IsaacLab/.venv/bin/python export_replay.py --recording outputs/grasp.npz --title 指部抓球 --out outputs/finger.html
+PY="${NEWTON_PYTHON:-../.venv/bin/python}"
+"$PY" export_replay.py
+"$PY" export_replay.py --recording outputs/grasp.npz --title 指部抓球 --out outputs/finger.html
 ```
 
 ## 运行
 
-从本目录运行。当前机器使用仓库旁的 IsaacLab 的 Python 3.12、Newton 1.8.0 和 Warp 1.17.0，手模型来自本仓库的 Flex2 实现（已验提交 3c9b99f）。新检出手模型时，先用下面的资产脚本下载并校验两份发布包，生成移除 mimic 的右手 URDF。本机已准备好，可以直接运行沙盒。[Flex2 资产](https://github.com/xynova-tech/Flex2/releases/tag/sim-assets-v1.0.0) · [触点布局来源](https://github.com/xynova-tech/Flex2/releases/tag/Demo-V1.1.0)
+从 `dexhand-newton-tactile/` 目录运行。验证环境为 Python 3.12、Newton 1.8.0 和 Warp 1.17.0（可通过环境变量 `NEWTON_PYTHON` 指定任意兼容的 `.venv/bin/python`，默认使用仓库根目录的 `../.venv/bin/python`），手模型来自本仓库的 Flex2 实现（已验提交 3c9b99f）。新检出手模型时，先用下面的资产脚本下载并校验两份发布包，生成移除 mimic 的右手 URDF。[Flex2 资产](https://github.com/xynova-tech/Flex2/releases/tag/sim-assets-v1.0.0) · [触点布局来源](https://github.com/xynova-tech/Flex2/releases/tag/Demo-V1.1.0)
 
 ```bash
-cd /home/horde/Project/newton-hand-tendon-lab/dexhand-newton-tactile
-PY=../../IsaacLab/.venv/bin/python
+cd dexhand-newton-tactile
+PY="${NEWTON_PYTHON:-../.venv/bin/python}"
 
 # 新检出时准备资产
 "$PY" ../flex2_tendon_newton/prepare_assets.py
