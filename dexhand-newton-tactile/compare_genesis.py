@@ -54,9 +54,9 @@ def bench(update):
                 amortized_ms=float(np.median(blocked)),sync_ms=float(np.median(single)))
 
 
-def make_scene(data, batch, directory, force_params, *, contact_settings=None, sphere_radius=.04):
+def make_scene(data, batch, directory, force_params, *, contact_settings=None, sphere_radius=.04, max_contacts=None):
     scene = gs.Scene(sim_options=gs.options.SimOptions(gravity=(0.,0.,0.)),
-                     rigid_options=gs.options.RigidOptions(max_collision_pairs=64),
+                     rigid_options=gs.options.RigidOptions(max_collision_pairs=64, max_contacts=max_contacts),
                      show_viewer=False)
     sensors, radii = [], []
     for i, name in enumerate(data["module_names"]):

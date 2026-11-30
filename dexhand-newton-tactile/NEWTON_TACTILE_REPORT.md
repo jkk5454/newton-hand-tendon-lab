@@ -82,7 +82,7 @@ Flex2 使用厂商提供的掌侧布局，掌面 112 点、拇指 45 点、食�
 
 ## 4. GPU 延迟、吞吐与显存
 
-全部本机计时使用 **NVIDIA RTX PRO 4500 Blackwell Server Edition**。一“手次”表示更新一只手的全部 312 点。同步延迟是一次批更新加 GPU 同步的耗时；吞吐取连续提交多次更新、组末同步后的中位耗时换算。计时均排除物理积分、渲染、策略推理和向 CPU 导出数组。以下三组分别回答不同的性能问题。
+全部本机计时使用 **NVIDIA RTX PRO 4500 Blackwell Server Edition**。一“手次”表示更新一只手的全部 312 点。同步延迟是一次批更新加 GPU 同步的耗时。吞吐取连续提交多次更新、组末同步后的中位耗时换算。本机计时均排除物理积分、渲染、策略推理和向 CPU 导出数组。本节的论文对照使用作者报告的环境步/秒。
 
 ### 相同深度与开关输出，计入碰撞检测要多久
 
@@ -92,6 +92,16 @@ Flex2 使用厂商提供的掌侧布局，掌面 112 点、拇指 45 点、食�
 |---:|---:|---:|---:|---:|---:|
 | 1 | **0.187** | 1.859 | 9.9× | 0.027 | 1.586 |
 | 256 | **0.195** | 3.248 | 16.7× | 0.027 | 1.578 |
+
+同一掌面回放扩展到 16,384 手时，按环境轮换 105 帧姿态。为比较大批量下的增长趋势，下面三档统一把 Genesis 每环境的刚体接触容量设为 64，这段轨迹实测最多用到 51。接触容量计的是碰撞记录，每只手的触觉布局始终为 15 个模块、312 点。各格为 25 次同步测量的中位数，单位为 ms/批。[本机扩展实验 CSV](outputs/comparison/genesis-scaling/performance.csv) · [最大批量逐项记录](outputs/comparison/genesis-scaling/cap-64/timing-16384.json)
+
+| 每批手数 | Newton 检测＋读出 | Genesis 检测＋读出 | Newton 已知候选后读出 | Genesis 已知候选后读出 |
+|---:|---:|---:|---:|---:|
+| 4,096 | 0.279 | 4.807 | 0.042 | 1.600 |
+| 8,192 | 0.526 | 5.140 | 0.058 | 1.687 |
+| 16,384 | **0.986** | **6.927** | 0.089 | 2.344 |
+
+从 4,096 到 16,384 手，检测加读出的批延迟分别增至 Newton 的 3.53 倍和 Genesis 的 1.44 倍。Genesis 在这段区间随批量增长得更慢，最大批量下 Newton 的批延迟仍约为 Genesis 的 1/7。该批逐点核对了 5,111,808 个读数，开关分歧为零，最大深度差为 0.000034 mm。这里比较的是 Newton 专门实现的球与皮肤相交检测和 Genesis 原生刚体碰撞检测，双方都输出深度与开关。[本机扩展实验记录](outputs/comparison/genesis-scaling/cap-64/timing-16384.json)
 
 ### 默认点探针、TacMap、TacSL 随并行数如何变化
 
@@ -115,6 +125,14 @@ Flex2 使用厂商提供的掌侧布局，掌面 112 点、拇指 45 点、食�
 
 解析球允许 Newton 以一个 Warp 核完成所有点的计算。换为同一个 81,920 面的三角球后，Newton 逐点找最近面、判断内外并算力。此时 4096 手的 TacMap 方向深度吞吐约为网格 Newton 的 **29.0 倍**。因此比较一般网格目标时，应使用三角球一列。吞吐按 9 组连续更新统计；显存为驱动报告的稳态进程驻留量减去共用输入就绪后的基线，4096 手的共同基线为 328 MiB。[吞吐、延迟与显存图](outputs/comparison/benchmark/performance.png)
 
+同一指部回放的独立大批量复测如下，单位为 ms/批。4,096 到 16,384 手之间，Newton 三角球的摊销吞吐从 9.80 万变为 9.95 万手次/s，已经接近平台，批量增加四倍时延迟也近乎增加四倍。TacMap 的同步延迟从 1.467 增至 4.302 ms，TacSL 从 7.733 增至 8.301 ms。4096 手的单次更新中，GPU 分析器分别记录到 Newton 解析球 1 个核、Newton 三角球 1 个核、TacMap 31 个核、TacSL 581 个核。两种 Newton 路径启动数相同，网格查询使核执行时间从约 0.13 增至 41.62 ms。该配置下，增加的成本主要在逐点网格计算。[本机扩展实验 CSV](outputs/comparison/scaling-16384/performance.csv) · [4096 手 GPU 记录](outputs/comparison/scaling-16384/dispatch-profile-4096.json)
+
+| 每批手数 | Newton 解析球 | Newton 三角球 | TacMap 同一三角球 | TacSL 解析球 |
+|---:|---:|---:|---:|---:|
+| 4,096 | 0.171 | 41.834 | 1.467 | 7.733 |
+| 8,192 | 0.300 | 82.706 | 2.380 | 7.750 |
+| 16,384 | 0.557 | 164.681 | 4.302 | 8.301 |
+
 ### 原生 Genesis 力场与 Newton 默认读出各需多久
 
 指部场景，两边均从姿态与碰撞候选已就绪时计时。Newton 更新位置、间隙、深度、开关和三轴力，Genesis 管理器更新深度、三轴力与三轴力矩。下表给出三次环境对照，各格为 **Newton / Genesis** 的同步延迟中位数。这组结果与上面的有限半径深度／开关计时对应不同输出和起点。[三组版本与吞吐明细](outputs/comparison/genesis-paper/version-comparison.json)
@@ -127,6 +145,23 @@ Flex2 使用厂商提供的掌侧布局，掌面 112 点、拇指 45 点、食�
 
 原测试环境下连续更新，单手吞吐为 Newton 31,538、Genesis 689 手次/s；256 手分别为 7,950,567、173,013 手次/s。该组中两边计算的通道数量不同，倍率描述这里的具体实现。[单手记录](outputs/comparison/genesis/timing-1.json) · [256 手记录](outputs/comparison/genesis/timing-256.json)
 
+### Tactile Genesis 原文中的 3 倍和 20 倍如何解释
+
+项目页将作者测得的 Genesis 吞吐与 TacSL、TacMap 各自论文报告的吞吐放在一起。下表按**每秒完成的环境步数**列出同一批量下的数值。项目页的静态原图和交互图使用了不同的 Genesis 数值，因此各自列出，倍率均用同一来源的分子、分母计算。交互图的 TacSL 数据来自 RTX 5090。[项目页与图注](https://neuroagents-lab.github.io/tactile-genesis/) · [静态原图 b、d](https://neuroagents-lab.github.io/tactile-genesis/static/images/comparison-full.png) · [交互图数据](https://neuroagents-lab.github.io/tactile-genesis/static/data/comparison.json) · [交互图配置](https://neuroagents-lab.github.io/tactile-genesis/static/js/charts.js)
+
+| 对照与配置 | 环境数 | 对照吞吐 | Genesis 静态图吞吐 | 静态图倍率 | Genesis 交互数据吞吐 | 交互数据倍率 |
+|---|---:|---:|---:|---:|---:|---:|
+| TacSL，10×10 触点力场 | 4,096 | 452,372 | 1,381,328 | **3.05×** | 6,202,969 | 13.71× |
+| TacSL，100×100 触点力场 | 4,096 | 103,493 | 135,148 | **1.31×** | 317,041 | **3.06×** |
+| TacMap，5 个传感器，每个超过 1,000 点 | 512 | 1,600 | 30,919 | **19.32×** | 142,260 | 88.91× |
+| TacMap，同上 | 1,024 | 2,000 | 53,658 | **26.83×** | 233,341 | 116.67× |
+
+**Genesis 相对 TacSL 的吞吐优势随触点密度和批量变化。** 在静态图的 100×100 力场上，环境数从 1,024 增至 4,096，Genesis 从 114,957 增至 135,148 环境步/s（+18%），TacSL 从 65,213 增至 103,493（+59%）。这段区间 Genesis 的绝对吞吐更高，TacSL 的吞吐增长更快。Genesis 按环境和传感器从碰撞记录筛选候选几何，再并行计算触点深度和力场，这可以减少稀疏接触时的重复查询。TacSL 也在 GPU 上并行生成力场。跨论文取数没有控制硬件、场景和基础物理步成本，无法据此分配各项优化对倍率的贡献。[静态原图 b](https://neuroagents-lab.github.io/tactile-genesis/static/images/comparison-full.png) · [Genesis 触觉源码](https://anonymous.4open.science/r/icra-tactile-genesis/Genesis/genesis/engine/sensors/kinematic_tactile.py) · [TacSL 表 II 与计时说明](https://arxiv.org/html/2408.06506v2#S6.SS1)
+
+**TacMap 的对照计入 Isaac Lab 整体步进。** TacMap 随物理步同步传感器和物体位姿，再用 GPU 射线生成方向穿入深度图。在 1,024 个环境下，Genesis 作者从 TacMap 图 6 读取的总吞吐约为关闭触觉 9,800、开启五个传感器 2,000 环境步/s。Genesis 静态图开启传感器的 53,658 环境步/s 即使与前者比较，仍相差约 5.5 倍。因此 26.83 倍描述的是两套运行配置的整体差距，无法直接换算为一次深度查询的加速比。项目页还概括为每环境显存约为 TacMap 的 1/7。若关心 1,024 环境实际用量，静态图标注的两组显存为 6,992 和 37,800 MB，在该点相差 5.41 倍。[TacMap 图 6 与计时定义](https://arxiv.org/html/2602.21625v1#S5.SS3) · [作者转录的基线数据](https://anonymous.4open.science/r/icra-tactile-genesis/tactile_genesis/data/sensor_benchmarks/tacmap_benchmark.csv) · [静态原图 d](https://neuroagents-lab.github.io/tactile-genesis/static/images/comparison-full.png)
+
+**与本机 Flex2 对照的关系。** 指部实验给定同一轨迹和每手 312 个触点，只计更新触觉读数。在这个范围内，4,096 手时 TacMap 对三角球求方向深度用 1.459 ms，Newton 对同一网格求最近面、判断内外并计算三轴力用 41.800 ms。要判断同一种触觉输出在两个引擎上的成本，掌面的有限半径对照提供了更直接的证据，那里同时对齐了接触条件、探针半径、深度与开关。[指部逐方法计时](outputs/comparison/benchmark/performance.csv) · [掌面探针对齐结果](outputs/comparison/aligned-probes/palm.json)
+
 ## 5. 版本、验证范围与方法选择
 
 **论文版与发行版。** 论文快照以 Genesis World 1.4.1 的 `a68b97b9` 为基础。运动学触觉、探针、共享查询及传感器管理器的源码哈希一致。在两段 Flex2 clean 回放上，论文版、原 PyPI 环境、同锁定环境的 PyPI 版，逐点深度差、力分量差和开关不一致数均为零。版本差异在单独的随机漂移复位检查中可见，四环境初值为 `[1,2,3,4]`，复位索引 1、3 后，论文版得到 `[1,0,3,0]`，发行版为 `[1,2,3,4]`。论文版的 Allegro 抓取任务也完成过复位和 3 个动作步的运行检查。当前已清理论文仓库和专用环境，实验数组、运行日志、源码及归档哈希均保存在本项目。[版本核对](outputs/comparison/genesis-paper/version-comparison.json) · [漂移复位](outputs/comparison/genesis-paper/drift-reset.json) · [Allegro 检查日志](outputs/comparison/genesis-paper/upstream-grasp.log) · [快照下载与校验](outputs/comparison/genesis-paper/snapshot.json)
@@ -135,7 +170,7 @@ Flex2 使用厂商提供的掌侧布局，掌面 112 点、拇指 45 点、食�
 
 **上游手模型验证。** 上游 Flex2 工程还单独比较过驱动和求解器。八个腱驱关节相对官方仿真手势的角度 RMSE，VBD＋鲍登补偿为 0.653°，XPBD＋补偿为 1.841°，VBD 关闭补偿为 3.513°，移除腱与耦合传力为 29.487°。官方抓球会逐步重写关节和球位姿，相同闭合命令下 Newton 与官方抓握关节 RMSE 为 17.176°。这些量衡量手部运动；本文采用相同姿态回放来隔离触觉方法差异。[上游设置与验证](../flex2_tendon_newton/README.md)
 
-**论文作者的量化对照。** Tactile Genesis 项目页报告，其力场在 10×10、100×100 布局下的吞吐约为 TacSL 的 3 倍；五个传感器、每个超过 1,000 点的深度查询吞吐约为 TacMap 的 20 倍，每环境显存约为其 1/7。其胶层标记对实物 GelSight 的相对 RMSE，膨胀／剪切分别为 Genesis 0.329／0.174、FOTS 0.514／0.210、HydroShear 0.403／0.217。作者另报 1024 环境下其五阵列、100 点策略吞吐为 HydroShear 单阵列、63 点的 1.6 倍。这些是论文各自布局与任务的参照值，本机 Flex2 表使用 312 点；本项目尚无 Newton 的实物标记位移误差。[作者的比较与实物指标](https://neuroagents-lab.github.io/tactile-genesis/)
+**胶层标记的实物误差与策略吞吐。** Tactile Genesis 项目页报告，胶层标记对实物 GelSight 的相对 RMSE，膨胀／剪切分别为 Genesis 0.329／0.174、FOTS 0.514／0.210、HydroShear 0.403／0.217。作者另报 1024 环境下其五阵列、100 点策略吞吐为 HydroShear 单阵列、63 点的 1.6 倍。本机 Flex2 使用 312 点，尚缺少 Newton 的实物标记位移误差。[作者的比较与实物指标](https://neuroagents-lab.github.io/tactile-genesis/)
 
 | 需要回答的问题 | 本机证据支持的选择或判断 |
 |---|---|
@@ -151,6 +186,8 @@ Flex2 使用厂商提供的掌侧布局，掌面 112 点、拇指 45 点、食�
 | 带速度的同帧原始输入与三种读数 | [指部原始](outputs/comparison/fingers/grasp.npz) · [掌面原始](outputs/comparison/palm/grasp.npz) · [指部配对](outputs/comparison/fingers/paired.npz) · [掌面配对](outputs/comparison/palm/paired.npz) · [逐模块 CSV](outputs/comparison/modules.csv) |
 | Newton 与 Genesis 的有限半径读数和实时复核 | [面积权重](outputs/comparison/aligned-probes/coverage.json) · [掌面逐帧](outputs/comparison/aligned-probes/palm.npz) · [指部逐帧](outputs/comparison/aligned-probes/fingers.npz) · [新抓球原始记录](outputs/comparison/aligned-probes/live-palm/grasp.npz) |
 | 无需运行仿真即可查看的图与视频 | [三方法 OVRTX 对比 MP4](outputs/comparison/flex2-methods.mp4) · [默认 Newton 抓球 MP4](outputs/ovrtx/flex2-tactile.mp4) · [浏览器交互回放](outputs/flex2-grasp.html) · [两场景时间曲线](outputs/comparison/time-series.png) · [有限半径覆盖图](outputs/comparison/aligned-probes/palm-comparison.png) |
+
+第 4 节的大批量结果已列入本文。扩展实验的逐次计时和 GPU 分析记录保存在本机工作区的 `outputs/comparison/genesis-scaling/` 和 `outputs/comparison/scaling-16384/`，这两个目录由 Git 忽略。
 
 原始 NPZ 的 `t_s` 给出秒，`depth_m`、`contact`、`force_local_N` 是默认 Newton 的米制深度、开关及局部三轴力。`--finite-probes` 另写 `probe_depth_m` 和 `probe_contact`。`--record-motion` 保存 `body_pose_xyzw` 和 `body_twist_com` 供跨方法回放。`hydro_module_world_N` 则是最近物理子步的模块世界系合力。逐点数组前两维为帧和触点；模块编号和点顺序可用 `module_id`、`module_names` 和 `local_m` 核对。[记录器与字段](run.py)
 
