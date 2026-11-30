@@ -1,5 +1,7 @@
 # DexHand Newton 全掌触觉沙盒
 
+> 完整对比报告（含 4,096–16,384 手大批量扩展实验与 Tactile Genesis 原文 3×/20× 倍率拆解）：[Markdown 版](NEWTON_TACTILE_REPORT.md) · [离线 HTML 版](NEWTON_TACTILE_REPORT.html)
+
 在 Newton 1.8.0 的 Flex2 腱驱右手上，把厂商给定的 312 个触点随连杆运动，在每个触点读取物体表面距离、压入量、接触开关和三轴力估计。掌面 PT1 有 112 个触点，拇指 45 个，食指、中指和无名指各 40 个，小指 35 个，共 15 个模块。覆盖范围是厂商布置的掌侧皮肤与指节区域。触点索引保留 YAML 模块顺序和各模块的原始行顺序。
 
 项目借鉴 Tactile Genesis 的方法，在同一布局上产生不同类型的观测。Genesis 官方沙盒将压头放在平面或穹顶传感器上，这里将传感器安装在独立运动的手部连杆上，并用同一读数代码完成受控按压和动力学抓球。论文匿名快照将任务、学习框架与传感器引擎放在不同子目录中。本项目复用本机 Newton 手模型和求解器，传感器用 Warp 实现。[Tactile Genesis 项目](https://neuroagents-lab.github.io/tactile-genesis/) · [匿名快照 README](https://anonymous.4open.science/r/icra-tactile-genesis/README.md) · [Genesis World](https://github.com/Genesis-Embodied-AI/genesis-world) · [官方 tactile sandbox](https://github.com/Genesis-Embodied-AI/genesis-world/blob/main/examples/sensors/tactile_sandbox.py)

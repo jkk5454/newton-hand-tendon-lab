@@ -9,8 +9,8 @@
 - **两套 Warp 触觉读数**：
   - **默认点探针（`SurfaceTaxels`）**：支持解析球面与封闭三角网格，输出触点世界坐标、表面间隙、朝向筛选后的压入深度、带滞回（0.20 / 0.10 mm）的接触开关，以及含法向弹簧阻尼与库仑限幅的局部三轴力估计。
   - **有限半径探针（`SphereDepthProbes`）**：按模块最近邻点距中位数的一半设定探针半径（1.31–2.02 mm），在 Warp 中检测球与 1.5 mm 闭合皮肤网格相交并输出深度与接触开关，与 Tactile Genesis 的几何定义对齐。
-- **跨仿真器配对回放与 GPU 基准**：在同一组 Flex2 动力学抓球轨迹（指部抓球、掌面贴球各 105 帧 / 3.5 s）上对比 Newton、Sharpa TacMap（CPD）、Isaac Lab TacSL（SDF 力场）与 Genesis 1.4.1（发行版及 Tactile Genesis 论文源码快照），统计接触 IoU、深度/力场差异以及 1–4096 手并行的延迟、吞吐和显存增量。
-- **离线 3D 交互回放、OVRTX 渲染与实验报告**：仓库内已附带预生成的结果数据、图表、H.264 视频以及免环境即可在浏览器或 VS Code 打开的 3D 交互回放。
+- **跨仿真器配对回放与 GPU 基准**：在同一组 Flex2 动力学抓球轨迹（指部抓球、掌面贴球各 105 帧 / 3.5 s）上对比 Newton、Sharpa TacMap（CPD）、Isaac Lab TacSL（SDF 力场）与 Genesis 1.4.1（发行版及 Tactile Genesis 论文源码快照），统计接触 IoU、深度/力场差异以及 1–16,384 手并行的延迟、吞吐和显存增量，并附带对 Tactile Genesis 原文 3×/20× 倍率来源的逐项核对。
+- **离线 3D 交互回放、OVRTX 渲染与实验报告**：仓库内已附带预生成的结果数据、图表、H.264 视频、离线 [HTML 完整报告](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.html) 以及免环境即可在浏览器或 VS Code 打开的 3D 交互回放。
 
 ### 关键实验结果速览
 
@@ -24,7 +24,11 @@
 | Isaac Lab TacSL 解析球（深度、三轴力） | 7.529 | 135,739 | 534,574 | 114 |
 | Newton 三角球对照（深度、开关、三轴力） | 1.109 | 91,407 | 98,079 | 96 |
 
-> 详细分析与数据索引见 [Newton Tactile 全掌触觉报告](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.md) 与 [触觉沙盒技术文档](dexhand-newton-tactile/README.md)。
+- **大批量扩展（4,096–16,384 手，同步延迟 ms/批）**：
+  - **有限半径检测 + 读出（掌面回放，Genesis `max_contacts=64`）**：4,096 / 8,192 / 16,384 手下 Newton 为 `0.279 / 0.526 / 0.986 ms`，Genesis 为 `4.807 / 5.140 / 6.927 ms`（16,384 手下 Newton 约快 7×，5,111,808 个读数开关零分歧、最大深度差 0.000034 mm）。
+  - **指部多方法复测（4,096 / 8,192 / 16,384 手）**：Newton 解析球 `0.171 / 0.300 / 0.557 ms`，Newton 三角球 `41.834 / 82.706 / 164.681 ms`，TacMap 三角球 `1.467 / 2.380 / 4.302 ms`，TacSL 解析球 `7.733 / 7.750 / 8.301 ms`。
+
+> 详细分析、论文 3×/20× 倍率拆解与数据索引见 [Newton Tactile 完整报告（Markdown）](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.md) · [离线报告（HTML）](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.html) · [触觉沙盒技术文档](dexhand-newton-tactile/README.md)。
 
 ---
 
@@ -39,7 +43,7 @@
 │   ├── explore.py                   # 桌面端滑块交互压头沙盒
 │   ├── test_tactile.py              # 符号、滞回、库仑限幅、坐标变换与角速度单元测试
 │   ├── compare_methods.py           # Newton / TacMap / TacSL 同轨迹配对对比
-│   ├── compare_genesis.py           # Genesis 1.4.1 原生传感器同轨迹对比与计时
+│   ├── compare_genesis.py           # Genesis 1.4.1 原生传感器同轨迹对比与计时（支持配置 max_contacts）
 │   ├── summarize_genesis.py         # Genesis 对照指标汇总与出图
 │   ├── compare_sphere_probes.py     # 有限半径探针 Newton vs Genesis 配对与计时
 │   ├── plot_sphere_probes.py        # 皮肤覆盖面积计算与有限半径对比图绘制
@@ -47,7 +51,8 @@
 │   ├── plot_benchmark.py            # 性能曲线、读数对比与同帧力场图绘制
 │   ├── export_replay.py             # 导出离线 3D HTML / VS Code 交互回放、GIF 与 MP4
 │   ├── render_ovrtx.py              # OVRTX 渲染 + 同步触觉图视频合成
-│   ├── NEWTON_TACTILE_REPORT.md     # 全掌触觉仿真与跨引擎对比完整报告
+│   ├── NEWTON_TACTILE_REPORT.md     # 全掌触觉仿真、16k 扩展实验与跨引擎对比完整报告
+│   ├── NEWTON_TACTILE_REPORT.html   # 上述完整报告的离线 HTML 浏览版
 │   ├── README.md                    # 触觉模块详细设计、数据格式与复现命令
 │   └── outputs/                     # 预生成的交互回放、OVRTX 视频、图表与对比数据
 ├── flex2_tendon_newton/             # Xynova Flex2 腱驱控制、手势复现与 Hydroelastic 抓取
@@ -59,7 +64,7 @@
 
 ### 各子项目文档
 
-- [Newton Tactile 全掌触觉报告](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.md) · [触觉程序与复现详情](dexhand-newton-tactile/README.md)
+- [Newton Tactile 全掌触觉报告（Markdown）](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.md) · [离线 HTML 报告](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.html) · [触觉程序与复现详情](dexhand-newton-tactile/README.md)
 - [Xynova Flex2 腱驱仿真](flex2_tendon_newton/README.md)
 - [Shadow Hand 腱驱仿真](shadow_hand_tendon_newton/README.md)
 - [腕指耦合实验](wrist_tendon_lab/README.md)
@@ -147,6 +152,7 @@ DISPLAY=:0 MPLBACKEND=TkAgg "$PY" run.py explore --module PT1 --probe box
 ### 4. 查看与重新导出可视化（离线 3D 回放 / OVRTX 视频）
 
 仓库中已直接提供预生成结果，可直接打开查看：
+- 离线完整实验报告（含图表与 16,384 手扩展结果）：[`NEWTON_TACTILE_REPORT.html`](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.html)
 - 浏览器 3D 交互回放（支持切换指部/掌面、查看深度/力场、拖动球体试触）：[`outputs/flex2-grasp.html`](dexhand-newton-tactile/outputs/flex2-grasp.html)
 - VS Code HTML Preview 专用入口：[`outputs/flex2-grasp.vscode.html`](dexhand-newton-tactile/outputs/flex2-grasp.vscode.html)
 - 动画与渲染视频：[`outputs/flex2-grasp.mp4`](dexhand-newton-tactile/outputs/flex2-grasp.mp4) · [`outputs/ovrtx/flex2-tactile.mp4`](dexhand-newton-tactile/outputs/ovrtx/flex2-tactile.mp4) · [`outputs/comparison/flex2-methods.mp4`](dexhand-newton-tactile/outputs/comparison/flex2-methods.mp4)
