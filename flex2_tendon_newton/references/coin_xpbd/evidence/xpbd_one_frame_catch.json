@@ -1,0 +1,452 @@
+{
+  "world": 15,
+  "seed": 70238196,
+  "first_transfer_events": [
+    {
+      "loop_number": 1,
+      "event": "initial_FF_MF",
+      "frame": 4,
+      "t_s": 0.13333333333333333,
+      "center_palm_mm": [
+        136.7408905029297,
+        18.162593841552734,
+        13.732880592346191
+      ],
+      "pair": [
+        "FF",
+        "MF"
+      ],
+      "held_since": 2,
+      "flip_deg": 6.254542440316133,
+      "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+      "index_to_little_travel_mm": 1.0418432316122974,
+      "pivot_crossing_frame": null
+    }
+  ],
+  "max_streak": 1,
+  "frames": [
+    {
+      "frame": 5,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 2.115033908791956,
+      "ringward_mm": -0.46619415283203125,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 4.638374276504966
+    },
+    {
+      "frame": 6,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 2.801937167486888,
+      "ringward_mm": -1.7491531372070312,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -4.25873209155216
+    },
+    {
+      "frame": 7,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 6.082337244666109,
+      "ringward_mm": -2.6527156829833984,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -5.167734940104884
+    },
+    {
+      "frame": 8,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 5.241668853870585,
+      "ringward_mm": -2.22406005859375,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -1.1870662739394482
+    },
+    {
+      "frame": 9,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 5.326855417475128,
+      "ringward_mm": -2.3483543395996094,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -0.5255892567637059
+    },
+    {
+      "frame": 10,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 5.339045586813132,
+      "ringward_mm": -3.720073699951172,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -6.331431413406626
+    },
+    {
+      "frame": 11,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 5.788570032216706,
+      "ringward_mm": -5.165273666381836,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -10.587295045690485
+    },
+    {
+      "frame": 12,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 8.17522992978802,
+      "ringward_mm": -5.926631927490234,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -11.757941741902862
+    },
+    {
+      "frame": 13,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 8.001181373943757,
+      "ringward_mm": -5.720085144042969,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -11.95299226604821
+    },
+    {
+      "frame": 14,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 18.833519453971473,
+      "ringward_mm": -8.099149703979492,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -12.9820853996202
+    },
+    {
+      "frame": 15,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 26.73868552584081,
+      "ringward_mm": -9.696249008178711,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -14.207814962496348
+    },
+    {
+      "frame": 16,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 11.121401071006312,
+      "ringward_mm": -6.449151992797852,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -13.436764363425189
+    },
+    {
+      "frame": 17,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 17.496998840509697,
+      "ringward_mm": -7.035091400146484,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -13.001364260488472
+    },
+    {
+      "frame": 18,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 27.09397058027243,
+      "ringward_mm": -8.400362014770508,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -11.789723736692967
+    },
+    {
+      "frame": 19,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 30.369429253525162,
+      "ringward_mm": -9.082664489746094,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -12.237429096217385
+    },
+    {
+      "frame": 20,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 28.422317867914167,
+      "ringward_mm": -8.897445678710938,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -12.557870539804643
+    },
+    {
+      "frame": 21,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 24.437938083176334,
+      "ringward_mm": -7.63441276550293,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -11.432102296725574
+    },
+    {
+      "frame": 22,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 20.151908410279606,
+      "ringward_mm": -3.3696460723876953,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": -5.107411881962625
+    },
+    {
+      "frame": 23,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 19.996399729157943,
+      "ringward_mm": -0.007816314697265625,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 3.888335709331694
+    },
+    {
+      "frame": 24,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 3.893520042165638,
+      "ringward_mm": -0.5184326171875,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 10.91198765985429
+    },
+    {
+      "frame": 25,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 1.8655089725479035,
+      "ringward_mm": 0.12572097778320312,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 14.831123439122125
+    },
+    {
+      "frame": 26,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 6.5996756637814045,
+      "ringward_mm": -0.6328926086425781,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 17.372878879765818
+    },
+    {
+      "frame": 27,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 10.322550431728912,
+      "ringward_mm": -2.203845977783203,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 19.50645012772747
+    },
+    {
+      "frame": 28,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 1.6584573656371506,
+      "ringward_mm": -0.3084564208984375,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 19.94437803922231
+    },
+    {
+      "frame": 29,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 43.59147656016958,
+      "ringward_mm": 7.206872940063477,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 18.15911808978731
+    },
+    {
+      "frame": 30,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 124.59317462090388,
+      "ringward_mm": 11.354472160339355,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 14.081282757728246
+    },
+    {
+      "frame": 31,
+      "qualified_frames": 0,
+      "opposed_N": 0.0132296709343791,
+      "turn_from_initial_grip_deg": 135.8786429044067,
+      "ringward_mm": 12.139351844787598,
+      "shared_middle_ring_steps": 2,
+      "dorsal_clearance_mm": 9.05981555514094
+    },
+    {
+      "frame": 32,
+      "qualified_frames": 0,
+      "opposed_N": 0.008015649393200874,
+      "turn_from_initial_grip_deg": 143.80412197890396,
+      "ringward_mm": 16.056068897247314,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 1.8823338525852797
+    },
+    {
+      "frame": 33,
+      "qualified_frames": 1,
+      "opposed_N": 0.018880387768149376,
+      "turn_from_initial_grip_deg": 175.13689764342195,
+      "ringward_mm": 18.80233657360077,
+      "shared_middle_ring_steps": 1,
+      "dorsal_clearance_mm": 6.251456689504336
+    },
+    {
+      "frame": 34,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 175.2196889908638,
+      "ringward_mm": 20.18143057823181,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 28.350687510590465
+    },
+    {
+      "frame": 35,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 173.93472738730088,
+      "ringward_mm": 16.509172201156616,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 45.4713864227713
+    },
+    {
+      "frame": 36,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 173.00394311063081,
+      "ringward_mm": 15.254982471466064,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 38.09172848250962
+    },
+    {
+      "frame": 37,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 139.13380822191115,
+      "ringward_mm": 16.851064443588257,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 24.55165623020714
+    },
+    {
+      "frame": 38,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 95.72715413706788,
+      "ringward_mm": 15.061442375183105,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 14.928240610984574
+    },
+    {
+      "frame": 39,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 104.22757888504988,
+      "ringward_mm": 15.769381761550903,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 14.49518895899488
+    },
+    {
+      "frame": 40,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 91.53152452925113,
+      "ringward_mm": 19.015536308288574,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 14.40894488430398
+    },
+    {
+      "frame": 41,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 87.074908688326,
+      "ringward_mm": 24.64221477508545,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 16.077765981865088
+    },
+    {
+      "frame": 42,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 82.27047628506497,
+      "ringward_mm": 29.35295581817627,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 15.789503532486641
+    },
+    {
+      "frame": 43,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 87.8290064598444,
+      "ringward_mm": 30.57648277282715,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 14.100919943109904
+    },
+    {
+      "frame": 44,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 91.39242489963465,
+      "ringward_mm": 25.49597692489624,
+      "shared_middle_ring_steps": 2,
+      "dorsal_clearance_mm": 14.167870635209422
+    },
+    {
+      "frame": 45,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 91.20468207719746,
+      "ringward_mm": 26.81624984741211,
+      "shared_middle_ring_steps": 3,
+      "dorsal_clearance_mm": 14.168792656855418
+    },
+    {
+      "frame": 46,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 88.67184704477019,
+      "ringward_mm": 28.944560050964355,
+      "shared_middle_ring_steps": 8,
+      "dorsal_clearance_mm": 14.005426136512805
+    },
+    {
+      "frame": 47,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 81.2946002124155,
+      "ringward_mm": 31.42018699645996,
+      "shared_middle_ring_steps": 2,
+      "dorsal_clearance_mm": 14.416208133371532
+    },
+    {
+      "frame": 48,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 69.49141847485362,
+      "ringward_mm": 31.464845657348633,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 24.526604409141797
+    },
+    {
+      "frame": 49,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 54.9861141504125,
+      "ringward_mm": 18.126413822174072,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 51.96911327500129
+    },
+    {
+      "frame": 50,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 52.89212958390201,
+      "ringward_mm": -4.841022491455078,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 72.61676947317348
+    },
+    {
+      "frame": 51,
+      "qualified_frames": 0,
+      "opposed_N": 0.0,
+      "turn_from_initial_grip_deg": 65.05846967368858,
+      "ringward_mm": -29.609153747558594,
+      "shared_middle_ring_steps": 0,
+      "dorsal_clearance_mm": 71.99962508232775
+    }
+  ]
+}

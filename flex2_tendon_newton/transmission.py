@@ -40,6 +40,31 @@ def span(q: float, a: float, b: float, r: float):
     return wp.vec2(length-a-b, moment)
 
 
+@wp.func
+def delivered(x: float, dl: float, bend: float, actual: wp.array[float],
+              old_x: float, old_y: float, old_z: float):
+    """Forward cable law shared by the compensated demo and direct winch control."""
+    stroke = wp.clamp(x, -actual[10], actual[10])
+    dx = stroke - old_x
+    limit = wp.sign(dx)*actual[7]
+    z = limit + (old_z-limit)*wp.exp(-wp.abs(dx)/actual[7])
+    y = wp.clamp(old_y, stroke-actual[5], stroke+actual[5])
+    elongation = y+dl+actual[8]/actual[0]-actual[4]
+    proximal = float(0)
+    if elongation > 0.0:
+        proximal = wp.max(0.0, actual[0]*elongation-actual[6]*z/actual[7])
+    efficiency = wp.exp(-actual[1]*(actual[2]+actual[3]*bend))
+    return wp.vec4(stroke, y, z, wp.clamp(efficiency*proximal, 0.0, actual[9]))
+
+
+@wp.func
+def differential_pull(elongation: float, velocity: float, coupling: float):
+    pull = float(0)
+    if elongation > 0.0 and coupling > 0.0:
+        pull = wp.clamp(coupling*elongation+2.0*velocity, 0.0, 12.0)
+    return pull
+
+
 @wp.kernel
 def transmission(q: wp.array[float], qd: wp.array[float], indices: wp.array2d[int],
                  target: wp.array[float], geometry: wp.array2d[float], actual: wp.array[float], estimate: wp.array[float],
@@ -84,16 +109,10 @@ def transmission(q: wp.array[float], qd: wp.array[float], indices: wp.array2d[in
         x = wp.clamp(x, -actual[10], actual[10])
         dx = x-old_x
         direction = wp.sign(dx)
-        z = direction*actual[7] + (z-direction*actual[7])*wp.exp(-wp.abs(dx)/actual[7])
+        state = delivered(x, dl, wp.abs(qa)+wp.abs(qb), actual, old_x, old_y, z)
+        x, y, z, distal = state[0], state[1], state[2], state[3]
         z_hat = direction*estimate[7] + (z_hat-direction*estimate[7])*wp.exp(-wp.abs(dx)/estimate[7])
-        y = wp.clamp(old_y, x-actual[5], x+actual[5])
         y_hat = wp.clamp(y_hat, x-estimate[5], x+estimate[5])
-        elongation = y+dl+actual[8]/actual[0]-actual[4]
-        proximal = float(0)
-        if elongation > 0.0:
-            proximal = wp.max(0.0, actual[0]*elongation-actual[6]*z/actual[7])
-        eta = wp.exp(-actual[1]*(actual[2]+actual[3]*(wp.abs(qa)+wp.abs(qb))))
-        distal = wp.clamp(eta*proximal, 0.0, actual[9])
         tension[env, cable] = distal
         motor[env, cable] = x
         memory[env, cable, 0] = x
@@ -110,9 +129,7 @@ def transmission(q: wp.array[float], qd: wp.array[float], indices: wp.array2d[in
         sgn = 1.0-2.0*float(side)
         elongation = sgn*radius*(qa-qb)
         velocity = sgn*radius*(qd[i]-qd[j])
-        pull = float(0)
-        if elongation > 0.0 and coupling > 0.0:
-            pull = wp.clamp(coupling*elongation+2.0*velocity, 0.0, 12.0)
+        pull = differential_pull(elongation, velocity, coupling)
         coupling_tension[env, 2*finger+side] = pull
         tau_a -= sgn*radius*pull
         tau_b += sgn*radius*pull

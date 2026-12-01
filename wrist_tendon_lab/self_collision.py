@@ -10,7 +10,8 @@ def imported_colliders(builder):
 
 
 class HandRigidContacts:
-    def __init__(self, model, hand_colliders, backing_pairs=()):
+    def __init__(self, model, hand_colliders, backing_pairs=(), *,
+                 rigid_contact_max=2048, max_triangle_pairs=131072, deterministic=False):
         self.shape_bodies = model.shape_body.numpy()
         self.body_labels = [name.rsplit('/', 1)[-1] for name in model.body_label]
         self.hand_shapes = np.zeros(model.shape_count, dtype=bool)
@@ -29,9 +30,11 @@ class HandRigidContacts:
                 raise ValueError('Self-collision is enabled but the hand has no eligible shape pairs')
         self.self_pair_count = len(pairs)
         pairs.extend(backing_pairs)
+        settings = {'deterministic': True} if deterministic else {}
         self.pipeline = newton.CollisionPipeline(
             model, broad_phase='explicit', shape_pairs_filtered=wp.array(pairs, dtype=wp.vec2i, device=model.device),
-            reduce_contacts=True, rigid_contact_max=2048, max_triangle_pairs=131072,
+            reduce_contacts=True, rigid_contact_max=rigid_contact_max, max_triangle_pairs=max_triangle_pairs,
+            **settings,
         )
         self.contacts = self.pipeline.contacts()
 

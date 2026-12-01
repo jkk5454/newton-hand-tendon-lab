@@ -1,0 +1,2305 @@
+{
+  "schema": "flex2.dorsal_palmar_coin_loop.v1",
+  "geometry_definition": "WR2 coordinates. Signed palmar depth is the z height of the four proximal bone centerlines interpolated at the coin x and y minus coin z. Indexward lane is 0 at the LF MCP and 1 at the FF MCP.",
+  "thumb_transport_definition": "Signed indexward motion sums the measured palm-relative coin displacement of individual physics substeps while the thumb load is >=0.012 N; it indicates load concurrent with travel.",
+  "requested_loops": 10,
+  "certified_loops": 7,
+  "meets_target": false,
+  "completed_loop_details": [
+    {
+      "number": 1,
+      "ends_at_frame": 237,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            138.6723296255434,
+            18.247805293437697,
+            17.543459889985616
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 7.69320522367809,
+          "minimum_opposed_force_over_hold_N": 0.38689389282837033,
+          "index_to_little_travel_mm": 1.0984231449743618,
+          "pivot_crossing_frame": null
+        },
+        {
+          "loop_number": 1,
+          "event": "out_MF_RF",
+          "frame": 59,
+          "t_s": 1.9666666666666666,
+          "center_palm_mm": [
+            143.8946769220042,
+            -4.50416795883425,
+            25.79561982031392
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 53,
+          "flip_deg": 170.8097793918614,
+          "minimum_opposed_force_over_hold_N": 0.11797897190642699,
+          "index_to_little_travel_mm": 22.751973252271945,
+          "pivot_crossing_frame": 39
+        },
+        {
+          "loop_number": 1,
+          "event": "out_RF_LF",
+          "frame": 76,
+          "t_s": 2.533333333333333,
+          "center_palm_mm": [
+            145.2218793096876,
+            -28.936383642681093,
+            7.125305226113252
+          ],
+          "pair": [
+            "RF",
+            "LF"
+          ],
+          "held_since": 70,
+          "flip_deg": 172.36726742525374,
+          "minimum_opposed_force_over_hold_N": 0.4398575266687486,
+          "index_to_little_travel_mm": 24.43221568384684,
+          "pivot_crossing_frame": 62
+        },
+        {
+          "loop_number": 1,
+          "event": "thumb_pickup",
+          "frame": 104,
+          "t_s": 3.466666666666667,
+          "center_palm_mm": [
+            116.335929785832,
+            -18.254910155779918,
+            -16.750212747859933
+          ],
+          "held_since": 104,
+          "indexward_mm": 10.681473486901176,
+          "lane": 0.21398006394161528,
+          "palmar_depth_mm": 23.53299642097374,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+          "thumb_load_N": 0.014488025831211363,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 5,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": false
+        },
+        {
+          "loop_number": 1,
+          "event": "little_release",
+          "frame": 125,
+          "t_s": 4.166666666666667,
+          "center_palm_mm": [
+            111.58691442501309,
+            -12.730040971407744,
+            -20.270482473195056
+          ],
+          "held_since": 124,
+          "indexward_mm": 16.206342671273347,
+          "lane": 0.3074222552057107,
+          "palmar_depth_mm": 29.520573720771228,
+          "signed_indexward_travel_while_thumb_loaded_mm": -0.315073369658295,
+          "thumb_load_N": 0.45930026740756813,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 29,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 1,
+          "event": "palmar_carry",
+          "frame": 138,
+          "t_s": 4.6,
+          "center_palm_mm": [
+            117.65154899040284,
+            -4.9877240998592045,
+            -20.620056900138543
+          ],
+          "held_since": 137,
+          "indexward_mm": 23.94865954282189,
+          "lane": 0.42941124149127985,
+          "palmar_depth_mm": 31.042920210822416,
+          "signed_indexward_travel_while_thumb_loaded_mm": 6.805427415271905,
+          "thumb_load_N": 1.1480407437249391,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 32,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 1,
+          "event": "index_receives",
+          "frame": 195,
+          "t_s": 6.5,
+          "center_palm_mm": [
+            126.06070825451238,
+            26.13974485547498,
+            -32.025972011576265
+          ],
+          "held_since": 195,
+          "indexward_mm": 55.07612849815607,
+          "lane": 0.9201490446491203,
+          "palmar_depth_mm": 40.075281311068,
+          "signed_indexward_travel_while_thumb_loaded_mm": 25.89685973982109,
+          "thumb_load_N": 0.6080869964672079,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 31,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 1,
+          "event": "return_FF_MF",
+          "frame": 237,
+          "t_s": 7.9,
+          "center_palm_mm": [
+            156.42166252748618,
+            20.921754759133716,
+            7.400337422936408
+          ],
+          "held_since": 231,
+          "indexward_mm": 49.85813840181481,
+          "lane": 0.8383841092454525,
+          "palmar_depth_mm": -5.2333310529002715,
+          "signed_indexward_travel_while_thumb_loaded_mm": 23.18621307108511,
+          "thumb_load_N": 0.0,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true,
+          "minimum_opposed_force_over_hold_N": 0.030516023900487493
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "ends_at_frame": 846,
+      "events": [
+        {
+          "loop_number": 2,
+          "event": "out_MF_RF",
+          "frame": 459,
+          "t_s": 15.3,
+          "center_palm_mm": [
+            163.30395483609243,
+            4.304175963541398,
+            13.790497120278575
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 453,
+          "flip_deg": 172.55596549237922,
+          "minimum_opposed_force_over_hold_N": 0.10118657880967967,
+          "index_to_little_travel_mm": 16.61757879559232,
+          "pivot_crossing_frame": 441
+        },
+        {
+          "loop_number": 2,
+          "event": "out_RF_LF",
+          "frame": 481,
+          "t_s": 16.033333333333335,
+          "center_palm_mm": [
+            173.97499742631368,
+            -23.963046203827854,
+            -27.064069662011413
+          ],
+          "pair": [
+            "RF",
+            "LF"
+          ],
+          "held_since": 475,
+          "flip_deg": 172.03251746199194,
+          "minimum_opposed_force_over_hold_N": 0.0369413918535544,
+          "index_to_little_travel_mm": 28.26722216736925,
+          "pivot_crossing_frame": 470
+        },
+        {
+          "loop_number": 2,
+          "event": "thumb_pickup",
+          "frame": 549,
+          "t_s": 18.3,
+          "center_palm_mm": [
+            104.19299900291918,
+            -15.95987972567765,
+            -36.76280135384263
+          ],
+          "held_since": 549,
+          "indexward_mm": 8.003166478150204,
+          "lane": 0.2574139727929748,
+          "palmar_depth_mm": 44.26927205978152,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+          "thumb_load_N": 0.21265754797368153,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 4,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": false
+        },
+        {
+          "loop_number": 2,
+          "event": "little_release",
+          "frame": 711,
+          "t_s": 23.7,
+          "center_palm_mm": [
+            112.49370588947845,
+            -5.776442404036431,
+            -20.50059612617998
+          ],
+          "held_since": 710,
+          "indexward_mm": 18.186603799791424,
+          "lane": 0.4175146670035746,
+          "palmar_depth_mm": 30.82956453473694,
+          "signed_indexward_travel_while_thumb_loaded_mm": 4.198628742671673,
+          "thumb_load_N": 0.024745491138588996,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 2,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 2,
+          "event": "palmar_carry",
+          "frame": 719,
+          "t_s": 23.966666666666665,
+          "center_palm_mm": [
+            117.65843444206583,
+            -1.4178131949769899,
+            -24.648463275267076
+          ],
+          "held_since": 718,
+          "indexward_mm": 22.545233008850865,
+          "lane": 0.48314160784181803,
+          "palmar_depth_mm": 35.49631537249287,
+          "signed_indexward_travel_while_thumb_loaded_mm": 7.80272440089336,
+          "thumb_load_N": 0.06667158790098945,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 1,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 2,
+          "event": "index_receives",
+          "frame": 753,
+          "t_s": 25.1,
+          "center_palm_mm": [
+            130.08987214705658,
+            33.57343753097291,
+            -35.883888566290025
+          ],
+          "held_since": 753,
+          "indexward_mm": 57.53648373480077,
+          "lane": 1.0375216981359057,
+          "palmar_depth_mm": 35.7906524655036,
+          "signed_indexward_travel_while_thumb_loaded_mm": 25.496704760367273,
+          "thumb_load_N": 0.07261092561793626,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 4,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 2,
+          "event": "return_FF_MF",
+          "frame": 846,
+          "t_s": 28.2,
+          "center_palm_mm": [
+            152.03500845676228,
+            25.172400167961655,
+            5.904545579670531
+          ],
+          "held_since": 840,
+          "indexward_mm": 49.13544637178951,
+          "lane": 0.9039888006855014,
+          "palmar_depth_mm": -2.7998670680005127,
+          "signed_indexward_travel_while_thumb_loaded_mm": 23.23741901818858,
+          "thumb_load_N": 0.0,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true,
+          "minimum_opposed_force_over_hold_N": 0.06598044123758445
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "ends_at_frame": 1054,
+      "events": [
+        {
+          "loop_number": 3,
+          "event": "out_MF_RF",
+          "frame": 879,
+          "t_s": 29.3,
+          "center_palm_mm": [
+            154.1623804238508,
+            -3.363686866699805,
+            11.105062715015805
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 873,
+          "flip_deg": 159.6532137976318,
+          "minimum_opposed_force_over_hold_N": 0.06060437225750385,
+          "index_to_little_travel_mm": 28.53608703466146,
+          "pivot_crossing_frame": 870
+        },
+        {
+          "loop_number": 3,
+          "event": "out_RF_LF",
+          "frame": 901,
+          "t_s": 30.033333333333335,
+          "center_palm_mm": [
+            144.43463276495638,
+            -25.811210931158787,
+            0.993112228763686
+          ],
+          "pair": [
+            "RF",
+            "LF"
+          ],
+          "held_since": 895,
+          "flip_deg": 171.0794657113539,
+          "minimum_opposed_force_over_hold_N": 0.21337176200875663,
+          "index_to_little_travel_mm": 22.44752406445898,
+          "pivot_crossing_frame": 886
+        },
+        {
+          "loop_number": 3,
+          "event": "thumb_pickup",
+          "frame": 947,
+          "t_s": 31.566666666666666,
+          "center_palm_mm": [
+            108.15464494795215,
+            -10.6425868660443,
+            -19.695362381592382
+          ],
+          "held_since": 947,
+          "indexward_mm": 15.168624065114486,
+          "lane": 0.33306468282303103,
+          "palmar_depth_mm": 29.445028705265905,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+          "thumb_load_N": 0.10934720051645526,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 9,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 3,
+          "event": "little_release",
+          "frame": 949,
+          "t_s": 31.633333333333333,
+          "center_palm_mm": [
+            109.90488629120837,
+            -10.938837603440769,
+            -21.066182107077616
+          ],
+          "held_since": 948,
+          "indexward_mm": 14.872373327718018,
+          "lane": 0.3269538149260215,
+          "palmar_depth_mm": 30.7805805361866,
+          "signed_indexward_travel_while_thumb_loaded_mm": -0.29112613229922246,
+          "thumb_load_N": 0.36398364383004866,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 30,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 3,
+          "event": "palmar_carry",
+          "frame": 967,
+          "t_s": 32.233333333333334,
+          "center_palm_mm": [
+            117.43201450085509,
+            6.4449328327619435,
+            -33.84527545046104
+          ],
+          "held_since": 966,
+          "indexward_mm": 32.25614376392073,
+          "lane": 0.6063578683997188,
+          "palmar_depth_mm": 45.62916740477293,
+          "signed_indexward_travel_while_thumb_loaded_mm": 9.08404894859545,
+          "thumb_load_N": 0.058066472974826006,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 3,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 3,
+          "event": "index_receives",
+          "frame": 980,
+          "t_s": 32.666666666666664,
+          "center_palm_mm": [
+            127.37511683959879,
+            39.089711252340265,
+            -22.20057224069457
+          ],
+          "held_since": 980,
+          "indexward_mm": 64.90092218349905,
+          "lane": 1.1248012174271265,
+          "palmar_depth_mm": 24.527835756895126,
+          "signed_indexward_travel_while_thumb_loaded_mm": 26.134796761004516,
+          "thumb_load_N": 0.10886364915144303,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 8,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 3,
+          "event": "return_FF_MF",
+          "frame": 1054,
+          "t_s": 35.13333333333333,
+          "center_palm_mm": [
+            154.99437479556173,
+            24.99194252841856,
+            5.887917544951344
+          ],
+          "held_since": 1048,
+          "indexward_mm": 50.803153459577345,
+          "lane": 0.9019896095769536,
+          "palmar_depth_mm": -9.609327284079775,
+          "signed_indexward_travel_while_thumb_loaded_mm": 26.706595078540282,
+          "thumb_load_N": 0.0,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true,
+          "minimum_opposed_force_over_hold_N": 0.023417035872627313
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "ends_at_frame": 1448,
+      "events": [
+        {
+          "loop_number": 4,
+          "event": "out_MF_RF",
+          "frame": 1112,
+          "t_s": 37.06666666666667,
+          "center_palm_mm": [
+            142.35335867584192,
+            0.38609926318158505,
+            14.088958130096605
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 1106,
+          "flip_deg": 165.96942074153324,
+          "minimum_opposed_force_over_hold_N": 0.3355366634075382,
+          "index_to_little_travel_mm": 24.605843265236974,
+          "pivot_crossing_frame": 1104
+        },
+        {
+          "loop_number": 4,
+          "event": "out_RF_LF",
+          "frame": 1162,
+          "t_s": 38.733333333333334,
+          "center_palm_mm": [
+            145.21723903917356,
+            -20.677840329236002,
+            -9.660021416931702
+          ],
+          "pair": [
+            "RF",
+            "LF"
+          ],
+          "held_since": 1156,
+          "flip_deg": 169.41983992429238,
+          "minimum_opposed_force_over_hold_N": 0.17422934805738427,
+          "index_to_little_travel_mm": 21.063939592417587,
+          "pivot_crossing_frame": 1147
+        },
+        {
+          "loop_number": 4,
+          "event": "thumb_pickup",
+          "frame": 1232,
+          "t_s": 41.06666666666667,
+          "center_palm_mm": [
+            107.74901592381202,
+            -8.652397403083521,
+            -28.728612370021708
+          ],
+          "held_since": 1232,
+          "indexward_mm": 12.025442926152481,
+          "lane": 0.3722299811413249,
+          "palmar_depth_mm": 38.71520567237572,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+          "thumb_load_N": 0.20098283720364926,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 10,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": false
+        },
+        {
+          "loop_number": 4,
+          "event": "little_release",
+          "frame": 1246,
+          "t_s": 41.53333333333333,
+          "center_palm_mm": [
+            113.31822738731792,
+            13.795955506149113,
+            -28.567334084879533
+          ],
+          "held_since": 1245,
+          "indexward_mm": 34.47379583538512,
+          "lane": 0.7264455989457542,
+          "palmar_depth_mm": 39.93856382011972,
+          "signed_indexward_travel_while_thumb_loaded_mm": 5.364129779176047,
+          "thumb_load_N": 0.3385478086011572,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 1,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 4,
+          "event": "palmar_carry",
+          "frame": 1249,
+          "t_s": 41.63333333333333,
+          "center_palm_mm": [
+            116.57061829845925,
+            15.695995912027861,
+            -30.427873207042786
+          ],
+          "held_since": 1248,
+          "indexward_mm": 36.37383624126386,
+          "lane": 0.7552091149500173,
+          "palmar_depth_mm": 41.54576485067295,
+          "signed_indexward_travel_while_thumb_loaded_mm": 7.075687030564043,
+          "thumb_load_N": 2.2298601387147055,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 12,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 4,
+          "event": "index_receives",
+          "frame": 1259,
+          "t_s": 41.96666666666667,
+          "center_palm_mm": [
+            113.6357247160726,
+            34.528092400375996,
+            -33.26559436483858
+          ],
+          "held_since": 1259,
+          "indexward_mm": 55.205932729612,
+          "lane": 1.0527905815020662,
+          "palmar_depth_mm": 42.317170621590584,
+          "signed_indexward_travel_while_thumb_loaded_mm": 25.54945518332586,
+          "thumb_load_N": 1.1384210658324998,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 32,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 4,
+          "event": "return_FF_MF",
+          "frame": 1448,
+          "t_s": 48.266666666666666,
+          "center_palm_mm": [
+            149.34994540266123,
+            25.319722928956555,
+            -3.0294525943962354
+          ],
+          "held_since": 1442,
+          "indexward_mm": 45.99756325819256,
+          "lane": 0.907015380252935,
+          "palmar_depth_mm": -2.005073575971367,
+          "signed_indexward_travel_while_thumb_loaded_mm": 22.226837216463746,
+          "thumb_load_N": 0.0,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true,
+          "minimum_opposed_force_over_hold_N": 0.3131663471836598
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "ends_at_frame": 1953,
+      "events": [
+        {
+          "loop_number": 5,
+          "event": "out_MF_RF",
+          "frame": 1515,
+          "t_s": 50.5,
+          "center_palm_mm": [
+            141.8568024605497,
+            -2.0052164528121876,
+            22.451266549010604
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 1509,
+          "flip_deg": 153.8358663675853,
+          "minimum_opposed_force_over_hold_N": 0.05398383825097232,
+          "index_to_little_travel_mm": 27.324939381768743,
+          "pivot_crossing_frame": 1503
+        },
+        {
+          "loop_number": 5,
+          "event": "out_RF_LF",
+          "frame": 1542,
+          "t_s": 51.4,
+          "center_palm_mm": [
+            154.8794890534798,
+            -22.734575504717373,
+            -12.010280272722284
+          ],
+          "pair": [
+            "RF",
+            "LF"
+          ],
+          "held_since": 1536,
+          "flip_deg": 174.2106098827261,
+          "minimum_opposed_force_over_hold_N": 0.03717196196853986,
+          "index_to_little_travel_mm": 20.729359051905185,
+          "pivot_crossing_frame": 1522
+        },
+        {
+          "loop_number": 5,
+          "event": "thumb_pickup",
+          "frame": 1620,
+          "t_s": 54.0,
+          "center_palm_mm": [
+            114.3249611474402,
+            -17.006755597164684,
+            -27.353320957129082
+          ],
+          "held_since": 1620,
+          "indexward_mm": 5.727819907552689,
+          "lane": 0.23596248217480356,
+          "palmar_depth_mm": 33.862349217116105,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+          "thumb_load_N": 0.14765758280109548,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 6,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": false
+        },
+        {
+          "loop_number": 5,
+          "event": "little_release",
+          "frame": 1652,
+          "t_s": 55.06666666666667,
+          "center_palm_mm": [
+            116.76738420214423,
+            -9.73566216383996,
+            -27.24411979911176
+          ],
+          "held_since": 1651,
+          "indexward_mm": 12.998913340877413,
+          "lane": 0.3477270056926111,
+          "palmar_depth_mm": 37.101753195058045,
+          "signed_indexward_travel_while_thumb_loaded_mm": 2.2664181767852742,
+          "thumb_load_N": 0.8761633857247733,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 27,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 5,
+          "event": "palmar_carry",
+          "frame": 1711,
+          "t_s": 57.03333333333333,
+          "center_palm_mm": [
+            125.29223750904498,
+            12.731052153391715,
+            -32.35734583771639
+          ],
+          "held_since": 1710,
+          "indexward_mm": 35.465627658109085,
+          "lane": 0.7087105291827994,
+          "palmar_depth_mm": 42.796298833652465,
+          "signed_indexward_travel_while_thumb_loaded_mm": 13.321661519160816,
+          "thumb_load_N": 0.09866261183905374,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 5,
+          "event": "index_receives",
+          "frame": 1745,
+          "t_s": 58.166666666666664,
+          "center_palm_mm": [
+            125.10253788358489,
+            34.59200086948845,
+            -36.339437031300925
+          ],
+          "held_since": 1745,
+          "indexward_mm": 57.32657637420583,
+          "lane": 1.0541930298232716,
+          "palmar_depth_mm": 40.493668011978414,
+          "signed_indexward_travel_while_thumb_loaded_mm": 25.435542847168943,
+          "thumb_load_N": 0.03698675364231639,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 7,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 5,
+          "event": "return_FF_MF",
+          "frame": 1953,
+          "t_s": 65.1,
+          "center_palm_mm": [
+            152.7676952960931,
+            21.511247328994404,
+            1.9951585324919276
+          ],
+          "held_since": 1947,
+          "indexward_mm": 44.24582283371178,
+          "lane": 0.8474436463552112,
+          "palmar_depth_mm": 1.8597294181121795,
+          "signed_indexward_travel_while_thumb_loaded_mm": 25.45923419626151,
+          "thumb_load_N": 0.0,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true,
+          "minimum_opposed_force_over_hold_N": 0.5070466078609185
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "ends_at_frame": 2434,
+      "events": [
+        {
+          "loop_number": 6,
+          "event": "out_MF_RF",
+          "frame": 2009,
+          "t_s": 66.96666666666667,
+          "center_palm_mm": [
+            140.40439793377527,
+            -0.9694823697383794,
+            13.971958903602907
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 2003,
+          "flip_deg": 176.82399872324763,
+          "minimum_opposed_force_over_hold_N": 0.07512070319500365,
+          "index_to_little_travel_mm": 22.480729698732784,
+          "pivot_crossing_frame": 1979
+        },
+        {
+          "loop_number": 6,
+          "event": "out_RF_LF",
+          "frame": 2056,
+          "t_s": 68.53333333333333,
+          "center_palm_mm": [
+            147.0917559450088,
+            -24.670232351475413,
+            3.1971782878874517
+          ],
+          "pair": [
+            "RF",
+            "LF"
+          ],
+          "held_since": 2050,
+          "flip_deg": 164.63569836784984,
+          "minimum_opposed_force_over_hold_N": 0.033866442330247826,
+          "index_to_little_travel_mm": 23.700749981737033,
+          "pivot_crossing_frame": 2042
+        },
+        {
+          "loop_number": 6,
+          "event": "thumb_pickup",
+          "frame": 2136,
+          "t_s": 71.2,
+          "center_palm_mm": [
+            117.34663209625259,
+            -18.08236478767807,
+            -28.087038809087872
+          ],
+          "held_since": 2136,
+          "indexward_mm": 6.587867563797342,
+          "lane": 0.21833068926339083,
+          "palmar_depth_mm": 34.10246422330917,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+          "thumb_load_N": 0.5641643169952106,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 28,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": false
+        },
+        {
+          "loop_number": 6,
+          "event": "little_release",
+          "frame": 2160,
+          "t_s": 72.0,
+          "center_palm_mm": [
+            121.39584287141072,
+            -18.287164250722576,
+            -28.225991940308866
+          ],
+          "held_since": 2159,
+          "indexward_mm": 6.383068100752837,
+          "lane": 0.2218064562379379,
+          "palmar_depth_mm": 27.933742177683563,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.10327287377122829,
+          "thumb_load_N": 0.6116601591081452,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 25,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 6,
+          "event": "palmar_carry",
+          "frame": 2240,
+          "t_s": 74.66666666666667,
+          "center_palm_mm": [
+            123.19967082449435,
+            9.74425925613758,
+            -30.86956617958372
+          ],
+          "held_since": 2239,
+          "indexward_mm": 34.414491607612995,
+          "lane": 0.6606111584525238,
+          "palmar_depth_mm": 42.3399384603008,
+          "signed_indexward_travel_while_thumb_loaded_mm": 9.146942182607487,
+          "thumb_load_N": 0.052535187221899496,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 6,
+          "event": "index_receives",
+          "frame": 2263,
+          "t_s": 75.43333333333334,
+          "center_palm_mm": [
+            130.7694891527283,
+            33.18762013025252,
+            -25.045255697872005
+          ],
+          "held_since": 2263,
+          "indexward_mm": 57.85785248172793,
+          "lane": 1.0315000971521595,
+          "palmar_depth_mm": 29.58442058007146,
+          "signed_indexward_travel_while_thumb_loaded_mm": 26.25244773308127,
+          "thumb_load_N": 0.4972755330923535,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 30,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 6,
+          "event": "return_FF_MF",
+          "frame": 2434,
+          "t_s": 81.13333333333334,
+          "center_palm_mm": [
+            136.08036178546064,
+            22.603369218865264,
+            10.18714270539918
+          ],
+          "held_since": 2428,
+          "indexward_mm": 47.273601570340674,
+          "lane": 0.8637334716925338,
+          "palmar_depth_mm": -1.188915389593875,
+          "signed_indexward_travel_while_thumb_loaded_mm": 25.85451314428139,
+          "thumb_load_N": 0.0,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true,
+          "minimum_opposed_force_over_hold_N": 0.03801616864500268
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "ends_at_frame": 2745,
+      "events": [
+        {
+          "loop_number": 7,
+          "event": "out_MF_RF",
+          "frame": 2491,
+          "t_s": 83.03333333333333,
+          "center_palm_mm": [
+            142.54662446466858,
+            -4.379635737847616,
+            19.525405282023478
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 2485,
+          "flip_deg": 168.9127072855235,
+          "minimum_opposed_force_over_hold_N": 0.5974836915041128,
+          "index_to_little_travel_mm": 26.983004956712882,
+          "pivot_crossing_frame": 2460
+        },
+        {
+          "loop_number": 7,
+          "event": "out_RF_LF",
+          "frame": 2526,
+          "t_s": 84.2,
+          "center_palm_mm": [
+            126.32841072513595,
+            -21.936388828567658,
+            5.2144821836304365
+          ],
+          "pair": [
+            "RF",
+            "LF"
+          ],
+          "held_since": 2520,
+          "flip_deg": 173.38761102940407,
+          "minimum_opposed_force_over_hold_N": 0.0520448779014671,
+          "index_to_little_travel_mm": 17.556753090720044,
+          "pivot_crossing_frame": 2499
+        },
+        {
+          "loop_number": 7,
+          "event": "thumb_pickup",
+          "frame": 2561,
+          "t_s": 85.36666666666666,
+          "center_palm_mm": [
+            119.62643298269035,
+            -14.444661373518159,
+            -13.237776357212905
+          ],
+          "held_since": 2561,
+          "indexward_mm": 7.491727455049499,
+          "lane": 0.27527391557636216,
+          "palmar_depth_mm": 18.189195114253465,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+          "thumb_load_N": 0.549710132398148,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 27,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": false
+        },
+        {
+          "loop_number": 7,
+          "event": "little_release",
+          "frame": 2573,
+          "t_s": 85.76666666666667,
+          "center_palm_mm": [
+            120.41976741472966,
+            -9.85884939388994,
+            -22.427360467659057
+          ],
+          "held_since": 2572,
+          "indexward_mm": 12.077539434677718,
+          "lane": 0.3513851385237152,
+          "palmar_depth_mm": 31.116485251321066,
+          "signed_indexward_travel_while_thumb_loaded_mm": 0.04967843973993169,
+          "thumb_load_N": 1.0207731133489772,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 29,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 7,
+          "event": "palmar_carry",
+          "frame": 2616,
+          "t_s": 87.2,
+          "center_palm_mm": [
+            119.70735592636662,
+            -2.3963451341301663,
+            -18.930011555156458
+          ],
+          "held_since": 2615,
+          "indexward_mm": 19.540043694437493,
+          "lane": 0.46630801874839806,
+          "palmar_depth_mm": 29.44197454448864,
+          "signed_indexward_travel_while_thumb_loaded_mm": 6.620842875420074,
+          "thumb_load_N": 0.10775112790157156,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 27,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 7,
+          "event": "index_receives",
+          "frame": 2650,
+          "t_s": 88.33333333333333,
+          "center_palm_mm": [
+            111.29131814308428,
+            41.21239124130499,
+            -25.170098434579636
+          ],
+          "held_since": 2650,
+          "indexward_mm": 63.14878006987265,
+          "lane": 1.1581677050729582,
+          "palmar_depth_mm": 34.22167469133166,
+          "signed_indexward_travel_while_thumb_loaded_mm": 25.997892200010867,
+          "thumb_load_N": 0.9903089704458816,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 24,
+          "little_released_all_substeps": true
+        },
+        {
+          "loop_number": 7,
+          "event": "return_FF_MF",
+          "frame": 2745,
+          "t_s": 91.5,
+          "center_palm_mm": [
+            171.03580501819698,
+            25.727001467850126,
+            8.246762529373502
+          ],
+          "held_since": 2739,
+          "indexward_mm": 47.66339029641779,
+          "lane": 0.9133624997104608,
+          "palmar_depth_mm": -1.7975965483099356,
+          "signed_indexward_travel_while_thumb_loaded_mm": 25.216761543446786,
+          "thumb_load_N": 0.0,
+          "thumb_world_up_N": null,
+          "coincident_thumb_RF_or_LF_substeps": 0,
+          "coincident_thumb_FF_substeps": 0,
+          "little_released_all_substeps": true,
+          "minimum_opposed_force_over_hold_N": 0.16241438470878924
+        }
+      ]
+    }
+  ],
+  "outward_two_beat_count": 8,
+  "next_required": "little_release",
+  "subsequent_outward_first_handoffs": 7,
+  "subsequent_complete_outward_passes": 7,
+  "active_streak_frames": 0,
+  "events": [
+    {
+      "loop_number": 1,
+      "event": "initial_FF_MF",
+      "frame": 4,
+      "t_s": 0.13333333333333333,
+      "center_palm_mm": [
+        138.6723296255434,
+        18.247805293437697,
+        17.543459889985616
+      ],
+      "pair": [
+        "FF",
+        "MF"
+      ],
+      "held_since": 2,
+      "flip_deg": 7.69320522367809,
+      "minimum_opposed_force_over_hold_N": 0.38689389282837033,
+      "index_to_little_travel_mm": 1.0984231449743618,
+      "pivot_crossing_frame": null
+    },
+    {
+      "loop_number": 1,
+      "event": "out_MF_RF",
+      "frame": 59,
+      "t_s": 1.9666666666666666,
+      "center_palm_mm": [
+        143.8946769220042,
+        -4.50416795883425,
+        25.79561982031392
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 53,
+      "flip_deg": 170.8097793918614,
+      "minimum_opposed_force_over_hold_N": 0.11797897190642699,
+      "index_to_little_travel_mm": 22.751973252271945,
+      "pivot_crossing_frame": 39
+    },
+    {
+      "loop_number": 1,
+      "event": "out_RF_LF",
+      "frame": 76,
+      "t_s": 2.533333333333333,
+      "center_palm_mm": [
+        145.2218793096876,
+        -28.936383642681093,
+        7.125305226113252
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 70,
+      "flip_deg": 172.36726742525374,
+      "minimum_opposed_force_over_hold_N": 0.4398575266687486,
+      "index_to_little_travel_mm": 24.43221568384684,
+      "pivot_crossing_frame": 62
+    },
+    {
+      "loop_number": 1,
+      "event": "thumb_pickup",
+      "frame": 104,
+      "t_s": 3.466666666666667,
+      "center_palm_mm": [
+        116.335929785832,
+        -18.254910155779918,
+        -16.750212747859933
+      ],
+      "held_since": 104,
+      "indexward_mm": 10.681473486901176,
+      "lane": 0.21398006394161528,
+      "palmar_depth_mm": 23.53299642097374,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.014488025831211363,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 5,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": false
+    },
+    {
+      "loop_number": 1,
+      "event": "little_release",
+      "frame": 125,
+      "t_s": 4.166666666666667,
+      "center_palm_mm": [
+        111.58691442501309,
+        -12.730040971407744,
+        -20.270482473195056
+      ],
+      "held_since": 124,
+      "indexward_mm": 16.206342671273347,
+      "lane": 0.3074222552057107,
+      "palmar_depth_mm": 29.520573720771228,
+      "signed_indexward_travel_while_thumb_loaded_mm": -0.315073369658295,
+      "thumb_load_N": 0.45930026740756813,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 29,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 1,
+      "event": "palmar_carry",
+      "frame": 138,
+      "t_s": 4.6,
+      "center_palm_mm": [
+        117.65154899040284,
+        -4.9877240998592045,
+        -20.620056900138543
+      ],
+      "held_since": 137,
+      "indexward_mm": 23.94865954282189,
+      "lane": 0.42941124149127985,
+      "palmar_depth_mm": 31.042920210822416,
+      "signed_indexward_travel_while_thumb_loaded_mm": 6.805427415271905,
+      "thumb_load_N": 1.1480407437249391,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 32,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 1,
+      "event": "index_receives",
+      "frame": 195,
+      "t_s": 6.5,
+      "center_palm_mm": [
+        126.06070825451238,
+        26.13974485547498,
+        -32.025972011576265
+      ],
+      "held_since": 195,
+      "indexward_mm": 55.07612849815607,
+      "lane": 0.9201490446491203,
+      "palmar_depth_mm": 40.075281311068,
+      "signed_indexward_travel_while_thumb_loaded_mm": 25.89685973982109,
+      "thumb_load_N": 0.6080869964672079,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 31,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 1,
+      "event": "return_FF_MF",
+      "frame": 237,
+      "t_s": 7.9,
+      "center_palm_mm": [
+        156.42166252748618,
+        20.921754759133716,
+        7.400337422936408
+      ],
+      "held_since": 231,
+      "indexward_mm": 49.85813840181481,
+      "lane": 0.8383841092454525,
+      "palmar_depth_mm": -5.2333310529002715,
+      "signed_indexward_travel_while_thumb_loaded_mm": 23.18621307108511,
+      "thumb_load_N": 0.0,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true,
+      "minimum_opposed_force_over_hold_N": 0.030516023900487493
+    },
+    {
+      "loop_number": 2,
+      "event": "out_MF_RF",
+      "frame": 459,
+      "t_s": 15.3,
+      "center_palm_mm": [
+        163.30395483609243,
+        4.304175963541398,
+        13.790497120278575
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 453,
+      "flip_deg": 172.55596549237922,
+      "minimum_opposed_force_over_hold_N": 0.10118657880967967,
+      "index_to_little_travel_mm": 16.61757879559232,
+      "pivot_crossing_frame": 441
+    },
+    {
+      "loop_number": 2,
+      "event": "out_RF_LF",
+      "frame": 481,
+      "t_s": 16.033333333333335,
+      "center_palm_mm": [
+        173.97499742631368,
+        -23.963046203827854,
+        -27.064069662011413
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 475,
+      "flip_deg": 172.03251746199194,
+      "minimum_opposed_force_over_hold_N": 0.0369413918535544,
+      "index_to_little_travel_mm": 28.26722216736925,
+      "pivot_crossing_frame": 470
+    },
+    {
+      "loop_number": 2,
+      "event": "thumb_pickup",
+      "frame": 549,
+      "t_s": 18.3,
+      "center_palm_mm": [
+        104.19299900291918,
+        -15.95987972567765,
+        -36.76280135384263
+      ],
+      "held_since": 549,
+      "indexward_mm": 8.003166478150204,
+      "lane": 0.2574139727929748,
+      "palmar_depth_mm": 44.26927205978152,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.21265754797368153,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 4,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": false
+    },
+    {
+      "loop_number": 2,
+      "event": "little_release",
+      "frame": 711,
+      "t_s": 23.7,
+      "center_palm_mm": [
+        112.49370588947845,
+        -5.776442404036431,
+        -20.50059612617998
+      ],
+      "held_since": 710,
+      "indexward_mm": 18.186603799791424,
+      "lane": 0.4175146670035746,
+      "palmar_depth_mm": 30.82956453473694,
+      "signed_indexward_travel_while_thumb_loaded_mm": 4.198628742671673,
+      "thumb_load_N": 0.024745491138588996,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 2,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 2,
+      "event": "palmar_carry",
+      "frame": 719,
+      "t_s": 23.966666666666665,
+      "center_palm_mm": [
+        117.65843444206583,
+        -1.4178131949769899,
+        -24.648463275267076
+      ],
+      "held_since": 718,
+      "indexward_mm": 22.545233008850865,
+      "lane": 0.48314160784181803,
+      "palmar_depth_mm": 35.49631537249287,
+      "signed_indexward_travel_while_thumb_loaded_mm": 7.80272440089336,
+      "thumb_load_N": 0.06667158790098945,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 1,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 2,
+      "event": "index_receives",
+      "frame": 753,
+      "t_s": 25.1,
+      "center_palm_mm": [
+        130.08987214705658,
+        33.57343753097291,
+        -35.883888566290025
+      ],
+      "held_since": 753,
+      "indexward_mm": 57.53648373480077,
+      "lane": 1.0375216981359057,
+      "palmar_depth_mm": 35.7906524655036,
+      "signed_indexward_travel_while_thumb_loaded_mm": 25.496704760367273,
+      "thumb_load_N": 0.07261092561793626,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 4,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 2,
+      "event": "return_FF_MF",
+      "frame": 846,
+      "t_s": 28.2,
+      "center_palm_mm": [
+        152.03500845676228,
+        25.172400167961655,
+        5.904545579670531
+      ],
+      "held_since": 840,
+      "indexward_mm": 49.13544637178951,
+      "lane": 0.9039888006855014,
+      "palmar_depth_mm": -2.7998670680005127,
+      "signed_indexward_travel_while_thumb_loaded_mm": 23.23741901818858,
+      "thumb_load_N": 0.0,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true,
+      "minimum_opposed_force_over_hold_N": 0.06598044123758445
+    },
+    {
+      "loop_number": 3,
+      "event": "out_MF_RF",
+      "frame": 879,
+      "t_s": 29.3,
+      "center_palm_mm": [
+        154.1623804238508,
+        -3.363686866699805,
+        11.105062715015805
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 873,
+      "flip_deg": 159.6532137976318,
+      "minimum_opposed_force_over_hold_N": 0.06060437225750385,
+      "index_to_little_travel_mm": 28.53608703466146,
+      "pivot_crossing_frame": 870
+    },
+    {
+      "loop_number": 3,
+      "event": "out_RF_LF",
+      "frame": 901,
+      "t_s": 30.033333333333335,
+      "center_palm_mm": [
+        144.43463276495638,
+        -25.811210931158787,
+        0.993112228763686
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 895,
+      "flip_deg": 171.0794657113539,
+      "minimum_opposed_force_over_hold_N": 0.21337176200875663,
+      "index_to_little_travel_mm": 22.44752406445898,
+      "pivot_crossing_frame": 886
+    },
+    {
+      "loop_number": 3,
+      "event": "thumb_pickup",
+      "frame": 947,
+      "t_s": 31.566666666666666,
+      "center_palm_mm": [
+        108.15464494795215,
+        -10.6425868660443,
+        -19.695362381592382
+      ],
+      "held_since": 947,
+      "indexward_mm": 15.168624065114486,
+      "lane": 0.33306468282303103,
+      "palmar_depth_mm": 29.445028705265905,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.10934720051645526,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 9,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 3,
+      "event": "little_release",
+      "frame": 949,
+      "t_s": 31.633333333333333,
+      "center_palm_mm": [
+        109.90488629120837,
+        -10.938837603440769,
+        -21.066182107077616
+      ],
+      "held_since": 948,
+      "indexward_mm": 14.872373327718018,
+      "lane": 0.3269538149260215,
+      "palmar_depth_mm": 30.7805805361866,
+      "signed_indexward_travel_while_thumb_loaded_mm": -0.29112613229922246,
+      "thumb_load_N": 0.36398364383004866,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 30,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 3,
+      "event": "palmar_carry",
+      "frame": 967,
+      "t_s": 32.233333333333334,
+      "center_palm_mm": [
+        117.43201450085509,
+        6.4449328327619435,
+        -33.84527545046104
+      ],
+      "held_since": 966,
+      "indexward_mm": 32.25614376392073,
+      "lane": 0.6063578683997188,
+      "palmar_depth_mm": 45.62916740477293,
+      "signed_indexward_travel_while_thumb_loaded_mm": 9.08404894859545,
+      "thumb_load_N": 0.058066472974826006,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 3,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 3,
+      "event": "index_receives",
+      "frame": 980,
+      "t_s": 32.666666666666664,
+      "center_palm_mm": [
+        127.37511683959879,
+        39.089711252340265,
+        -22.20057224069457
+      ],
+      "held_since": 980,
+      "indexward_mm": 64.90092218349905,
+      "lane": 1.1248012174271265,
+      "palmar_depth_mm": 24.527835756895126,
+      "signed_indexward_travel_while_thumb_loaded_mm": 26.134796761004516,
+      "thumb_load_N": 0.10886364915144303,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 8,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 3,
+      "event": "return_FF_MF",
+      "frame": 1054,
+      "t_s": 35.13333333333333,
+      "center_palm_mm": [
+        154.99437479556173,
+        24.99194252841856,
+        5.887917544951344
+      ],
+      "held_since": 1048,
+      "indexward_mm": 50.803153459577345,
+      "lane": 0.9019896095769536,
+      "palmar_depth_mm": -9.609327284079775,
+      "signed_indexward_travel_while_thumb_loaded_mm": 26.706595078540282,
+      "thumb_load_N": 0.0,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true,
+      "minimum_opposed_force_over_hold_N": 0.023417035872627313
+    },
+    {
+      "loop_number": 4,
+      "event": "out_MF_RF",
+      "frame": 1112,
+      "t_s": 37.06666666666667,
+      "center_palm_mm": [
+        142.35335867584192,
+        0.38609926318158505,
+        14.088958130096605
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 1106,
+      "flip_deg": 165.96942074153324,
+      "minimum_opposed_force_over_hold_N": 0.3355366634075382,
+      "index_to_little_travel_mm": 24.605843265236974,
+      "pivot_crossing_frame": 1104
+    },
+    {
+      "loop_number": 4,
+      "event": "out_RF_LF",
+      "frame": 1162,
+      "t_s": 38.733333333333334,
+      "center_palm_mm": [
+        145.21723903917356,
+        -20.677840329236002,
+        -9.660021416931702
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 1156,
+      "flip_deg": 169.41983992429238,
+      "minimum_opposed_force_over_hold_N": 0.17422934805738427,
+      "index_to_little_travel_mm": 21.063939592417587,
+      "pivot_crossing_frame": 1147
+    },
+    {
+      "loop_number": 4,
+      "event": "thumb_pickup",
+      "frame": 1232,
+      "t_s": 41.06666666666667,
+      "center_palm_mm": [
+        107.74901592381202,
+        -8.652397403083521,
+        -28.728612370021708
+      ],
+      "held_since": 1232,
+      "indexward_mm": 12.025442926152481,
+      "lane": 0.3722299811413249,
+      "palmar_depth_mm": 38.71520567237572,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.20098283720364926,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 10,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": false
+    },
+    {
+      "loop_number": 4,
+      "event": "little_release",
+      "frame": 1246,
+      "t_s": 41.53333333333333,
+      "center_palm_mm": [
+        113.31822738731792,
+        13.795955506149113,
+        -28.567334084879533
+      ],
+      "held_since": 1245,
+      "indexward_mm": 34.47379583538512,
+      "lane": 0.7264455989457542,
+      "palmar_depth_mm": 39.93856382011972,
+      "signed_indexward_travel_while_thumb_loaded_mm": 5.364129779176047,
+      "thumb_load_N": 0.3385478086011572,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 1,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 4,
+      "event": "palmar_carry",
+      "frame": 1249,
+      "t_s": 41.63333333333333,
+      "center_palm_mm": [
+        116.57061829845925,
+        15.695995912027861,
+        -30.427873207042786
+      ],
+      "held_since": 1248,
+      "indexward_mm": 36.37383624126386,
+      "lane": 0.7552091149500173,
+      "palmar_depth_mm": 41.54576485067295,
+      "signed_indexward_travel_while_thumb_loaded_mm": 7.075687030564043,
+      "thumb_load_N": 2.2298601387147055,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 12,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 4,
+      "event": "index_receives",
+      "frame": 1259,
+      "t_s": 41.96666666666667,
+      "center_palm_mm": [
+        113.6357247160726,
+        34.528092400375996,
+        -33.26559436483858
+      ],
+      "held_since": 1259,
+      "indexward_mm": 55.205932729612,
+      "lane": 1.0527905815020662,
+      "palmar_depth_mm": 42.317170621590584,
+      "signed_indexward_travel_while_thumb_loaded_mm": 25.54945518332586,
+      "thumb_load_N": 1.1384210658324998,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 32,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 4,
+      "event": "return_FF_MF",
+      "frame": 1448,
+      "t_s": 48.266666666666666,
+      "center_palm_mm": [
+        149.34994540266123,
+        25.319722928956555,
+        -3.0294525943962354
+      ],
+      "held_since": 1442,
+      "indexward_mm": 45.99756325819256,
+      "lane": 0.907015380252935,
+      "palmar_depth_mm": -2.005073575971367,
+      "signed_indexward_travel_while_thumb_loaded_mm": 22.226837216463746,
+      "thumb_load_N": 0.0,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true,
+      "minimum_opposed_force_over_hold_N": 0.3131663471836598
+    },
+    {
+      "loop_number": 5,
+      "event": "out_MF_RF",
+      "frame": 1515,
+      "t_s": 50.5,
+      "center_palm_mm": [
+        141.8568024605497,
+        -2.0052164528121876,
+        22.451266549010604
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 1509,
+      "flip_deg": 153.8358663675853,
+      "minimum_opposed_force_over_hold_N": 0.05398383825097232,
+      "index_to_little_travel_mm": 27.324939381768743,
+      "pivot_crossing_frame": 1503
+    },
+    {
+      "loop_number": 5,
+      "event": "out_RF_LF",
+      "frame": 1542,
+      "t_s": 51.4,
+      "center_palm_mm": [
+        154.8794890534798,
+        -22.734575504717373,
+        -12.010280272722284
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 1536,
+      "flip_deg": 174.2106098827261,
+      "minimum_opposed_force_over_hold_N": 0.03717196196853986,
+      "index_to_little_travel_mm": 20.729359051905185,
+      "pivot_crossing_frame": 1522
+    },
+    {
+      "loop_number": 5,
+      "event": "thumb_pickup",
+      "frame": 1620,
+      "t_s": 54.0,
+      "center_palm_mm": [
+        114.3249611474402,
+        -17.006755597164684,
+        -27.353320957129082
+      ],
+      "held_since": 1620,
+      "indexward_mm": 5.727819907552689,
+      "lane": 0.23596248217480356,
+      "palmar_depth_mm": 33.862349217116105,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.14765758280109548,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 6,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": false
+    },
+    {
+      "loop_number": 5,
+      "event": "little_release",
+      "frame": 1652,
+      "t_s": 55.06666666666667,
+      "center_palm_mm": [
+        116.76738420214423,
+        -9.73566216383996,
+        -27.24411979911176
+      ],
+      "held_since": 1651,
+      "indexward_mm": 12.998913340877413,
+      "lane": 0.3477270056926111,
+      "palmar_depth_mm": 37.101753195058045,
+      "signed_indexward_travel_while_thumb_loaded_mm": 2.2664181767852742,
+      "thumb_load_N": 0.8761633857247733,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 27,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 5,
+      "event": "palmar_carry",
+      "frame": 1711,
+      "t_s": 57.03333333333333,
+      "center_palm_mm": [
+        125.29223750904498,
+        12.731052153391715,
+        -32.35734583771639
+      ],
+      "held_since": 1710,
+      "indexward_mm": 35.465627658109085,
+      "lane": 0.7087105291827994,
+      "palmar_depth_mm": 42.796298833652465,
+      "signed_indexward_travel_while_thumb_loaded_mm": 13.321661519160816,
+      "thumb_load_N": 0.09866261183905374,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 5,
+      "event": "index_receives",
+      "frame": 1745,
+      "t_s": 58.166666666666664,
+      "center_palm_mm": [
+        125.10253788358489,
+        34.59200086948845,
+        -36.339437031300925
+      ],
+      "held_since": 1745,
+      "indexward_mm": 57.32657637420583,
+      "lane": 1.0541930298232716,
+      "palmar_depth_mm": 40.493668011978414,
+      "signed_indexward_travel_while_thumb_loaded_mm": 25.435542847168943,
+      "thumb_load_N": 0.03698675364231639,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 7,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 5,
+      "event": "return_FF_MF",
+      "frame": 1953,
+      "t_s": 65.1,
+      "center_palm_mm": [
+        152.7676952960931,
+        21.511247328994404,
+        1.9951585324919276
+      ],
+      "held_since": 1947,
+      "indexward_mm": 44.24582283371178,
+      "lane": 0.8474436463552112,
+      "palmar_depth_mm": 1.8597294181121795,
+      "signed_indexward_travel_while_thumb_loaded_mm": 25.45923419626151,
+      "thumb_load_N": 0.0,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true,
+      "minimum_opposed_force_over_hold_N": 0.5070466078609185
+    },
+    {
+      "loop_number": 6,
+      "event": "out_MF_RF",
+      "frame": 2009,
+      "t_s": 66.96666666666667,
+      "center_palm_mm": [
+        140.40439793377527,
+        -0.9694823697383794,
+        13.971958903602907
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 2003,
+      "flip_deg": 176.82399872324763,
+      "minimum_opposed_force_over_hold_N": 0.07512070319500365,
+      "index_to_little_travel_mm": 22.480729698732784,
+      "pivot_crossing_frame": 1979
+    },
+    {
+      "loop_number": 6,
+      "event": "out_RF_LF",
+      "frame": 2056,
+      "t_s": 68.53333333333333,
+      "center_palm_mm": [
+        147.0917559450088,
+        -24.670232351475413,
+        3.1971782878874517
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 2050,
+      "flip_deg": 164.63569836784984,
+      "minimum_opposed_force_over_hold_N": 0.033866442330247826,
+      "index_to_little_travel_mm": 23.700749981737033,
+      "pivot_crossing_frame": 2042
+    },
+    {
+      "loop_number": 6,
+      "event": "thumb_pickup",
+      "frame": 2136,
+      "t_s": 71.2,
+      "center_palm_mm": [
+        117.34663209625259,
+        -18.08236478767807,
+        -28.087038809087872
+      ],
+      "held_since": 2136,
+      "indexward_mm": 6.587867563797342,
+      "lane": 0.21833068926339083,
+      "palmar_depth_mm": 34.10246422330917,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.5641643169952106,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 28,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": false
+    },
+    {
+      "loop_number": 6,
+      "event": "little_release",
+      "frame": 2160,
+      "t_s": 72.0,
+      "center_palm_mm": [
+        121.39584287141072,
+        -18.287164250722576,
+        -28.225991940308866
+      ],
+      "held_since": 2159,
+      "indexward_mm": 6.383068100752837,
+      "lane": 0.2218064562379379,
+      "palmar_depth_mm": 27.933742177683563,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.10327287377122829,
+      "thumb_load_N": 0.6116601591081452,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 25,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 6,
+      "event": "palmar_carry",
+      "frame": 2240,
+      "t_s": 74.66666666666667,
+      "center_palm_mm": [
+        123.19967082449435,
+        9.74425925613758,
+        -30.86956617958372
+      ],
+      "held_since": 2239,
+      "indexward_mm": 34.414491607612995,
+      "lane": 0.6606111584525238,
+      "palmar_depth_mm": 42.3399384603008,
+      "signed_indexward_travel_while_thumb_loaded_mm": 9.146942182607487,
+      "thumb_load_N": 0.052535187221899496,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 6,
+      "event": "index_receives",
+      "frame": 2263,
+      "t_s": 75.43333333333334,
+      "center_palm_mm": [
+        130.7694891527283,
+        33.18762013025252,
+        -25.045255697872005
+      ],
+      "held_since": 2263,
+      "indexward_mm": 57.85785248172793,
+      "lane": 1.0315000971521595,
+      "palmar_depth_mm": 29.58442058007146,
+      "signed_indexward_travel_while_thumb_loaded_mm": 26.25244773308127,
+      "thumb_load_N": 0.4972755330923535,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 30,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 6,
+      "event": "return_FF_MF",
+      "frame": 2434,
+      "t_s": 81.13333333333334,
+      "center_palm_mm": [
+        136.08036178546064,
+        22.603369218865264,
+        10.18714270539918
+      ],
+      "held_since": 2428,
+      "indexward_mm": 47.273601570340674,
+      "lane": 0.8637334716925338,
+      "palmar_depth_mm": -1.188915389593875,
+      "signed_indexward_travel_while_thumb_loaded_mm": 25.85451314428139,
+      "thumb_load_N": 0.0,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true,
+      "minimum_opposed_force_over_hold_N": 0.03801616864500268
+    },
+    {
+      "loop_number": 7,
+      "event": "out_MF_RF",
+      "frame": 2491,
+      "t_s": 83.03333333333333,
+      "center_palm_mm": [
+        142.54662446466858,
+        -4.379635737847616,
+        19.525405282023478
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 2485,
+      "flip_deg": 168.9127072855235,
+      "minimum_opposed_force_over_hold_N": 0.5974836915041128,
+      "index_to_little_travel_mm": 26.983004956712882,
+      "pivot_crossing_frame": 2460
+    },
+    {
+      "loop_number": 7,
+      "event": "out_RF_LF",
+      "frame": 2526,
+      "t_s": 84.2,
+      "center_palm_mm": [
+        126.32841072513595,
+        -21.936388828567658,
+        5.2144821836304365
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 2520,
+      "flip_deg": 173.38761102940407,
+      "minimum_opposed_force_over_hold_N": 0.0520448779014671,
+      "index_to_little_travel_mm": 17.556753090720044,
+      "pivot_crossing_frame": 2499
+    },
+    {
+      "loop_number": 7,
+      "event": "thumb_pickup",
+      "frame": 2561,
+      "t_s": 85.36666666666666,
+      "center_palm_mm": [
+        119.62643298269035,
+        -14.444661373518159,
+        -13.237776357212905
+      ],
+      "held_since": 2561,
+      "indexward_mm": 7.491727455049499,
+      "lane": 0.27527391557636216,
+      "palmar_depth_mm": 18.189195114253465,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.549710132398148,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 27,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": false
+    },
+    {
+      "loop_number": 7,
+      "event": "little_release",
+      "frame": 2573,
+      "t_s": 85.76666666666667,
+      "center_palm_mm": [
+        120.41976741472966,
+        -9.85884939388994,
+        -22.427360467659057
+      ],
+      "held_since": 2572,
+      "indexward_mm": 12.077539434677718,
+      "lane": 0.3513851385237152,
+      "palmar_depth_mm": 31.116485251321066,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.04967843973993169,
+      "thumb_load_N": 1.0207731133489772,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 29,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 7,
+      "event": "palmar_carry",
+      "frame": 2616,
+      "t_s": 87.2,
+      "center_palm_mm": [
+        119.70735592636662,
+        -2.3963451341301663,
+        -18.930011555156458
+      ],
+      "held_since": 2615,
+      "indexward_mm": 19.540043694437493,
+      "lane": 0.46630801874839806,
+      "palmar_depth_mm": 29.44197454448864,
+      "signed_indexward_travel_while_thumb_loaded_mm": 6.620842875420074,
+      "thumb_load_N": 0.10775112790157156,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 27,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 7,
+      "event": "index_receives",
+      "frame": 2650,
+      "t_s": 88.33333333333333,
+      "center_palm_mm": [
+        111.29131814308428,
+        41.21239124130499,
+        -25.170098434579636
+      ],
+      "held_since": 2650,
+      "indexward_mm": 63.14878006987265,
+      "lane": 1.1581677050729582,
+      "palmar_depth_mm": 34.22167469133166,
+      "signed_indexward_travel_while_thumb_loaded_mm": 25.997892200010867,
+      "thumb_load_N": 0.9903089704458816,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 24,
+      "little_released_all_substeps": true
+    },
+    {
+      "loop_number": 7,
+      "event": "return_FF_MF",
+      "frame": 2745,
+      "t_s": 91.5,
+      "center_palm_mm": [
+        171.03580501819698,
+        25.727001467850126,
+        8.246762529373502
+      ],
+      "held_since": 2739,
+      "indexward_mm": 47.66339029641779,
+      "lane": 0.9133624997104608,
+      "palmar_depth_mm": -1.7975965483099356,
+      "signed_indexward_travel_while_thumb_loaded_mm": 25.216761543446786,
+      "thumb_load_N": 0.0,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 0,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": true,
+      "minimum_opposed_force_over_hold_N": 0.16241438470878924
+    },
+    {
+      "loop_number": 8,
+      "event": "out_MF_RF",
+      "frame": 2798,
+      "t_s": 93.26666666666667,
+      "center_palm_mm": [
+        147.60473791129616,
+        -0.2233902032771195,
+        22.654610800580954
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 2792,
+      "flip_deg": 172.43393276449402,
+      "minimum_opposed_force_over_hold_N": 0.0824729159917529,
+      "index_to_little_travel_mm": 25.950391671127246,
+      "pivot_crossing_frame": 2770
+    },
+    {
+      "loop_number": 8,
+      "event": "out_RF_LF",
+      "frame": 2828,
+      "t_s": 94.26666666666667,
+      "center_palm_mm": [
+        141.7509273986002,
+        -18.483076568923952,
+        -10.495611981687569
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 2822,
+      "flip_deg": 175.7064412446801,
+      "minimum_opposed_force_over_hold_N": 0.12658609568601759,
+      "index_to_little_travel_mm": 18.259686365646832,
+      "pivot_crossing_frame": 2804
+    },
+    {
+      "loop_number": 8,
+      "event": "thumb_pickup",
+      "frame": 2850,
+      "t_s": 95.0,
+      "center_palm_mm": [
+        122.83050984623343,
+        -5.862657472161699,
+        -40.32921177260438
+      ],
+      "held_since": 2850,
+      "indexward_mm": 12.620419096762253,
+      "lane": 0.4159402648058656,
+      "palmar_depth_mm": 44.3860910390612,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.15094328773586957,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 4,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": false
+    }
+  ],
+  "current_loop_events": [
+    {
+      "loop_number": 8,
+      "event": "out_MF_RF",
+      "frame": 2798,
+      "t_s": 93.26666666666667,
+      "center_palm_mm": [
+        147.60473791129616,
+        -0.2233902032771195,
+        22.654610800580954
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 2792,
+      "flip_deg": 172.43393276449402,
+      "minimum_opposed_force_over_hold_N": 0.0824729159917529,
+      "index_to_little_travel_mm": 25.950391671127246,
+      "pivot_crossing_frame": 2770
+    },
+    {
+      "loop_number": 8,
+      "event": "out_RF_LF",
+      "frame": 2828,
+      "t_s": 94.26666666666667,
+      "center_palm_mm": [
+        141.7509273986002,
+        -18.483076568923952,
+        -10.495611981687569
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 2822,
+      "flip_deg": 175.7064412446801,
+      "minimum_opposed_force_over_hold_N": 0.12658609568601759,
+      "index_to_little_travel_mm": 18.259686365646832,
+      "pivot_crossing_frame": 2804
+    },
+    {
+      "loop_number": 8,
+      "event": "thumb_pickup",
+      "frame": 2850,
+      "t_s": 95.0,
+      "center_palm_mm": [
+        122.83050984623343,
+        -5.862657472161699,
+        -40.32921177260438
+      ],
+      "held_since": 2850,
+      "indexward_mm": 12.620419096762253,
+      "lane": 0.4159402648058656,
+      "palmar_depth_mm": 44.3860910390612,
+      "signed_indexward_travel_while_thumb_loaded_mm": 0.0,
+      "thumb_load_N": 0.15094328773586957,
+      "thumb_world_up_N": null,
+      "coincident_thumb_RF_or_LF_substeps": 4,
+      "coincident_thumb_FF_substeps": 0,
+      "little_released_all_substeps": false
+    }
+  ],
+  "failure": {
+    "frame": 2854,
+    "reason": "unsupported_coin_during_return",
+    "unsupported_s": 0.06770833333333333
+  },
+  "frames_analyzed": 2854,
+  "substep_telemetry_complete": true,
+  "return_requires_new_measurements": false,
+  "diagnostics": {
+    "thumb_overlap_steps": 32,
+    "max_thumb_indexward_mm": 65.44289766461006,
+    "max_loaded_palmar_depth_mm_in_mid_lane": 52.26919620984248,
+    "index_thumb_overlap_steps": 32,
+    "longest_unsupported_return_steps": 65,
+    "current_thumb_loaded_signed_indexward_mm": 0.47034967005293105
+  },
+  "thresholds": {
+    "force_N": 0.012,
+    "released_below_N": 0.004,
+    "pair_hold_frames": 7,
+    "penetration_below_mm": 0.25,
+    "max_unsupported_return_s": 0.06666666666666667,
+    "minimum_palmar_depth_mm": 2.0,
+    "max_palmar_depth_of_restarted_dorsal_pinch_mm": 2.0,
+    "latest_initial_three_frame_clamp": 6,
+    "mid_lane_fraction": [
+      0.22,
+      0.78
+    ],
+    "minimum_thumb_carry_span_fraction": 0.25,
+    "minimum_thumb_loaded_span_at_palmar_witness": 0.1,
+    "minimum_index_return_span_fraction": 0.5,
+    "minimum_thumb_loaded_return_span_fraction": 0.4,
+    "minimum_index_receive_lane_fraction": 0.55,
+    "minimum_substep_coincidence_fraction": 0.125,
+    "continuity_translation_tolerance_mm": 0.001,
+    "continuity_rotation_tolerance_rad": 0.0001
+  }
+}

@@ -1,0 +1,211 @@
+<mujoco model="xynova_flex2_right">
+  <compiler angle="radian" />
+
+  <option timestep="0.00104167" integrator="implicitfast" cone="elliptic">
+    <flag warmstart="disable" />
+  </option>
+
+  <asset>
+    <mesh name="base_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/base_Link_collision.STL" />
+    <mesh name="WR1_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/WR1_Link_collision.STL" />
+    <mesh name="WR2_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/WR2_Link_collision.STL" />
+    <mesh name="TH4_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/TH4_Link_collision.STL" />
+    <mesh name="TH3_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/TH3_Link_collision.STL" />
+    <mesh name="TH2_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/TH2_Link_collision.STL" />
+    <mesh name="TH1_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/TH1_Link_collision.STL" />
+    <mesh name="FF4_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/FF4_Link_collision.STL" />
+    <mesh name="FF3_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/FF3_Link_collision.STL" />
+    <mesh name="FF2_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/FF2_Link_collision.STL" />
+    <mesh name="FF1_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/FF1_Link_collision.STL" />
+    <mesh name="MF4_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/MF4_Link_collision.STL" />
+    <mesh name="MF3_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/MF3_Link_collision.STL" />
+    <mesh name="MF2_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/MF2_Link_collision.STL" />
+    <mesh name="MF1_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/MF1_Link_collision.STL" />
+    <mesh name="RF4_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/RF4_Link_collision.STL" />
+    <mesh name="RF3_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/RF3_Link_collision.STL" />
+    <mesh name="RF2_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/RF2_Link_collision.STL" />
+    <mesh name="RF1_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/RF1_Link_collision.STL" />
+    <mesh name="LF5_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/LF5_Link_collision.STL" />
+    <mesh name="LF4_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/LF4_Link_collision.STL" />
+    <mesh name="LF3_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/LF3_Link_collision.STL" />
+    <mesh name="LF2_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/LF2_Link_collision.STL" />
+    <mesh name="LF1_Link_collision" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/LF1_Link_collision.STL" />
+    <mesh name="TCP_Link" content_type="model/stl" file="/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/vendor/sim-assets-v1.0.0/xynova_hand_flex2_description/meshes/right/TCP_Link.STL" />
+  </asset>
+
+  <worldbody>
+    <body name="base_Link" pos="0 0 0.18" quat="0 0.707107 0 -0.707107">
+      <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="base_Link_collision" gap="0" />
+      <body name="Wrist_Camera_Link" pos="0.0351519 -0.00748841 0.149467" quat="0.65328 0.270598 0.270599 0.653282">
+        <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-06 1e-06 1e-06" />
+        <geom size="0.005 0.005 0.005" type="box" friction="0.7 0.00015 2e-05" rgba="0.2 0.2 0.2 1" gap="0" />
+      </body>
+      <body name="WR1_Link" pos="0 0 0.1875" quat="0.5 0.5 -0.5 0.5">
+        <inertial pos="-0.000820107 0.00175442 -0.000422939" quat="0.634181 -0.000217409 0.00026618 0.773185" mass="0.0409433" diaginertia="4.89189e-06 4.84002e-06 5.06527e-07" />
+        <joint name="WR1" range="-1.22 0.87" actuatorfrcrange="-5.7 5.7" armature="0.0001" damping="0.015" />
+        <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="WR1_Link_collision" gap="0" />
+        <body name="WR2_Link" quat="0.707107 -0.707107 0 0">
+          <inertial pos="0.0792686 0.00651228 0.00571831" quat="-0.0974079 0.681413 0.124384 0.714644" mass="0.168552" diaginertia="0.000115475 9.07647e-05 2.97891e-05" />
+          <joint name="WR2" range="-0.7 0.7" actuatorfrcrange="-3.4 3.4" armature="0.0001" damping="0.015" />
+          <geom pos="0 0 0" quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="WR2_Link_collision" gap="0" />
+          <geom pos="0.109919 0 0" quat="0 -1 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="TCP_Link" gap="0" />
+          <body name="Proximity_Sensor_Link" pos="0.07402 0.0008 -0.00887" quat="0.000791248 0.993622 0.11276 8.97935e-05">
+            <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-06 1e-06 1e-06" />
+            <geom size="0.0005 0.0005 0.0005" type="box" friction="0.7 0.00015 2e-05" rgba="0.2 0.2 0.2 1" gap="0" />
+          </body>
+          <body name="TH4_Link" pos="0.0492629 0.0322517 -0.00355476" quat="0.576064 -0.53165 -0.517543 0.342999">
+            <inertial pos="0.00125352 -0.000867379 -0.000211311" quat="0.391412 0.368892 0.17852 0.823921" mass="0.0060741" diaginertia="3.32035e-07 2.99249e-07 2.89716e-07" />
+            <joint name="TH4" range="0 1.745" actuatorfrcrange="-0.98 0.98" armature="0.0001" damping="0.015" />
+            <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="TH4_Link_collision" gap="0" />
+            <body name="TH3_Link" pos="0.0147256 0 0" quat="0.8534 -0.521178 0.0047183 0.00772594">
+              <inertial pos="0.00943385 -0.0047869 0.000442155" quat="0.568535 0.543875 -0.445255 0.427454" mass="0.00189945" diaginertia="1.52271e-07 1.45248e-07 4.41316e-08" />
+              <joint name="TH3" range="0 1.047" actuatorfrcrange="-0.63 0.63" armature="0.0001" damping="0.015" />
+              <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="TH3_Link_collision" gap="0" />
+              <body name="TH2_Link" pos="0.0195 0 0" quat="0.995396 0 0 -0.0958458">
+                <inertial pos="0.0156163 -0.00507038 0.000133025" quat="-0.0283352 0.708057 0.0185364 0.705343" mass="0.00364962" diaginertia="3.50487e-07 2.82748e-07 1.7725e-07" />
+                <joint name="TH2" range="0 1.396" actuatorfrcrange="-0.63 0.63" armature="0.0001" damping="0.015" />
+                <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="TH2_Link_collision" gap="0" />
+                <body name="TH1_Link" pos="0.034 0 0">
+                  <inertial pos="0.0157152 -0.00450987 5.47814e-05" quat="0.544444 0.54873 0.452868 0.444283" mass="0.00352818" diaginertia="2.73666e-07 1.90673e-07 1.46942e-07" />
+                  <joint name="TH1" range="0 1.57" actuatorfrcrange="-0.63 0.63" armature="0.0001" damping="0.015" />
+                  <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="TH1_Link_collision" gap="0" />
+                  <body name="TH1_tip" pos="0.017 -0.01 0">
+                    <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-09 1e-09 1e-09" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="FF4_Link" pos="0.119119 0.0311934 0.00905151">
+            <inertial pos="0.000275662 1.80122e-05 0.00101874" quat="0.419056 0.57261 0.551329 0.438801" mass="0.00724059" diaginertia="3.29574e-07 2.50622e-07 1.9563e-07" />
+            <joint name="FF4" range="-0.35 0.35" actuatorfrcrange="-0.6 0.6" armature="0.0001" damping="0.015" />
+            <geom type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="FF4_Link_collision" gap="0" />
+            <body name="FF3_Link" quat="0.706166 -0.706657 0.0364614 0.0252238">
+              <inertial pos="0.0172535 -0.00377221 -0.000271054" quat="0.00527612 0.704745 -0.0114372 0.709348" mass="0.0031382" diaginertia="3.15894e-07 2.55118e-07 1.0869e-07" />
+              <joint name="FF3" range="0 1.57" actuatorfrcrange="-0.87 0.87" armature="0.0001" damping="0.015" />
+              <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="FF3_Link_collision" gap="0" />
+              <body name="FF2_Link" pos="0.0330042 0 0" quat="0.999017 0.000346939 -0.00794622 -0.043618">
+                <inertial pos="0.0141707 -0.00225927 -0.000151304" quat="0.0771701 0.701619 -0.0728468 0.704606" mass="0.00205088" diaginertia="1.11579e-07 9.25966e-08 4.87651e-08" />
+                <joint name="FF2" range="0 1.57" actuatorfrcrange="-0.57 0.57" armature="0.0001" damping="0.015" />
+                <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="FF2_Link_collision" gap="0" />
+                <body name="FF1_Link" pos="0.027 0 0">
+                  <inertial pos="0.0139202 -0.00214964 -0.000161764" quat="0.551526 0.537975 0.437516 0.463661" mass="0.00220406" diaginertia="1.19035e-07 9.42083e-08 5.49588e-08" />
+                  <joint name="FF1" range="0 1.57" actuatorfrcrange="-0.57 0.57" armature="0.0001" damping="0.015" />
+                  <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="FF1_Link_collision" gap="0" />
+                  <body name="FF1_tip" pos="0.015 -0.003 0">
+                    <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-09 1e-09 1e-09" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="MF4_Link" pos="0.125619 0.00869341 0.0120515">
+            <inertial pos="0.000259594 6.71281e-07 0.000982869" quat="0.421502 0.570935 0.550068 0.44022" mass="0.00719069" diaginertia="3.26732e-07 2.46564e-07 1.94889e-07" />
+            <joint name="MF4" range="-0.35 0.35" actuatorfrcrange="-0.6 0.6" armature="0.0001" damping="0.015" />
+            <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="MF4_Link_collision" gap="0" />
+            <body name="MF3_Link" quat="0.70497 -0.705754 0.0549342 0.0437132">
+              <inertial pos="0.0169515 -0.0027167 -0.0002082" quat="0.0422097 0.702888 -0.0451631 0.708609" mass="0.00295134" diaginertia="2.86958e-07 2.20095e-07 1.19283e-07" />
+              <joint name="MF3" range="0 1.57" actuatorfrcrange="-0.87 0.87" armature="0.0001" damping="0.015" />
+              <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="MF3_Link_collision" gap="0" />
+              <body name="MF2_Link" pos="0.0330042 0 0" quat="0.997532 0.000554828 -0.00793442 -0.0697543">
+                <inertial pos="0.0135569 -0.00284584 0.000263719" quat="0.0583481 0.703907 -0.0680967 0.704608" mass="0.00231703" diaginertia="1.33926e-07 1.06588e-07 6.31363e-08" />
+                <joint name="MF2" range="0 1.57" actuatorfrcrange="-0.57 0.57" armature="0.0001" damping="0.015" />
+                <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="MF2_Link_collision" gap="0" />
+                <body name="MF1_Link" pos="0.027 0 0">
+                  <inertial pos="0.0144559 -0.00211675 -1.25505e-05" quat="0.562104 0.543582 0.429231 0.452016" mass="0.00261888" diaginertia="1.43297e-07 1.13558e-07 7.37806e-08" />
+                  <joint name="MF1" range="0 1.57" actuatorfrcrange="-0.57 0.57" armature="0.0001" damping="0.015" />
+                  <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="MF1_Link_collision" gap="0" />
+                  <body name="MF1_tip" pos="0.015 -0.003 0">
+                    <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-09 1e-09 1e-09" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="RF4_Link" pos="0.119119 -0.0123066 0.00955151">
+            <inertial pos="0.000275662 1.80122e-05 0.00101874" quat="0.419056 0.57261 0.551329 0.438801" mass="0.00724059" diaginertia="3.29574e-07 2.50622e-07 1.9563e-07" />
+            <joint name="RF4" range="-0.35 0.35" actuatorfrcrange="-0.6 0.6" armature="0.0001" damping="0.015" />
+            <geom type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="RF4_Link_collision" gap="0" />
+            <body name="RF3_Link" quat="0.706166 -0.706657 0.0364614 0.0252238">
+              <inertial pos="0.0172535 -0.0037722 -0.000271054" quat="0.0052763 0.704745 -0.0114372 0.709348" mass="0.0031382" diaginertia="3.15894e-07 2.55118e-07 1.0869e-07" />
+              <joint name="RF3" range="0 1.57" actuatorfrcrange="-0.87 0.87" armature="0.0001" damping="0.015" />
+              <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="RF3_Link_collision" gap="0" />
+              <body name="RF2_Link" pos="0.0330042 0 0" quat="0.999017 0.000346939 -0.00794622 -0.043618">
+                <inertial pos="0.0141707 -0.00225927 -0.000151303" quat="0.0771702 0.701619 -0.0728468 0.704606" mass="0.00205088" diaginertia="1.11579e-07 9.25966e-08 4.87651e-08" />
+                <joint name="RF2" range="0 1.57" actuatorfrcrange="-0.57 0.57" armature="0.0001" damping="0.015" />
+                <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="RF2_Link_collision" gap="0" />
+                <body name="RF1_Link" pos="0.027 0 0">
+                  <inertial pos="0.0139202 -0.00214964 -0.000161762" quat="0.551526 0.537974 0.437516 0.463662" mass="0.00220406" diaginertia="1.19035e-07 9.42082e-08 5.49588e-08" />
+                  <joint name="RF1" range="0 1.57" actuatorfrcrange="-0.57 0.57" armature="0.0001" damping="0.015" />
+                  <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="RF1_Link_collision" gap="0" />
+                  <body name="RF1_tip" pos="0.015 -0.003 0">
+                    <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-09 1e-09 1e-09" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+          <body name="LF5_Link" pos="0.0829683 -0.0079982 0.000751511" quat="0.643421 -0.630058 0.320979 -0.293274">
+            <inertial pos="0.0174726 -0.00865336 -0.0146641" quat="0.606772 0.259452 0.185598 0.728056" mass="0.0348567" diaginertia="4.40301e-06 3.9069e-06 1.36343e-06" />
+            <joint name="LF5" range="0 0.52" actuatorfrcrange="-0.63 0.63" armature="0.0001" damping="0.015" />
+            <geom type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="LF5_Link_collision" gap="0" />
+            <body name="LF4_Link" pos="0.0307384 0 0" quat="0.643421 0.630058 -0.320979 0.293274">
+              <inertial pos="0.000879848 0.000545797 0.00866002" quat="0.400083 0.586946 0.564443 0.420513" mass="0.00727146" diaginertia="3.32377e-07 2.52729e-07 1.97028e-07" />
+              <joint name="LF4" range="-0.35 0.35" actuatorfrcrange="-0.6 0.6" armature="0.0001" damping="0.015" />
+              <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="LF4_Link_collision" gap="0" />
+              <body name="LF3_Link" pos="0.000533987 0.00025 0.00763679" quat="0.707102 -0.707103 0.00266594 -0.00243001">
+                <inertial pos="0.0178897 -0.00168431 -0.000330795" quat="-0.112756 0.697465 0.109647 0.699147" mass="0.00174691" diaginertia="9.58969e-08 7.43564e-08 5.04693e-08" />
+                <joint name="LF3" range="0 1.57" actuatorfrcrange="-0.87 0.87" armature="0.0001" damping="0.015" />
+                <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="LF3_Link_collision" gap="0" />
+                <body name="LF2_Link" pos="0.0312208 0 0" quat="0.999355 -0.00012875 -0.00360108 0.03573">
+                  <inertial pos="0.0121393 -0.00125368 -0.00012932" quat="-0.00470823 0.705161 0.0356178 0.708136" mass="0.00146192" diaginertia="6.61134e-08 5.41836e-08 3.05949e-08" />
+                  <joint name="LF2" range="0 1.57" actuatorfrcrange="-0.57 0.57" armature="0.0001" damping="0.015" />
+                  <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="LF2_Link_collision" gap="0" />
+                  <body name="LF1_Link" pos="0.025 0 -2.5e-05">
+                    <inertial pos="0.0149328 -0.00204728 -1.27075e-05" quat="0.558792 0.560258 0.431454 0.433255" mass="0.00234737" diaginertia="9.42237e-08 7.58567e-08 4.23699e-08" />
+                    <joint name="LF1" range="0 1.57" actuatorfrcrange="-0.57 0.57" armature="0.0001" damping="0.015" />
+                    <geom quat="1 0 0 0" type="mesh" friction="0.7 0.00015 2e-05" rgba="1 1 1 1" mesh="LF1_Link_collision" gap="0" />
+                    <body name="LF1_tip" pos="0.02 -0.003 0">
+                      <inertial pos="0 0 0" mass="0.0001" diaginertia="1e-09 1e-09 1e-09" />
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="training_coin">
+      <joint name="coin" type="free" />
+      <geom name="coin" size="0.013 0.001" type="cylinder" priority="1" friction="0.7 0.00015 2e-05" solref="0.0022" solimp="0.995 0.999" rgba="0.8 0.55 0.12 1" mass="0.0055" gap="0" />
+    </body>
+  </worldbody>
+
+  <actuator>
+    <general name="WR1" joint="WR1" ctrlrange="-1.22 0.87" input="pos" biastype="affine" gainprm="20" biasprm="0 -20 -0.13435" />
+    <general name="WR2" joint="WR2" ctrlrange="-0.7 0.7" input="pos" biastype="affine" gainprm="20" biasprm="0 -20 -0.13435" />
+    <general name="TH4" joint="TH4" ctrlrange="0 1.745" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="TH3" joint="TH3" ctrlrange="0 1.047" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="TH2" joint="TH2" ctrlrange="0 1.396" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="TH1" joint="TH1" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="FF4" joint="FF4" ctrlrange="-0.35 0.35" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="FF3" joint="FF3" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="FF2" joint="FF2" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="FF1" joint="FF1" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="MF4" joint="MF4" ctrlrange="-0.35 0.35" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="MF3" joint="MF3" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="MF2" joint="MF2" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="MF1" joint="MF1" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="RF4" joint="RF4" ctrlrange="-0.35 0.35" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="RF3" joint="RF3" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="RF2" joint="RF2" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="RF1" joint="RF1" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="LF5" joint="LF5" ctrlrange="0 0.52" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="LF4" joint="LF4" ctrlrange="-0.35 0.35" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="LF3" joint="LF3" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="LF2" joint="LF2" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+    <general name="LF1" joint="LF1" ctrlrange="0 1.57" input="pos" biastype="affine" gainprm="10" biasprm="0 -10 -0.0494975" />
+  </actuator>
+
+  </mujoco>

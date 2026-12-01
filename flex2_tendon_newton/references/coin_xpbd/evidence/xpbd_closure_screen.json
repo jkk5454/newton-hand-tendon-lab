@@ -1,0 +1,2222 @@
+{
+  "one_coin_start": true,
+  "offset_mm": [
+    -0.21735532573716815,
+    -0.14179230079910196,
+    0.014316983423250697
+  ],
+  "source": "/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/outputs/coin_validation/winch_cycle/native_solver_training_70835126/blind_native_pivot_actor_0018_70238196",
+  "matched": 16,
+  "winner": 12,
+  "results": [
+    {
+      "slot": 0,
+      "onset": 29,
+      "wr1_mm": 0.0,
+      "closure_per_side_mm": 0.0,
+      "max_catch_streak": 1,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": null,
+      "support": {
+        "measured_frames": 47,
+        "middle_loaded_frames": 34,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 175.13689764342195,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.09855962544679642,
+              0.024004347622394562
+            ],
+            "best_opposing_face_pair_N": 0.0132296709343791,
+            "palmar_depth_mm": -9.05981555514094,
+            "ringward_travel_mm": 12.139351844787598,
+            "signed_roll_deg": 142.581537976578
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.00977514311671257,
+              0.0172821506857872
+            ],
+            "best_opposing_face_pair_N": 0.008015649393200874,
+            "palmar_depth_mm": -1.8823338525852797,
+            "ringward_travel_mm": 16.056068897247314,
+            "signed_roll_deg": 145.40818483633717
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 18,
+      "correct_opposing_steps": 3,
+      "correct_opposing_peak_frame_mean_N": 0.0016895981971174479
+    },
+    {
+      "slot": 1,
+      "onset": 29,
+      "wr1_mm": 6.0,
+      "closure_per_side_mm": 0.0,
+      "max_catch_streak": 1,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 38,
+        "reason": "outward_excluded_contact"
+      },
+      "support": {
+        "measured_frames": 33,
+        "middle_loaded_frames": 28,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 175.02177974110867,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.05299573391675949,
+              0.1069907620549202,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.220876448650216,
+            "ringward_travel_mm": 7.285412788391113,
+            "signed_roll_deg": 42.72014949346407
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10519300401210785,
+              0.050404321402311325
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.536687535297615,
+            "ringward_travel_mm": 10.995370864868164,
+            "signed_roll_deg": 133.16830541496512
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10876528918743134,
+              0.026724431663751602
+            ],
+            "best_opposing_face_pair_N": 0.01387813501060009,
+            "palmar_depth_mm": -8.83257569084678,
+            "ringward_travel_mm": 10.927789688110352,
+            "signed_roll_deg": 135.94621794932544
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.007555530406534672,
+              0.013228211551904678
+            ],
+            "best_opposing_face_pair_N": 0.006186776794493198,
+            "palmar_depth_mm": 0.19293226158333177,
+            "ringward_travel_mm": 13.957512378692627,
+            "signed_roll_deg": 138.2637101788468
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.409273775472187,
+            "ringward_mm": 7.293229103088379
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 144,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 1.6927083333333333,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 8,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 6,
+      "correct_opposing_steps": 6,
+      "correct_opposing_peak_frame_mean_N": 0.0034050610847771168
+    },
+    {
+      "slot": 2,
+      "onset": 29,
+      "wr1_mm": 14.0,
+      "closure_per_side_mm": 0.0,
+      "max_catch_streak": 0,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 41,
+        "reason": "outward_drop"
+      },
+      "support": {
+        "measured_frames": 36,
+        "middle_loaded_frames": 28,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 114.26759940409829,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.07848776131868362,
+              0.1424250304698944,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.224553850886437,
+            "ringward_travel_mm": 7.319201469421387,
+            "signed_roll_deg": 42.16810454049433
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.1138240396976471,
+              0.06283247470855713
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -13.312937303579531,
+            "ringward_travel_mm": 10.42514419555664,
+            "signed_roll_deg": 118.23706711415332
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.06483340263366699,
+              0.01031826063990593
+            ],
+            "best_opposing_face_pair_N": 0.0004794694250449538,
+            "palmar_depth_mm": -10.463683195969233,
+            "ringward_travel_mm": 7.912684440612793,
+            "signed_roll_deg": 95.47031479050528
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.01793578825891018,
+              0.013521736487746239,
+              0.05675017461180687
+            ],
+            "best_opposing_face_pair_N": 3.808128531090915e-05,
+            "palmar_depth_mm": -5.503295132505371,
+            "ringward_travel_mm": 7.608462333679199,
+            "signed_roll_deg": 75.32817103479894
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 24.857228822502442,
+            "ringward_mm": 7.327017784118652
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 129,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 1.3020833333333333,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 15,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 1,
+      "correct_opposing_steps": 0,
+      "correct_opposing_peak_frame_mean_N": 1.2563144991872832e-05
+    },
+    {
+      "slot": 3,
+      "onset": 29,
+      "wr1_mm": 0.0,
+      "closure_per_side_mm": 4.0,
+      "max_catch_streak": 0,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 40,
+        "reason": "discontinuous_live_coin_state"
+      },
+      "support": {
+        "measured_frames": 35,
+        "middle_loaded_frames": 28,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 113.88568424486111,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04226582869887352,
+              0.08555606007575989,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.133741082419743,
+            "ringward_travel_mm": 7.224677085876465,
+            "signed_roll_deg": 42.849199444844714
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.11379854381084442,
+              0.06336113065481186
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.31881785321599,
+            "ringward_travel_mm": 10.450443744659424,
+            "signed_roll_deg": 118.38253303659523
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.09972712397575378,
+              0.012773300521075726
+            ],
+            "best_opposing_face_pair_N": 0.0021875116508454084,
+            "palmar_depth_mm": -11.764591882584938,
+            "ringward_travel_mm": 7.405025482177734,
+            "signed_roll_deg": 84.19400331065984
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.04263422638177872,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -11.667385166239551,
+            "ringward_travel_mm": 7.209200859069824,
+            "signed_roll_deg": 39.72646515539381
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.538323726852823,
+            "ringward_mm": 7.2324934005737305
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 137,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 1.953125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 39,
+          "simultaneous_middle_ring_substeps_in_frame": 1
+        }
+      },
+      "simultaneous_steps": 2,
+      "correct_opposing_steps": 1,
+      "correct_opposing_peak_frame_mean_N": 0.00043088101665489376
+    },
+    {
+      "slot": 4,
+      "onset": 29,
+      "wr1_mm": 0.0,
+      "closure_per_side_mm": 10.0,
+      "max_catch_streak": 0,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 39,
+        "reason": "outward_excluded_contact"
+      },
+      "support": {
+        "measured_frames": 34,
+        "middle_loaded_frames": 28,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 106.72340167713996,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04018040746450424,
+              0.0894286260008812,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.07961344852827,
+            "ringward_travel_mm": 7.264062881469727,
+            "signed_roll_deg": 43.158082865684314
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.11836903542280197,
+              0.06687632203102112
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -15.413218270090178,
+            "ringward_travel_mm": 10.351859092712402,
+            "signed_roll_deg": 110.65829690464487
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10444264113903046,
+              0.013278922066092491
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -12.731486400428086,
+            "ringward_travel_mm": 6.722535133361816,
+            "signed_roll_deg": 70.02791086778022
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.02413865365087986,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -13.92653461340162,
+            "ringward_travel_mm": 4.989068031311035,
+            "signed_roll_deg": 20.27780277684416
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.847207147692423,
+            "ringward_mm": 7.271879196166992
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 128,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 1.0416666666666667,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 23,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 1,
+      "correct_opposing_steps": 0,
+      "correct_opposing_peak_frame_mean_N": 0.0
+    },
+    {
+      "slot": 5,
+      "onset": 29,
+      "wr1_mm": 6.0,
+      "closure_per_side_mm": 4.0,
+      "max_catch_streak": 0,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 40,
+        "reason": "outward_excluded_contact"
+      },
+      "support": {
+        "measured_frames": 35,
+        "middle_loaded_frames": 28,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 112.48273928367028,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.05188501253724098,
+              0.1012403666973114,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.1373347681438,
+            "ringward_travel_mm": 7.307503700256348,
+            "signed_roll_deg": 42.969279236364876
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.11180629581212997,
+              0.0685158222913742
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.82921207609903,
+            "ringward_travel_mm": 10.76367712020874,
+            "signed_roll_deg": 118.26803147247323
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.09042657911777496,
+              0.014056481420993805
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -10.562835747099985,
+            "ringward_travel_mm": 7.133723258972168,
+            "signed_roll_deg": 72.79037078542636
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.019172055646777153,
+              0.020767059177160263,
+              0.02859046310186386
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -7.913365184149827,
+            "ringward_travel_mm": 8.006490707397461,
+            "signed_roll_deg": 43.33512089848962
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.658403518372985,
+            "ringward_mm": 7.315320014953613
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 130,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 1.6927083333333333,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 24,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 0,
+      "correct_opposing_steps": 0,
+      "correct_opposing_peak_frame_mean_N": 0.0
+    },
+    {
+      "slot": 6,
+      "onset": 29,
+      "wr1_mm": 14.0,
+      "closure_per_side_mm": 4.0,
+      "max_catch_streak": 0,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 41,
+        "reason": "nonhand_support"
+      },
+      "support": {
+        "measured_frames": 36,
+        "middle_loaded_frames": 28,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 109.3836828508243,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.07491633296012878,
+              0.1338203400373459,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.197850880032952,
+            "ringward_travel_mm": 7.377054214477539,
+            "signed_roll_deg": 42.556453142524354
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.08252597600221634,
+              0.07160282135009766
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -13.644147424773791,
+            "ringward_travel_mm": 10.159893989562988,
+            "signed_roll_deg": 112.91719421938383
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.1061384528875351,
+              0.0040802317671477795
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -10.707160650228282,
+            "ringward_travel_mm": 7.098810195922852,
+            "signed_roll_deg": 85.1528733254545
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.04358730837702751,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -7.1040436381167495,
+            "ringward_travel_mm": 7.384402275085449,
+            "signed_roll_deg": 41.57442817466772
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.245577424532456,
+            "ringward_mm": 7.384870529174805
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 123,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 0.9114583333333334,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 10,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 0,
+      "correct_opposing_steps": 0,
+      "correct_opposing_peak_frame_mean_N": 0.0
+    },
+    {
+      "slot": 7,
+      "onset": 29,
+      "wr1_mm": 6.0,
+      "closure_per_side_mm": 10.0,
+      "max_catch_streak": 0,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 41,
+        "reason": "nonhand_support"
+      },
+      "support": {
+        "measured_frames": 36,
+        "middle_loaded_frames": 28,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 109.14696926750146,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.0517418347299099,
+              0.10998955368995667,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.079893494858315,
+            "ringward_travel_mm": 7.355096817016602,
+            "signed_roll_deg": 43.316920211303724
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10682934522628784,
+              0.07205048203468323
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -15.483442691108625,
+            "ringward_travel_mm": 10.386375427246094,
+            "signed_roll_deg": 113.69194773389756
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.0964316576719284,
+              0.01863846182823181
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -11.124500754741419,
+            "ringward_travel_mm": 5.887174606323242,
+            "signed_roll_deg": 70.15386829627262
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.02272908017039299,
+              0.025936340913176537,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -10.82251312973175,
+            "ringward_travel_mm": 4.8403167724609375,
+            "signed_roll_deg": 36.98114692925724
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 26.00604449331184,
+            "ringward_mm": 7.362913131713867
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 121,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 0.5208333333333334,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 20,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 1,
+      "correct_opposing_steps": 0,
+      "correct_opposing_peak_frame_mean_N": 0.0
+    },
+    {
+      "slot": 8,
+      "onset": 31,
+      "wr1_mm": 0.0,
+      "closure_per_side_mm": 0.0,
+      "max_catch_streak": 1,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": null,
+      "support": {
+        "measured_frames": 47,
+        "middle_loaded_frames": 34,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 175.13689764342195,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.09855962544679642,
+              0.024004347622394562
+            ],
+            "best_opposing_face_pair_N": 0.0132296709343791,
+            "palmar_depth_mm": -9.05981555514094,
+            "ringward_travel_mm": 12.139351844787598,
+            "signed_roll_deg": 142.581537976578
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.00977514311671257,
+              0.0172821506857872
+            ],
+            "best_opposing_face_pair_N": 0.008015649393200874,
+            "palmar_depth_mm": -1.8823338525852797,
+            "ringward_travel_mm": 16.056068897247314,
+            "signed_roll_deg": 145.40818483633717
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 18,
+      "correct_opposing_steps": 3,
+      "correct_opposing_peak_frame_mean_N": 0.0016895981971174479
+    },
+    {
+      "slot": 9,
+      "onset": 31,
+      "wr1_mm": 6.0,
+      "closure_per_side_mm": 0.0,
+      "max_catch_streak": 0,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 46,
+        "reason": "outward_drop"
+      },
+      "support": {
+        "measured_frames": 41,
+        "middle_loaded_frames": 36,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 168.47201002605522,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10219598561525345,
+              0.02790425345301628
+            ],
+            "best_opposing_face_pair_N": 0.01590575836598873,
+            "palmar_depth_mm": -8.977227283537216,
+            "ringward_travel_mm": 12.14575719833374,
+            "signed_roll_deg": 142.01910771284787
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.008130107074975967,
+              0.010666505433619022
+            ],
+            "best_opposing_face_pair_N": 0.006667551584541798,
+            "palmar_depth_mm": 1.214152188066441,
+            "ringward_travel_mm": 16.172104120254517,
+            "signed_roll_deg": 145.62791859099633
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 5,
+      "correct_opposing_steps": 5,
+      "correct_opposing_peak_frame_mean_N": 0.005074707791209221
+    },
+    {
+      "slot": 10,
+      "onset": 31,
+      "wr1_mm": 14.0,
+      "closure_per_side_mm": 0.0,
+      "max_catch_streak": 0,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 35,
+        "reason": "outward_excluded_contact"
+      },
+      "support": {
+        "measured_frames": 30,
+        "middle_loaded_frames": 27,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 135.51361923979607,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10415436327457428,
+              0.027413271367549896
+            ],
+            "best_opposing_face_pair_N": 0.015325115993618965,
+            "palmar_depth_mm": -8.940774802416758,
+            "ringward_travel_mm": 12.13874626159668,
+            "signed_roll_deg": 141.9162788434315
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.007623791228979826,
+              0.008433320559561253
+            ],
+            "best_opposing_face_pair_N": 0.006254131905734539,
+            "palmar_depth_mm": 3.4373486324399765,
+            "ringward_travel_mm": 16.5365549325943,
+            "signed_roll_deg": 145.2217078247935
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 2,
+      "correct_opposing_steps": 2,
+      "correct_opposing_peak_frame_mean_N": 0.0012600468471646309
+    },
+    {
+      "slot": 11,
+      "onset": 31,
+      "wr1_mm": 0.0,
+      "closure_per_side_mm": 4.0,
+      "max_catch_streak": 5,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 38,
+        "reason": "outward_drop"
+      },
+      "support": {
+        "measured_frames": 33,
+        "middle_loaded_frames": 32,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 175.85716664847192,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10476019978523254,
+              0.029609156772494316
+            ],
+            "best_opposing_face_pair_N": 0.01798822171986103,
+            "palmar_depth_mm": -9.218322586592876,
+            "ringward_travel_mm": 12.095736980438232,
+            "signed_roll_deg": 142.4914568339279
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.005434520076960325,
+              0.013261176645755768
+            ],
+            "best_opposing_face_pair_N": 0.004453062079846859,
+            "palmar_depth_mm": -1.650095241931223,
+            "ringward_travel_mm": 15.88444471359253,
+            "signed_roll_deg": 149.99062927878074
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 727,
+      "correct_opposing_steps": 726,
+      "correct_opposing_peak_frame_mean_N": 0.5642695426940918
+    },
+    {
+      "slot": 12,
+      "onset": 31,
+      "wr1_mm": 0.0,
+      "closure_per_side_mm": 10.0,
+      "max_catch_streak": 7,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        },
+        {
+          "loop_number": 1,
+          "event": "out_MF_RF",
+          "frame": 38,
+          "t_s": 1.2666666666666666,
+          "center_palm_mm": [
+            170.08177185058594,
+            -5.302377223968506,
+            8.166268348693848
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 32,
+          "flip_deg": 174.7548911509281,
+          "minimum_opposed_force_over_hold_N": 0.06362436711788177,
+          "index_to_little_travel_mm": 23.46497106552124,
+          "pivot_crossing_frame": 29
+        }
+      ],
+      "failure": null,
+      "support": {
+        "measured_frames": 34,
+        "middle_loaded_frames": 34,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 175.78769157143452,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10901563614606857,
+              0.033083390444517136
+            ],
+            "best_opposing_face_pair_N": 0.01998463086783886,
+            "palmar_depth_mm": -9.523559598904356,
+            "ringward_travel_mm": 11.996499061584473,
+            "signed_roll_deg": 143.57329344922204
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.07549029588699341,
+              0.12762795388698578
+            ],
+            "best_opposing_face_pair_N": 0.06362436711788177,
+            "palmar_depth_mm": -4.645273390029884,
+            "ringward_travel_mm": 16.419878840446472,
+            "signed_roll_deg": 165.53248275003526
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 4318,
+      "correct_opposing_steps": 4315,
+      "correct_opposing_peak_frame_mean_N": 0.8463015556335449
+    },
+    {
+      "slot": 13,
+      "onset": 31,
+      "wr1_mm": 6.0,
+      "closure_per_side_mm": 4.0,
+      "max_catch_streak": 4,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 38,
+        "reason": "outward_drop"
+      },
+      "support": {
+        "measured_frames": 33,
+        "middle_loaded_frames": 33,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 174.14143176311694,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10079429298639297,
+              0.025804447010159492
+            ],
+            "best_opposing_face_pair_N": 0.014515811577439308,
+            "palmar_depth_mm": -9.105709372541138,
+            "ringward_travel_mm": 12.084678649902344,
+            "signed_roll_deg": 142.69579734419392
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.019616564735770226,
+              0.01860792562365532
+            ],
+            "best_opposing_face_pair_N": 0.01597290113568306,
+            "palmar_depth_mm": 0.4059023006987861,
+            "ringward_travel_mm": 16.26533329486847,
+            "signed_roll_deg": 149.26134101301193
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 747,
+      "correct_opposing_steps": 746,
+      "correct_opposing_peak_frame_mean_N": 0.35186678171157837
+    },
+    {
+      "slot": 14,
+      "onset": 31,
+      "wr1_mm": 14.0,
+      "closure_per_side_mm": 4.0,
+      "max_catch_streak": 4,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        }
+      ],
+      "failure": {
+        "frame": 38,
+        "reason": "outward_drop"
+      },
+      "support": {
+        "measured_frames": 33,
+        "middle_loaded_frames": 32,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 172.20289803108116,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10262700915336609,
+              0.02798374928534031
+            ],
+            "best_opposing_face_pair_N": 0.016476625576615334,
+            "palmar_depth_mm": -9.087089465790159,
+            "ringward_travel_mm": 12.115049839019775,
+            "signed_roll_deg": 142.72728745942615
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.03158003091812134,
+              0.024929501116275787
+            ],
+            "best_opposing_face_pair_N": 0.02146872878074646,
+            "palmar_depth_mm": 2.6020498344060448,
+            "ringward_travel_mm": 16.56403076648712,
+            "signed_roll_deg": 149.51138625266967
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 787,
+      "correct_opposing_steps": 785,
+      "correct_opposing_peak_frame_mean_N": 0.33318910002708435
+    },
+    {
+      "slot": 15,
+      "onset": 31,
+      "wr1_mm": 6.0,
+      "closure_per_side_mm": 10.0,
+      "max_catch_streak": 7,
+      "prefix_pose_error": 0.0,
+      "events": [
+        {
+          "loop_number": 1,
+          "event": "initial_FF_MF",
+          "frame": 4,
+          "t_s": 0.13333333333333333,
+          "center_palm_mm": [
+            136.7408905029297,
+            18.162593841552734,
+            13.732880592346191
+          ],
+          "pair": [
+            "FF",
+            "MF"
+          ],
+          "held_since": 2,
+          "flip_deg": 6.254542440316133,
+          "minimum_opposed_force_over_hold_N": 0.17964033782482147,
+          "index_to_little_travel_mm": 1.0418432316122974,
+          "pivot_crossing_frame": null
+        },
+        {
+          "loop_number": 1,
+          "event": "out_MF_RF",
+          "frame": 38,
+          "t_s": 1.2666666666666666,
+          "center_palm_mm": [
+            174.98036193847656,
+            -4.4245123863220215,
+            2.2886247634887695
+          ],
+          "pair": [
+            "MF",
+            "RF"
+          ],
+          "held_since": 32,
+          "flip_deg": 170.83598171164408,
+          "minimum_opposed_force_over_hold_N": 0.0806848406791687,
+          "index_to_little_travel_mm": 22.587106227874756,
+          "pivot_crossing_frame": 29
+        }
+      ],
+      "failure": {
+        "frame": 40,
+        "reason": "outward_drop"
+      },
+      "support": {
+        "measured_frames": 34,
+        "middle_loaded_frames": 34,
+        "middle_only_frames_before_receipt": 0,
+        "first_middle_only_frame": null,
+        "max_middle_supported_turn_deg": 172.64786388532568,
+        "first_ring_load_frame": 30,
+        "first_ring_load_witness": [
+          {
+            "frame": 28,
+            "ff_mf_rf_N": [
+              0.05268804728984833,
+              0.10151417553424835,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -19.94437803922231,
+            "ringward_travel_mm": -0.3084564208984375,
+            "signed_roll_deg": -0.7972408672714502
+          },
+          {
+            "frame": 29,
+            "ff_mf_rf_N": [
+              0.04073420912027359,
+              0.08543166518211365,
+              0.0
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -18.15911808978731,
+            "ringward_travel_mm": 7.206872940063477,
+            "signed_roll_deg": 42.74442019931686
+          },
+          {
+            "frame": 30,
+            "ff_mf_rf_N": [
+              0.0,
+              0.12461148947477341,
+              0.04353638365864754
+            ],
+            "best_opposing_face_pair_N": 0.0,
+            "palmar_depth_mm": -14.081282757728246,
+            "ringward_travel_mm": 11.354472160339355,
+            "signed_roll_deg": 130.85839145240985
+          },
+          {
+            "frame": 31,
+            "ff_mf_rf_N": [
+              0.0,
+              0.1210889145731926,
+              0.03735768049955368
+            ],
+            "best_opposing_face_pair_N": 0.023700308054685593,
+            "palmar_depth_mm": -9.456953507479277,
+            "ringward_travel_mm": 12.052918434143066,
+            "signed_roll_deg": 143.70355386974055
+          },
+          {
+            "frame": 32,
+            "ff_mf_rf_N": [
+              0.0,
+              0.10116367787122726,
+              0.16593053936958313
+            ],
+            "best_opposing_face_pair_N": 0.08318736404180527,
+            "palmar_depth_mm": -2.4935580228886502,
+            "ringward_travel_mm": 16.764408588409424,
+            "signed_roll_deg": 163.46471750536114
+          }
+        ],
+        "initial_grip_state": {
+          "dorsal_clearance_mm": 9.52131510370759,
+          "inward_speed_prior_mm_s": 57.63178521686547,
+          "dorsal_clearance_two_frames_later_mm": -4.25873209155216
+        },
+        "dorsal_continuous_support": {
+          "middle": {
+            "start_frame": 23,
+            "end_frame": 29,
+            "forward_deg": 25.433544481324965,
+            "ringward_mm": 7.214689254760742
+          },
+          "middle_after_index_release": {
+            "start_frame": null,
+            "end_frame": null,
+            "forward_deg": 0.0,
+            "ringward_mm": 0.0
+          }
+        },
+        "first_ring_substep": {
+          "frame": 30,
+          "substep": 149,
+          "substeps_per_frame": 256,
+          "no_hand_above_4mN_before_ms": 3.125,
+          "gap_lower_bound": false,
+          "middle_loaded_on_arrival": false,
+          "ring_loaded_substeps_in_frame": 9,
+          "simultaneous_middle_ring_substeps_in_frame": 0
+        }
+      },
+      "simultaneous_steps": 1367,
+      "correct_opposing_steps": 1366,
+      "correct_opposing_peak_frame_mean_N": 0.5707619786262512
+    }
+  ],
+  "max_direct_servo_force": 0.0,
+  "max_applied_coin_force": 0.0
+}
