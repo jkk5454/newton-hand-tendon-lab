@@ -1,0 +1,96 @@
+{
+  "source": {
+    "url": "https://www.bilibili.com/video/BV1AZ4y1u7Pm/?t=125",
+    "bvid": "BV1AZ4y1u7Pm",
+    "cid": 211749022,
+    "title": "让我们在这个暑假学会手指转硬币的超帅技能吧！Kay教你手极硬币！Coin roll",
+    "uploader": "Whirl转笔小店",
+    "cached_source_sha256": "9f03037f7eb66e2c75d6618c7232606b48e5efa3a63f17cffd371cd9d5b8fa11",
+    "width": 852,
+    "height": 480,
+    "fps": 30,
+    "duration_seconds": 444.43
+  },
+  "method": "从本地缓存的原始视频流按时间解码。六个时间点均落在 30 fps 帧格上。关键帧采用相同的像素裁剪和缩放。币心读数由可见外轮廓目测，窄边帧受遮挡。",
+  "figure_crop_source_xyxy": [
+    315,
+    38,
+    594,
+    299
+  ],
+  "frames": [
+    {
+      "frame_at_30fps": 3765,
+      "seconds": 125.5,
+      "visible": "食中之间，币缘可见",
+      "approximate_visible_coin_center_source_px": [
+        456,
+        151
+      ]
+    },
+    {
+      "frame_at_30fps": 3780,
+      "seconds": 126.0,
+      "visible": "中指指背上，币面展开",
+      "approximate_visible_coin_center_source_px": [
+        470,
+        155
+      ]
+    },
+    {
+      "frame_at_30fps": 4014,
+      "seconds": 133.8,
+      "visible": "中无之间，币缘可见",
+      "approximate_visible_coin_center_source_px": [
+        467,
+        148
+      ]
+    },
+    {
+      "frame_at_30fps": 4029,
+      "seconds": 134.3,
+      "visible": "币面转向无名指背",
+      "approximate_visible_coin_center_source_px": [
+        468,
+        150
+      ]
+    },
+    {
+      "frame_at_30fps": 4050,
+      "seconds": 135.0,
+      "visible": "无名指背上，小指在外侧",
+      "approximate_visible_coin_center_source_px": [
+        474,
+        151
+      ]
+    },
+    {
+      "frame_at_30fps": 4194,
+      "seconds": 139.8,
+      "visible": "无小之间，小指收住币缘",
+      "approximate_visible_coin_center_source_px": [
+        507,
+        149
+      ]
+    }
+  ],
+  "screen_measurement": {
+    "at_seconds": 135.0,
+    "source_y_px": 148,
+    "face_visible_width_px_approx": [
+      36,
+      40
+    ],
+    "coin_visible_right_edge_to_little_finger_visible_left_edge_px_approx": [
+      4,
+      6
+    ],
+    "measurement_limit": "观察源图像素剖面的外观；边缘受阴影和模糊影响，间隙读数有约 2 个像素不确定度，不能换算为 3D 指间距。"
+  },
+  "interpretation": "中指、无名指两次承接都出现较宽的可见币面，最后小指收向币缘。可将币在无名指背上低速受托设为第二拍的局部训练目标，之后再练小指接边和恢复竖直夹持。受托力和局部相对速度需在仿真独立测量。",
+  "limits": [
+    "单机位视频可辨投影方向和皮肤轮廓。无相机标定、手的三维位置、力传感器或币面标志坐标。",
+    "演示含讲解停顿。不能用两个时间戳的差值规定策略运动时间。",
+    "任务规定的接触阈值、法线角度和连续七帧夹持是仿真验收标准。"
+  ]
+}

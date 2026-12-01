@@ -1,0 +1,2550 @@
+{
+  "scope": "Checkpoint ancestry through update 41. World composition, rewards and curriculum changed across branches.",
+  "rows": [
+    {
+      "batch": 1,
+      "seed": 871972448,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 5,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 52,
+      "return_mean": -3.7290855600061668
+    },
+    {
+      "batch": 2,
+      "seed": 939990027,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 5,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 65,
+      "return_mean": -2.4861965399342236
+    },
+    {
+      "batch": 3,
+      "seed": 232309441,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 5,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 58,
+      "return_mean": -1.024558999644918
+    },
+    {
+      "batch": 4,
+      "seed": 669785227,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 5,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 56,
+      "return_mean": -1.6368922067470875
+    },
+    {
+      "batch": 5,
+      "seed": 771363316,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 6,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 68,
+      "return_mean": 0.4973772466175461
+    },
+    {
+      "batch": 6,
+      "seed": 862678546,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 6,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 62,
+      "return_mean": -1.396555737854568
+    },
+    {
+      "batch": 7,
+      "seed": 542900638,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 5,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 55,
+      "return_mean": -0.7098280673036044
+    },
+    {
+      "batch": 8,
+      "seed": 172536328,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 6,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 50,
+      "return_mean": 3.1452183245147545
+    },
+    {
+      "batch": 9,
+      "seed": 899821821,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 6,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 99,
+      "return_mean": 1.0850973830490904
+    },
+    {
+      "batch": 10,
+      "seed": 223951040,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 5,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 119,
+      "return_mean": -3.3133733681212383
+    },
+    {
+      "batch": 11,
+      "seed": 7423178,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 0,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 104,
+      "return_mean": -14.474793846034538
+    },
+    {
+      "batch": 12,
+      "seed": 170135447,
+      "gravity_m_s2": 0.5,
+      "worlds": 6,
+      "initial": 6,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 110,
+      "return_mean": -2.4275690304651225
+    },
+    {
+      "batch": 13,
+      "seed": 991350687,
+      "gravity_m_s2": 9.81,
+      "worlds": 6,
+      "initial": 3,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 80,
+      "return_mean": -2.5754410966902985
+    },
+    {
+      "batch": 14,
+      "seed": 1055218857,
+      "gravity_m_s2": 9.81,
+      "worlds": 6,
+      "initial": 6,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 136,
+      "return_mean": -3.602545761011394
+    },
+    {
+      "batch": 15,
+      "seed": 822206884,
+      "gravity_m_s2": 9.81,
+      "worlds": 6,
+      "initial": 6,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 192,
+      "return_mean": -4.547222223350097
+    },
+    {
+      "batch": 16,
+      "seed": 335242110,
+      "gravity_m_s2": 9.81,
+      "worlds": 24,
+      "initial": 24,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 557,
+      "return_mean": -3.1157751317698854
+    },
+    {
+      "batch": 17,
+      "seed": 347794349,
+      "gravity_m_s2": 9.81,
+      "worlds": 24,
+      "initial": 24,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 533,
+      "return_mean": -2.5548734376702664
+    },
+    {
+      "batch": 18,
+      "seed": 650141050,
+      "gravity_m_s2": 9.81,
+      "worlds": 24,
+      "initial": 24,
+      "first": 0,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 675,
+      "return_mean": -5.806941732248472
+    },
+    {
+      "batch": 19,
+      "seed": 771341803,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 2,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 516,
+      "return_mean": -7.727851884690027
+    },
+    {
+      "batch": 20,
+      "seed": 232176885,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 1,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 500,
+      "return_mean": -7.804324701856234,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 21,
+      "seed": 14052940,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 2,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 516,
+      "return_mean": -4.808001349671598,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 22,
+      "seed": 1059045594,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 1,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 651,
+      "return_mean": -9.704883264459365,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 23,
+      "seed": 102724997,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 2,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 730,
+      "return_mean": -10.25264701371049,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 24,
+      "seed": 874903502,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 2,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 639,
+      "return_mean": -8.460508201751287,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 25,
+      "seed": 128934685,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 2,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 610,
+      "return_mean": -7.502135002957398,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 26,
+      "seed": 302452001,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 2,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 623,
+      "return_mean": -7.198608371267197,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 27,
+      "seed": 142196272,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 2,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 669,
+      "return_mean": -4.4753685879472185,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 28,
+      "seed": 620385787,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 2,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 664,
+      "return_mean": -10.609531570075566,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 29,
+      "seed": 703925160,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 4,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 298,
+      "return_mean": -15.596580981176524,
+      "original_policy_decisions": 298,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "batch": 30,
+      "seed": 1024238793,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 6,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 276,
+      "return_mean": -11.048709322840812,
+      "original_policy_decisions": 276,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 6,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 31,
+      "seed": 905347669,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 5,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 277,
+      "return_mean": -11.243316193244318,
+      "original_policy_decisions": 277,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 5,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 32,
+      "seed": 747547264,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 5,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 324,
+      "return_mean": -11.649403110727134,
+      "original_policy_decisions": 324,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 5,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 33,
+      "seed": 741245044,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 5,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 315,
+      "return_mean": -12.347780927013481,
+      "original_policy_decisions": 315,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 5,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 34,
+      "seed": 526518520,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 6,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 307,
+      "return_mean": -11.387827766271524,
+      "original_policy_decisions": 307,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 6,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 35,
+      "seed": 585459690,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 6,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 321,
+      "return_mean": -12.237456977616555,
+      "original_policy_decisions": 321,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 6,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 36,
+      "seed": 132872671,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 4,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 303,
+      "return_mean": -13.835116589399234,
+      "original_policy_decisions": 303,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 4,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 37,
+      "seed": 68330213,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 4,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 258,
+      "return_mean": -13.875667635495383,
+      "original_policy_decisions": 258,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 4,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 38,
+      "seed": 843257625,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 4,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 214,
+      "return_mean": -12.052443037752516,
+      "original_policy_decisions": 214,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 4,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 39,
+      "seed": 611411645,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 4,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 272,
+      "return_mean": -14.55301754628744,
+      "original_policy_decisions": 272,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 4,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 40,
+      "seed": 16635043,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 4,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 248,
+      "return_mean": -13.076812781830789,
+      "original_policy_decisions": 248,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 4,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    },
+    {
+      "batch": 41,
+      "seed": 486077703,
+      "gravity_m_s2": 9.81,
+      "worlds": 16,
+      "initial": 16,
+      "first": 4,
+      "second": 0,
+      "max_loops": 0,
+      "decisions": 246,
+      "return_mean": -13.049395800366899,
+      "original_policy_decisions": 246,
+      "certified_loops": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "longest_qualified_outward_streak_by_world": [
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "policy_from_reset": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 0,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      },
+      "native_first_beat_prefix": {
+        "worlds": 8,
+        "initial": 8,
+        "first": 4,
+        "second": 0,
+        "returned": 0,
+        "reflipped": 0
+      }
+    }
+  ]
+}

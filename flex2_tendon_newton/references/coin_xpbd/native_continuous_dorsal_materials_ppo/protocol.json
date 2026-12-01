@@ -1,0 +1,450 @@
+{
+  "physics": {
+    "solver": "SolverXPBD",
+    "state_device": "cuda:0",
+    "mujoco_cpu_step": false,
+    "collisions": "CollisionPipeline",
+    "tendon_kernel": "pull_cables",
+    "active_winches": 38,
+    "physics_step_s": 0.00013020833333333333,
+    "collision_worlds": 16,
+    "convex_gjk_mpr_dispatch": "fused",
+    "xpbd_iterations": 16,
+    "rigid_contact_con_weighting": true,
+    "xpbd_relaxation": {
+      "joint_linear_relaxation": 0.7,
+      "joint_angular_relaxation": 0.4,
+      "rigid_contact_relaxation": 0.8
+    },
+    "passive_hinge_integration": "implicit_drag_on_constraint_coupled_rotors",
+    "source_hinge_damping_Nms": [
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873
+    ],
+    "passive_hinge_scale": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reflected_inertia": "base_mounted_one_to_one_constraint",
+    "reflected_inertia_kg_m2": [
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "rotor_count_per_world": 23
+  },
+  "model_sha256": "39c9a447128a51e3b1209cad458f9d0b7ea53d15cc2e97220ef5bac75d523592",
+  "tape_sha256": "71e3846abfc84c68f427d87d2a2c455dc6c46d2171f704cb0dcc4dfe57ce4d06",
+  "action_count": 71,
+  "seed": 81042673,
+  "worlds": 16,
+  "physics_substeps": 256,
+  "held_out_seed": 51938642,
+  "jitter_mm": 0.4,
+  "gravity_schedule": [
+    0.5,
+    1.0,
+    2.5,
+    5.0,
+    7.5,
+    9.81
+  ],
+  "holdout_every": 4,
+  "training_worlds_reset_once_per_episode": true,
+  "physical_variation": {
+    "fractional_half_range": 0.05,
+    "parameters": [
+      "coin sliding coefficient",
+      "rotor bearing damping"
+    ],
+    "world_zero_nominal": true,
+    "training_cohort": "broad original starts only; keep guided, exact and near-start materials nominal"
+  },
+  "little_reach": {
+    "fingers": [
+      "LF3",
+      "LF2",
+      "LF1"
+    ],
+    "features": [
+      "convex_gap",
+      "closing_speed"
+    ],
+    "shallow_clearance_mm": 12.0,
+    "preparation_gap_mm": 4.0,
+    "max_gain_per_stage": 2.0,
+    "max_retreat_cost_per_stage": 1.5,
+    "travel_target_mm": 8.0
+  },
+  "sustained_loop": {
+    "gamma": 0.9985,
+    "gae_lambda": 0.995,
+    "training_frames": 6000,
+    "training_laps": 12,
+    "handoff_rewards": [
+      2.0,
+      14.0,
+      18.0,
+      6.0,
+      5.0,
+      8.0,
+      10.0,
+      16.0
+    ],
+    "first_lap": 80.0,
+    "repeated_lap": 100.0,
+    "next_lap_first_beat": 20.0,
+    "maximum_opposed_contact_credit_per_dorsal_beat": 3.0,
+    "maximum_dwell_credit_per_handoff": 7.0,
+    "opening_reference_cost": false,
+    "original_starts_every_update": true,
+    "auxiliary_batches": "native first-beat roll-in and policy from reset in each original-start batch"
+  },
+  "native_free_reels": {
+    "first_beat": "measured native XPBD and neural residual",
+    "after_first_catch": "38 independent spool velocities from the current physical strokes, including subsequent laps",
+    "channels": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "wrist_mm_per_frame": 8.0,
+    "other_mm_per_frame": 6.0,
+    "max_held_control_frames": 3,
+    "immediate_replan": "phase or loaded-digit change",
+    "original_training_bootstrap": "half use the native opening, other half policy from reset",
+    "frozen_original_trials": "policy from reset, no teaching prefix or mid-episode state load",
+    "training_settings": {
+      "repeated_outward_pass_reward": 50.0,
+      "phase_specific_policy_gradient": true,
+      "unassisted_near_fraction": 0.125,
+      "unassisted_exact_fraction": 0.125,
+      "early_takeover_fraction": 0.125,
+      "takeover_qualified_frames": [
+        5,
+        3,
+        1,
+        0
+      ],
+      "near_origin_radii_mm": [
+        0.002,
+        0.01,
+        0.04,
+        0.15,
+        0.4
+      ]
+    },
+    "dorsal_replan": {
+      "phase": "out_RF_LF",
+      "ring_load_N": 0.012,
+      "clearance_band_mm": [
+        -4.0,
+        8.0
+      ],
+      "change_per_frame_mm": 1.5,
+      "on_sign_change": true
+    },
+    "receipt_transport": {
+      "phase": "out_RF_LF",
+      "digits": [
+        "MF",
+        "RF",
+        "LF"
+      ],
+      "directions": [
+        "ulnar",
+        "dorsal"
+      ],
+      "target_range_mm": 12.0,
+      "mcp_reel_correction_limit_mm": 4.0,
+      "channels": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ]
+    },
+    "anticipatory_transport": {
+      "digits": [
+        "MF",
+        "RF",
+        "LF"
+      ],
+      "axial_channels": [
+        67,
+        68,
+        69
+      ],
+      "requested_axial_range_mm": 12.0,
+      "maximum_offset_mm": 4.0,
+      "onset": "MF and RF each loaded to 0.012 N with 6 mm ulnar travel, or a qualified frame",
+      "observations": "RF and LF shaft distances along the required signed face normal and radial distances in the disk plane, during both dorsal stages",
+      "ring_preparation_curriculum": "After an original batch with zero first catches and zero pre-receipt actions on unassisted starts, enable RF-only preparation under dorsal MF load; 2 mm offset, 0.5 mm per frame, 2 maximum progress reward per outward pass",
+      "face_approach_reward": "at most 3 per dorsal pass; 1 per 5 mm new reduction in signed face and radial miss, with consecutive valid dorsal RF support of 1/8 frame",
+      "phases": [
+        "out_MF_RF",
+        "out_RF_LF"
+      ],
+      "early_guided": "nine learned direction actions over recorded winches",
+      "late_guided": "full policy takes over at acceptance or the end of the recorded opening",
+      "forecast_receiver": {
+        "source": "previous verified grip normal and live MCP spacing",
+        "blend_to_live_deg": [
+          80,
+          150
+        ],
+        "features": [
+          "pivot signed face mm",
+          "pivot radial mm",
+          "receiver signed face mm",
+          "receiver radial mm"
+        ],
+        "usage": "actor and critic measurements; existing bounded progress shaping follows the current receiving pair; no imposed winch command",
+        "guided_practice": "spare nominal worlds integrate the recorded dorsal support after first catch, then independently sample PPO; half the batch uses the policy from reset"
+      },
+      "ring_landing_potential": {
+        "shaft_signed_band_mm": [
+          8.0,
+          10.5
+        ],
+        "radial_limit_mm": 13.0,
+        "miss_scale_mm": 5.0,
+        "peak": 2.0,
+        "support": "dorsal first beat during RF preparation, MF loaded for at least 1/8 frame",
+        "shaping": "gamma * next potential - previous potential; zero potential outside support and at terminal"
+      }
+    },
+    "middle_brake": {
+      "action": 70,
+      "digits": [
+        "MF"
+      ],
+      "enable": "policy-controlled first beat, preceding frame MF mean at least 12 mN",
+      "brake": "clip(2*tanh(action),0,1) of previous minus proposed MF winch strokes",
+      "reward": "existing native contact and full-cycle rewards"
+    },
+    "training_receipt_prefixes": [
+      {
+        "folder": "/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/outputs/coin_validation/winch_cycle/native_solver_training_70835126/offcentre_receipt_ppo/supported_little_arrival/sustained_dorsal_replay/original_world_07",
+        "source_world": 1,
+        "frames": 54,
+        "sha256": "d698b26ca700d3be6289b57b62174fcbf18297acc90d120690fff3ee442a449c",
+        "intact_through_first_catch": true,
+        "first_catch_frame": 38,
+        "through_dorsal_frame": 54
+      },
+      {
+        "folder": "/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/outputs/coin_validation/winch_cycle/native_solver_training_70835126/native_free_receipt_tempo_ppo/sampled_originals/update_0032",
+        "source_world": 6,
+        "frames": 42,
+        "sha256": "39de5dd6e5e95f7e009f1cd226e02564f32041f5a8c958d81327b69aab3c7f56",
+        "intact_through_first_catch": true,
+        "first_catch_frame": 38,
+        "through_dorsal_frame": 42
+      }
+    ]
+  },
+  "ring_pivot_reward": {
+    "max_gain": 3.0,
+    "target_dorsal_travel_mm": 8.0,
+    "target_roll_deg": 50.0,
+    "max_depth_cost": 2.0,
+    "until_measured_pivot_crossing": true
+  },
+  "opening_tracking": {
+    "frames": 12,
+    "frame_data_sha256": "a5ac9a1904b37fbb8fba2bfe06a5f98a6901a9ea9caf5b8fbced6a865653be92",
+    "position_unit_mm": 0.75,
+    "face_axis_unit": 0.08,
+    "force_scale_N": 0.05,
+    "max_cost_per_frame": 0.6,
+    "perturbed_practice_policy_from_frame": 1
+  },
+  "native_first_reference": {
+    "folder": "/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/outputs/coin_validation/winch_cycle/native_solver_training_70835126/native_receiver_dwell_witness",
+    "sha256": "9061a0cb3f7103180abfdee3822e773a6dd3d104a7ed945de52a9667ffec3264",
+    "anchor": "/home/horde/Project/newton-hand-tendon-lab/flex2_tendon_newton/outputs/coin_validation/winch_cycle/native_solver_training_70835126/native_pivot_actor_ppo/policy_0018.pt",
+    "anchor_sha256": "5785bf542808125082bf894156923f26bd088d4020ed88181362da4f26a1b9f7",
+    "audit_sha256": "bbb19a8050e9c36d7f06f4f4bdb470224cf2b658d8a722e0d84a9b0b6312991f"
+  },
+  "outward_face_rewards_on_original_starts": [
+    1,
+    2
+  ],
+  "learned_wrist_depth_during_receipt": {
+    "action": 21,
+    "clearance_mm": 7.0,
+    "max_gain": 3.0,
+    "start_after_qualified_frames": 2,
+    "second_phase_window_frames": 14
+  },
+  "receipt_exploration_origin_mm": [
+    -0.21735532573716815,
+    -0.14179230079910196,
+    0.014316983423250697
+  ],
+  "loaded_surface_progress": true,
+  "penalize_loaded_slip": true,
+  "dorsal_credit_only": true,
+  "early_reel_range_mm": 8.0,
+  "palm_hull_feedback": {
+    "body": "WR2_Link",
+    "receiver": "training_coin",
+    "features": [
+      "hull_gap_m",
+      "closing_m_s"
+    ],
+    "feature_scales": [
+      0.02,
+      0.15
+    ],
+    "dorsal_stages": [
+      1,
+      2
+    ],
+    "prediction_seconds": 0.06666666666666667,
+    "caution_gap_m": 0.004,
+    "risk_span_m": 0.012,
+    "maximum_cost_per_outward_pass": 2.0
+  },
+  "grip_reference": {
+    "seated_grip": true
+  },
+  "native_departure": {
+    "roll_in": "measured native original start",
+    "early_fraction": 0.25,
+    "early_frames_before_catch": 4,
+    "late_release": "frame of measured native catch",
+    "relative_spool_reference": true,
+    "perturbed_fraction": 0.25,
+    "perturbation_radii_mm": [
+      0.002,
+      0.006,
+      0.02,
+      0.06,
+      0.15,
+      0.4
+    ],
+    "ring_fraction_target": [
+      0.25,
+      0.55
+    ],
+    "dorsal_clearance_target_mm": [
+      7.0,
+      22.0
+    ],
+    "receipt_quality_event_weight": 1.0
+  },
+  "catch_feedback": {
+    "kind": "phase",
+    "profile": [
+      0.0,
+      0.55,
+      0.0,
+      8.0,
+      0.0
+    ],
+    "damping": null,
+    "tape_sha256": "91501d3508e5db86381f55b1070385ae106ec456950cf03d3d0a90d37bfe1020",
+    "origin_mm": [
+      -0.24490374739262455,
+      -0.32803561243747253,
+      -0.07203502844832048
+    ]
+  },
+  "branch_from_sha256": "3d542397f182da2cfcdc3f480361c0edf125cbb780e4c6ab7f7469c203f5182e",
+  "opening_wrist_gain": 1.0,
+  "receiver_face_reward": true
+}

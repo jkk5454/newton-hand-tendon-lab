@@ -1,0 +1,17 @@
+{
+  "parent_sha256": "46ecfd7bc973401161577459877596493500529c57080afb7a01a757d47af713",
+  "reference_sha256": "3be1f763bb0cf51670395ba9f279b6e82986e63d6bef6b5204b6f0ff9acbcad7",
+  "last_sampled_frame": 29,
+  "observations": 29,
+  "channels": [
+    "WR1_single_flex",
+    "WR2_single_flex",
+    "FF4_single_flex",
+    "MF4_single_flex"
+  ],
+  "ridge": 4.0,
+  "mean_squared_raw_action_error_before": 0.07229111311156478,
+  "mean_squared_raw_action_error_after": 0.05190034584677156,
+  "max_normalized_action_change": 0.2653082311153412,
+  "exclusion": "Frames 30 and later were excluded. No new PPO update in this seed."
+}

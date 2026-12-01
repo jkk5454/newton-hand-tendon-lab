@@ -115,7 +115,7 @@ def finger_root_guide(builder, joint, flexor):
 def move_winches(
     motors: wp.array[int], start: wp.array[wp.vec3], retract: wp.array[wp.vec3],
     joints: wp.array[wp.vec2i], targets: wp.array[float], command: wp.array[float],
-    common_closure: bool, radius: float, stroke: float, dt: float,
+    offsets: wp.array[float], common_closure: bool, radius: float, stroke: float, dt: float,
     poses: wp.array[wp.transform], velocities: wp.array[wp.spatial_vector],
 ):
     i = wp.tid()
@@ -123,6 +123,8 @@ def move_winches(
     if not common_closure:
         pair = joints[i]
         travel = wp.clamp(radius * (targets[pair[0]] + targets[pair[1]]), 0.0, stroke)
+    if offsets[i] != 0.0:
+        travel = wp.clamp(travel + offsets[i], -stroke, stroke)
     body = motors[i]
     position = start[i] + retract[i] * travel
     velocity = (position - wp.transform_get_translation(poses[body])) / dt
@@ -145,6 +147,7 @@ class WristDrive:
         self.starts = wp.array([w.start for w in winches], dtype=wp.vec3, device=model.device)
         self.retract = wp.array([w.retract for w in winches], dtype=wp.vec3, device=model.device)
         self.passive_dofs = wp.array([w.passive_dofs for w in winches], dtype=wp.vec2i, device=model.device)
+        self.travel_offsets = wp.zeros(len(winches),dtype=float,device=model.device)
         self.stroke, self.radius, self.use_closure = stroke, radius, use_closure
         self.route_starts = model.tendon_start.numpy()[:-1]
         self.guide_bodies = model.tendon_guide_body.numpy()
@@ -153,7 +156,7 @@ class WristDrive:
     def apply(self, state, control, command, dt):
         wp.launch(move_winches, dim=len(self.ids), inputs=[
             self.ids, self.starts, self.retract, self.passive_dofs, control.joint_target_q,
-            command, self.use_closure, self.radius, self.stroke, dt, state.body_q, state.body_qd])
+            command, self.travel_offsets, self.use_closure, self.radius, self.stroke, dt, state.body_q, state.body_qd])
 
     def bridge_geometry(self, poses):
         # Only the first three guides enter this calculation. No roller lies

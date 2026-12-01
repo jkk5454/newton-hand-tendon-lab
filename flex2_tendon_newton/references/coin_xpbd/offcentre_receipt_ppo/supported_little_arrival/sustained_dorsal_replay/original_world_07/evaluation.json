@@ -1,0 +1,136 @@
+{
+  "backend": "xpbd",
+  "physics": {
+    "solver": "SolverXPBD",
+    "state_device": "cuda:0",
+    "mujoco_cpu_step": false,
+    "collisions": "CollisionPipeline",
+    "tendon_kernel": "pull_cables",
+    "active_winches": 38,
+    "physics_step_s": 0.00013020833333333333,
+    "collision_worlds": 3,
+    "convex_gjk_mpr_dispatch": "fused",
+    "xpbd_iterations": 16,
+    "rigid_contact_con_weighting": true,
+    "xpbd_relaxation": {
+      "joint_linear_relaxation": 0.7,
+      "joint_angular_relaxation": 0.4,
+      "rigid_contact_relaxation": 0.8
+    },
+    "passive_hinge_integration": "implicit_drag_on_constraint_coupled_rotors",
+    "source_hinge_damping_Nms": [
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873
+    ],
+    "passive_hinge_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "reflected_inertia": "base_mounted_one_to_one_constraint",
+    "reflected_inertia_kg_m2": [
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001,
+      0.0001
+    ],
+    "rotor_count_per_world": 23
+  },
+  "controller": "supported_little_arrival_probe",
+  "gravity_m_s2": 9.81,
+  "recorded_world": 1,
+  "episode_material": null,
+  "max_applied_coin_force": 0.0,
+  "max_direct_servo_force": 0.0,
+  "solver_resets_per_world": 1,
+  "in_episode_restores": 0,
+  "offsets_mm": [
+    [
+      -0.21735532573716815,
+      -0.14179230079910196,
+      0.014316983423250697
+    ],
+    [
+      -0.21735532573716815,
+      -0.14179230079910196,
+      0.014316983423250697
+    ],
+    [
+      -0.21735532573716815,
+      -0.14179230079910196,
+      0.014316983423250697
+    ]
+  ],
+  "audited_events": [
+    [
+      [
+        "initial_FF_MF",
+        4
+      ],
+      [
+        "out_MF_RF",
+        38
+      ]
+    ],
+    [
+      [
+        "initial_FF_MF",
+        4
+      ],
+      [
+        "out_MF_RF",
+        38
+      ]
+    ],
+    [
+      [
+        "initial_FF_MF",
+        4
+      ],
+      [
+        "out_MF_RF",
+        38
+      ]
+    ]
+  ]
+}

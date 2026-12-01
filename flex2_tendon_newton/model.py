@@ -10,10 +10,11 @@ sys.path.append(str(ROOT.parent))
 from wrist_tendon_lab.self_collision import imported_colliders
 
 
-def build(args):
+def build(args, *, add_grasp_object=None, replicas=1):
+    """Build the hand and an optional object factory returning (body, contact shape)."""
     b = newton.ModelBuilder(gravity=(0,0,args.gravity))
     self_collision = getattr(args, 'self_collision', True)
-    b.add_urdf(str(ROOT/'assets/flex2_right_no_mimic.urdf'), floating=False,
+    b.add_urdf(str(ROOT/'assets/flex2_right_no_mimic.urdf'), xform=getattr(args,'hand_xform',None), floating=False,
                enable_self_collisions=self_collision, collapse_fixed_joints=True)
     args.hand_colliders = imported_colliders(b) if self_collision else ()
     for shape in args.hand_colliders:
@@ -27,6 +28,10 @@ def build(args):
         b.joint_target_ke[i] = 0 if passive else (5.0 if name.startswith('WR') else .15)
         b.joint_target_kd[i] = .0005 if passive else (.05 if name.startswith('WR') else .003)
         b.joint_target_mode[i] = int(newton.JointTargetMode.POSITION)
+    if args.drive == 'winch':
+        # All active generalized forces come from the cable law.
+        for i in joints.values():
+            b.joint_target_ke[i] = b.joint_target_kd[i] = 0.
     if args.drive == 'native':
         args.wrist_winches = add_native_wrist_drive(b, bodies, joints, args)
     pairs, pad_bodies, object_id, pad_labels = [], [], None, []
@@ -40,7 +45,7 @@ def build(args):
         if args.contact_geometry=='tacta':
             from tacta_geometry import add_tacta_contacts
             pads,pad_bodies,pad_labels=add_tacta_contacts(b,bodies,args)
-        else:
+        elif args.contact_geometry!='shell':
             for finger in ('TH', *FINGERS):
                 body = bodies[f'{finger}1_Link']; pad_bodies.append(body);pad_labels.append(finger)
                 center = (.017,-.010,0) if finger == 'TH' else (.015,-.003,0)
@@ -48,17 +53,26 @@ def build(args):
                 pads.append(b.add_shape_capsule(body, radius=.006, half_height=.004,
                     xform=wp.transform(wp.vec3(*center),wp.quat_from_axis_angle(wp.vec3(0,1,0),wp.pi/2)),
                     cfg=cfg, color=(.18,.45,.55), label=f'{finger}_contact_pad'))
-        center=getattr(args,'object_center_m',(.045,.025,.315))
-        pose=wp.transform(wp.vec3(*center),wp.quat_identity())
-        if args.object == 'free':
-            object_id=b.add_body(xform=pose,mass=.03,inertia=wp.mat33(np.eye(3)*(.4*.03*.04**2)),lock_inertia=True,label='sphere')
+        if add_grasp_object is not None:
+            object_id, shape = add_grasp_object(b, cfg)
         else:
-            object_id=b.add_link(xform=pose,is_kinematic=True,mass=0,label='sphere')
-        shape=b.add_shape_sphere(object_id,radius=.04,cfg=cfg,color=(.85,.12,.08),label='sphere_contact')
+            center=getattr(args,'object_center_m',(.045,.025,.315))
+            pose=wp.transform(wp.vec3(*center),wp.quat_identity())
+            if args.object == 'free':
+                object_id=b.add_body(xform=pose,mass=.03,inertia=wp.mat33(np.eye(3)*(.4*.03*.04**2)),lock_inertia=True,label='sphere')
+            else:
+                object_id=b.add_link(xform=pose,is_kinematic=True,mass=0,label='sphere')
+            shape=b.add_shape_sphere(object_id,radius=.04,cfg=cfg,color=(.85,.12,.08),label='sphere_contact')
         pairs=[(pad,shape) for pad in pads]
     b.color()
     assert all(j < 0 for j in b.joint_mimic_joint)
-    model=b.finalize()
+    if replicas == 1:
+        model=b.finalize()
+    else:
+        batch = newton.ModelBuilder(gravity=(0,0,args.gravity))
+        batch.replicate(b,copy_count=replicas,separate_worlds=True)
+        batch.color()
+        model=batch.finalize()
     # URDF import leaves model.body_q at placeholder poses in this revision.
     # VBD builds rest frames from model.body_q, so seed those from the actual
     # zero-angle FK before constructing a solver. Initial state FK alone is

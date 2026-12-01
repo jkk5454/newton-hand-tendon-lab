@@ -1,0 +1,255 @@
+{
+  "frames": 84,
+  "decisions": 3,
+  "max_new_events": 3,
+  "mean_new_events": 3.0,
+  "reached_first": 1,
+  "start_count": 0,
+  "worlds": 1,
+  "max_direct_servo_force": 0.0,
+  "max_applied_coin_force": 0.0,
+  "rolling_choices": 14,
+  "rolling_switches": 1,
+  "recorded_world": 0,
+  "results": [
+    {
+      "loops": 0,
+      "events": [
+        [
+          "initial_FF_MF",
+          4
+        ],
+        [
+          "out_MF_RF",
+          59
+        ],
+        [
+          "out_RF_LF",
+          79
+        ]
+      ],
+      "failure": {
+        "frame": 84,
+        "reason": "unsupported_coin_during_return",
+        "unsupported_s": 0.06770833333333333
+      },
+      "frames": 84,
+      "decisions": 3,
+      "selections": [
+        {
+          "frame": 0,
+          "events": 0,
+          "phase": 0,
+          "program": 0,
+          "source_offset": 0,
+          "probability": null
+        },
+        {
+          "frame": 59,
+          "events": 2,
+          "phase": 2,
+          "program": 2,
+          "source_offset": 0,
+          "probability": 0.8734307885169983
+        },
+        {
+          "frame": 79,
+          "events": 3,
+          "phase": 3,
+          "program": 312,
+          "source_offset": 0,
+          "probability": 0.3000781238079071
+        }
+      ],
+      "outward_motion": [
+        {
+          "start": "initial_FF_MF",
+          "end": "out_MF_RF",
+          "first_control_frame": 5,
+          "last_control_frame": 59,
+          "seconds": 1.8333333333333333,
+          "finger_accel_rms_rad_s2": 24.93385887145996,
+          "finger_jerk_rms_rad_s3": 1139.82421875,
+          "finger_reversals_per_axis_s": 2.9629629629629632,
+          "mean_spool_change_mm": 4.877017974853516
+        },
+        {
+          "start": "out_MF_RF",
+          "end": "out_RF_LF",
+          "first_control_frame": 60,
+          "last_control_frame": 79,
+          "seconds": 0.6666666666666666,
+          "finger_accel_rms_rad_s2": 26.099233627319336,
+          "finger_jerk_rms_rad_s3": 1166.01513671875,
+          "finger_reversals_per_axis_s": 3.1578947368421053,
+          "mean_spool_change_mm": 5.1655473709106445
+        }
+      ],
+      "lap_motion": []
+    }
+  ],
+  "world_event_counts": [
+    3
+  ],
+  "seed": 501238,
+  "sample_offset": 0,
+  "jitter_mm": 0.0,
+  "gravity": 9.81,
+  "backend": "mujoco-warp",
+  "substeps": 32,
+  "controller": "measured_path_ppo",
+  "zero_reference_bypass": true,
+  "physics": {
+    "solver": "SolverMuJoCo",
+    "state_device": "cuda:0",
+    "mujoco_cpu_step": false,
+    "collisions": "MuJoCo Warp",
+    "tendon_kernel": "pull_cables",
+    "active_winches": 38,
+    "physics_step_s": 0.0010416666666666667,
+    "contact_row_order": "geometry_pair_then_depth",
+    "joint_limit_row_order": "model_limited_joint_order"
+  },
+  "physical_initializations_per_world": 1,
+  "boundary_restores_per_world": 0,
+  "solver_resets_per_world": 1,
+  "ccd_tolerance": 9.999999974752427e-07,
+  "contact_yield_N": 0.0,
+  "thumb_receipt_choices": [
+    [
+      [
+        59,
+        2,
+        6
+      ],
+      [
+        67,
+        2,
+        6
+      ],
+      [
+        73,
+        2,
+        6
+      ],
+      [
+        79,
+        3,
+        6
+      ]
+    ]
+  ],
+  "gravity_m_s2": 9.81,
+  "max_hold": [
+    [
+      7,
+      7
+    ]
+  ],
+  "ending_profiles": [
+    2
+  ],
+  "first_landing_error_mm": [
+    2.2757173068318917
+  ],
+  "spool_ramp_substeps": 0,
+  "second_entry_choices": [
+    [
+      [
+        59,
+        0
+      ]
+    ]
+  ],
+  "initial_offsets_mm": [
+    [
+      0.10858307345269491,
+      -0.35632860208341754,
+      0.09742954658164776
+    ]
+  ],
+  "from_connected_origin": true,
+  "launch_choices": [
+    [
+      {
+        "frame": 59,
+        "option": 0,
+        "path": 0,
+        "speed_mm_s": [
+          -4.13534363249488,
+          1.0497592634857649,
+          0.47877177328133175
+        ],
+        "wrist_deg": [
+          17.698579130181095,
+          4.592433075261691
+        ],
+        "delay_frames": 0,
+        "max_step_mm": null
+      }
+    ]
+  ],
+  "first_tape_choices": [
+    [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        4,
+        1,
+        1,
+        0
+      ],
+      [
+        59,
+        2,
+        1,
+        0
+      ],
+      [
+        73,
+        2,
+        1,
+        1
+      ]
+    ]
+  ],
+  "seat_choices": [
+    [
+      [
+        12,
+        1,
+        0
+      ],
+      [
+        20,
+        1,
+        0
+      ],
+      [
+        28,
+        1,
+        0
+      ],
+      [
+        36,
+        1,
+        0
+      ]
+    ]
+  ],
+  "seat_peak_mm": [
+    7.450580569168253e-07
+  ],
+  "opening_wrist_gain": 1.0,
+  "opening_spool_ramp_substeps": 0,
+  "checkpoint_ordered_contact_rows": true,
+  "checkpoint_ordered_limit_rows": true,
+  "checkpoint_training_backend": "mujoco-warp",
+  "source_opening_until_first_catch": false,
+  "extra_second_path": "flex2_tendon_newton/outputs/coin_validation/winch_cycle/spool_ramp_40615729/little_metacarpal/accepted_paths/phase_2_program_2_world_013.npz",
+  "frozen_reference_transfer": false
+}

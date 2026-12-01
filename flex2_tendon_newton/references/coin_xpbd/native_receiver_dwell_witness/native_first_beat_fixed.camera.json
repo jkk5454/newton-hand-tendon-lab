@@ -1,0 +1,186 @@
+{
+  "bodies": {
+    "base_Link": {
+      "max_origin_displacement_mm": 0.00024270921130664647,
+      "max_orientation_deg": 0.00015703261846216208,
+      "initial_offset_in_palm_mm": [
+        -187.3027104543477,
+        -0.10222220289787846,
+        -8.599799929353262
+      ],
+      "max_origin_displacement_in_palm_mm": 198.35131785492135
+    },
+    "WR1_Link": {
+      "max_origin_displacement_mm": 0.0005308630061335862,
+      "max_orientation_deg": 63.71381616312226,
+      "initial_offset_in_palm_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_origin_displacement_in_palm_mm": 0.0006957995909346412
+    },
+    "WR2_Link": {
+      "max_origin_displacement_mm": 0.0012205784441903234,
+      "max_orientation_deg": 63.96462771202119,
+      "initial_offset_in_palm_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_origin_displacement_in_palm_mm": 0.0
+    },
+    "Proximity_Sensor_Link": {
+      "max_origin_displacement_mm": 78.88172149658203,
+      "max_orientation_deg": 63.964576805748244,
+      "initial_offset_in_palm_mm": [
+        74.02000740984654,
+        0.7999999707881623,
+        -8.870021285470695
+      ],
+      "max_origin_displacement_in_palm_mm": 5.9624987230349164e-05
+    },
+    "MF4_Link": {
+      "max_origin_displacement_mm": 132.97207641601562,
+      "max_orientation_deg": 64.94931917938686,
+      "initial_offset_in_palm_mm": [
+        125.61900077818753,
+        8.693409833983711,
+        12.05157748825291
+      ],
+      "max_origin_displacement_in_palm_mm": 0.00037653365474189484
+    },
+    "FF3_Link": {
+      "max_origin_displacement_mm": 124.6178207397461,
+      "max_orientation_deg": 54.77698828766208,
+      "initial_offset_in_palm_mm": [
+        119.11901811114812,
+        31.19339914479352,
+        9.051589243116657
+      ],
+      "max_origin_displacement_in_palm_mm": 0.0062147537785692455
+    },
+    "FF1_tip": {
+      "max_origin_displacement_mm": 192.87094116210938,
+      "max_orientation_deg": 54.39939901757883,
+      "initial_offset_in_palm_mm": [
+        192.88433985785804,
+        26.56879953701456,
+        -3.0425921775462403
+      ],
+      "max_origin_displacement_in_palm_mm": 15.798185882822349
+    }
+  },
+  "wrist_joint_ranges_deg": {
+    "WR1": [
+      -66.34263610839844,
+      33.18392562866211
+    ],
+    "WR2": [
+      -4.345335483551025,
+      33.06276321411133
+    ]
+  },
+  "fixed_world_cameras": [
+    {
+      "label": "固定全景",
+      "eye_m": [
+        -0.2567920931368264,
+        -0.2694919072238154,
+        0.46294413070227086
+      ],
+      "target_m": [
+        -0.18432146310806274,
+        -0.04574327729642391,
+        0.15001360280439258
+      ],
+      "max_eye_displacement_mm": 0.0,
+      "max_look_direction_change_deg": 0.0
+    },
+    {
+      "label": "固定币面近景",
+      "eye_m": [
+        -0.2519880471630119,
+        -0.4124153431061435,
+        0.22520561359541613
+      ],
+      "target_m": [
+        -0.3025532588362694,
+        -0.04998880447819829,
+        0.15131903472356498
+      ],
+      "max_eye_displacement_mm": 0.0,
+      "max_look_direction_change_deg": 0.0
+    }
+  ],
+  "follow_cameras_on_same_trajectory": [
+    {
+      "label": "手背跟随",
+      "eye_m": [
+        -0.3669561094466746,
+        -0.07500440602199142,
+        0.31730712526242233
+      ],
+      "target_m": [
+        -0.31991070055810755,
+        -0.012026792253019173,
+        0.1873280897741034
+      ],
+      "max_eye_displacement_mm": 252.58688016803694,
+      "max_look_direction_change_deg": 54.84539973986922
+    },
+    {
+      "label": "掌侧跟随",
+      "eye_m": [
+        -0.34863393571980883,
+        -0.09200767953112608,
+        0.048864977603199355
+      ],
+      "target_m": [
+        -0.31991070055810755,
+        -0.012026792253019173,
+        0.1873280897741034
+      ],
+      "max_eye_displacement_mm": 239.2870000476333,
+      "max_look_direction_change_deg": 58.07206285258767
+    }
+  ],
+  "physics_frames": 42,
+  "video_frames": 215,
+  "fps": 30,
+  "rendered_camera_mode": "fixed",
+  "first_rendered_frame": 0,
+  "last_rendered_frame": 42,
+  "rendered_views": [
+    {
+      "label": "固定全景",
+      "eye_m": [
+        -0.2567920931368264,
+        -0.2694919072238154,
+        0.46294413070227086
+      ],
+      "target_m": [
+        -0.18432146310806274,
+        -0.04574327729642391,
+        0.15001360280439258
+      ],
+      "max_eye_displacement_mm": 0.0,
+      "max_look_direction_change_deg": 0.0
+    },
+    {
+      "label": "固定币面近景",
+      "eye_m": [
+        -0.2519880471630119,
+        -0.4124153431061435,
+        0.22520561359541613
+      ],
+      "target_m": [
+        -0.3025532588362694,
+        -0.04998880447819829,
+        0.15131903472356498
+      ],
+      "max_eye_displacement_mm": 0.0,
+      "max_look_direction_change_deg": 0.0
+    }
+  ]
+}

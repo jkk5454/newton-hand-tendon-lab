@@ -1,0 +1,176 @@
+{
+  "schema": "flex2.dorsal_palmar_coin_loop.v1",
+  "geometry_definition": "WR2 coordinates. Signed palmar depth is the z height of the four proximal bone centerlines interpolated at the coin x and y minus coin z. Indexward lane is 0 at the LF MCP and 1 at the FF MCP.",
+  "thumb_transport_definition": "Signed indexward motion sums the measured palm-relative coin displacement of individual physics substeps while the thumb load is >=0.012 N; it indicates load concurrent with travel.",
+  "requested_loops": 10,
+  "certified_loops": 0,
+  "meets_target": false,
+  "completed_loop_details": [],
+  "outward_two_beat_count": 1,
+  "next_required": "thumb_pickup",
+  "subsequent_outward_first_handoffs": 0,
+  "subsequent_complete_outward_passes": 0,
+  "active_streak_frames": 0,
+  "events": [
+    {
+      "loop_number": 1,
+      "event": "initial_FF_MF",
+      "frame": 4,
+      "t_s": 0.13333333333333333,
+      "center_palm_mm": [
+        139.1136932373047,
+        19.958463668823242,
+        19.565507888793945
+      ],
+      "pair": [
+        "FF",
+        "MF"
+      ],
+      "held_since": 2,
+      "flip_deg": 5.431682496736618,
+      "minimum_opposed_force_over_hold_N": 0.07254933565855026,
+      "index_to_little_travel_mm": -0.968563302775614,
+      "pivot_crossing_frame": null
+    },
+    {
+      "loop_number": 1,
+      "event": "out_MF_RF",
+      "frame": 59,
+      "t_s": 1.9666666666666666,
+      "center_palm_mm": [
+        153.83074951171875,
+        -1.7590243816375732,
+        23.4604549407959
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 53,
+      "flip_deg": 171.32849477781443,
+      "minimum_opposed_force_over_hold_N": 0.22309930622577667,
+      "index_to_little_travel_mm": 21.717488050460815,
+      "pivot_crossing_frame": 39
+    },
+    {
+      "loop_number": 1,
+      "event": "out_RF_LF",
+      "frame": 79,
+      "t_s": 2.6333333333333333,
+      "center_palm_mm": [
+        143.93409729003906,
+        -24.426042556762695,
+        -16.865097045898438
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 73,
+      "flip_deg": 167.01673938085614,
+      "minimum_opposed_force_over_hold_N": 0.37026166915893555,
+      "index_to_little_travel_mm": 22.667018175125122,
+      "pivot_crossing_frame": 65
+    }
+  ],
+  "current_loop_events": [
+    {
+      "loop_number": 1,
+      "event": "initial_FF_MF",
+      "frame": 4,
+      "t_s": 0.13333333333333333,
+      "center_palm_mm": [
+        139.1136932373047,
+        19.958463668823242,
+        19.565507888793945
+      ],
+      "pair": [
+        "FF",
+        "MF"
+      ],
+      "held_since": 2,
+      "flip_deg": 5.431682496736618,
+      "minimum_opposed_force_over_hold_N": 0.07254933565855026,
+      "index_to_little_travel_mm": -0.968563302775614,
+      "pivot_crossing_frame": null
+    },
+    {
+      "loop_number": 1,
+      "event": "out_MF_RF",
+      "frame": 59,
+      "t_s": 1.9666666666666666,
+      "center_palm_mm": [
+        153.83074951171875,
+        -1.7590243816375732,
+        23.4604549407959
+      ],
+      "pair": [
+        "MF",
+        "RF"
+      ],
+      "held_since": 53,
+      "flip_deg": 171.32849477781443,
+      "minimum_opposed_force_over_hold_N": 0.22309930622577667,
+      "index_to_little_travel_mm": 21.717488050460815,
+      "pivot_crossing_frame": 39
+    },
+    {
+      "loop_number": 1,
+      "event": "out_RF_LF",
+      "frame": 79,
+      "t_s": 2.6333333333333333,
+      "center_palm_mm": [
+        143.93409729003906,
+        -24.426042556762695,
+        -16.865097045898438
+      ],
+      "pair": [
+        "RF",
+        "LF"
+      ],
+      "held_since": 73,
+      "flip_deg": 167.01673938085614,
+      "minimum_opposed_force_over_hold_N": 0.37026166915893555,
+      "index_to_little_travel_mm": 22.667018175125122,
+      "pivot_crossing_frame": 65
+    }
+  ],
+  "failure": {
+    "frame": 84,
+    "reason": "unsupported_coin_during_return",
+    "unsupported_s": 0.06770833333333333
+  },
+  "frames_analyzed": 84,
+  "substep_telemetry_complete": true,
+  "return_requires_new_measurements": false,
+  "diagnostics": {
+    "thumb_overlap_steps": 0,
+    "max_thumb_indexward_mm": null,
+    "max_loaded_palmar_depth_mm_in_mid_lane": null,
+    "index_thumb_overlap_steps": 0,
+    "longest_unsupported_return_steps": 65,
+    "current_thumb_loaded_signed_indexward_mm": 0.0
+  },
+  "thresholds": {
+    "force_N": 0.012,
+    "released_below_N": 0.004,
+    "pair_hold_frames": 7,
+    "penetration_below_mm": 0.25,
+    "max_unsupported_return_s": 0.06666666666666667,
+    "minimum_palmar_depth_mm": 2.0,
+    "max_palmar_depth_of_restarted_dorsal_pinch_mm": 2.0,
+    "latest_initial_three_frame_clamp": 6,
+    "mid_lane_fraction": [
+      0.22,
+      0.78
+    ],
+    "minimum_thumb_carry_span_fraction": 0.25,
+    "minimum_thumb_loaded_span_at_palmar_witness": 0.1,
+    "minimum_index_return_span_fraction": 0.5,
+    "minimum_thumb_loaded_return_span_fraction": 0.4,
+    "minimum_index_receive_lane_fraction": 0.55,
+    "minimum_substep_coincidence_fraction": 0.125,
+    "continuity_translation_tolerance_mm": 0.001,
+    "continuity_rotation_tolerance_rad": 0.0001
+  }
+}
