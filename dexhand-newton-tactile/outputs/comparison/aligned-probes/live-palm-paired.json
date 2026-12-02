@@ -1,0 +1,78 @@
+{
+  "taxel_frames": 32760,
+  "active_union_taxel_frames": 5498,
+  "mismatching_contact_bits": 0,
+  "contact_iou": 1.0,
+  "max_abs_error_mm": 3.3527612686157227e-05,
+  "rmse_mm": 3.281526743429994e-06,
+  "live_newton_equals_warp_replay": true,
+  "original": {
+    "peak_active": 4,
+    "first_peak_s": 0.03333333333333333,
+    "peak_depth_mm": 0.6500333547592163,
+    "peak_depth_s": 0.13333333333333333,
+    "active_by_module_at_first_peak": {
+      "PT1": 4,
+      "TT1": 0,
+      "TT2": 0,
+      "FT1": 0,
+      "FT2": 0,
+      "FT3": 0,
+      "MT1": 0,
+      "MT2": 0,
+      "MT3": 0,
+      "RT1": 0,
+      "RT2": 0,
+      "RT3": 0,
+      "LT1": 0,
+      "LT2": 0,
+      "LT3": 0
+    }
+  },
+  "newton": {
+    "peak_active": 64,
+    "first_peak_s": 1.0,
+    "peak_depth_mm": 2.9208569321781397,
+    "peak_depth_s": 0.9333333333333333,
+    "active_by_module_at_first_peak": {
+      "PT1": 19,
+      "TT1": 17,
+      "TT2": 0,
+      "FT1": 12,
+      "FT2": 0,
+      "FT3": 0,
+      "MT1": 12,
+      "MT2": 0,
+      "MT3": 0,
+      "RT1": 0,
+      "RT2": 0,
+      "RT3": 0,
+      "LT1": 4,
+      "LT2": 0,
+      "LT3": 0
+    }
+  },
+  "genesis": {
+    "peak_active": 64,
+    "first_peak_s": 1.0,
+    "peak_depth_mm": 2.9208532068878412,
+    "peak_depth_s": 0.9333333333333333,
+    "active_by_module_at_first_peak": {
+      "PT1": 19,
+      "TT1": 17,
+      "TT2": 0,
+      "FT1": 12,
+      "FT2": 0,
+      "FT3": 0,
+      "MT1": 12,
+      "MT2": 0,
+      "MT3": 0,
+      "RT1": 0,
+      "RT2": 0,
+      "RT3": 0,
+      "LT1": 4,
+      "LT2": 0,
+      "LT3": 0
+    }
+  }
+}

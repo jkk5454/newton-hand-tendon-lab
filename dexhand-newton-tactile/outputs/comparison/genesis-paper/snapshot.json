@@ -1,0 +1,36 @@
+{
+  "url": "https://anonymous.4open.science/api/repo/icra-tactile-genesis/zip",
+  "archive_sha256": "f03c036cd19249f490dd3be38d1db9f68a5b07d9e9a1b43655794e9642b27e64",
+  "archive_bytes": 81306141,
+  "files_verified": 1204,
+  "genesis_upstream_pin": "a68b97b9",
+  "source_commit_date_utc": "2026-09-22T11:43:42.000Z",
+  "files_differing_from_archive": [],
+  "lock_sha256": "d81f7da5876dd8a6a5f82daca3add9df00d79941888a202033217c356634ff1f",
+  "compared_sources": {
+    "engine/sensors/kinematic_tactile.py": {
+      "snapshot": "2ee0c81e41709ea5b4df1c8dbbb3e2f8ea27994decf5e08a6c2952f56e0ff01f",
+      "pypi_1.4.1": "2ee0c81e41709ea5b4df1c8dbbb3e2f8ea27994decf5e08a6c2952f56e0ff01f"
+    },
+    "engine/sensors/probe.py": {
+      "snapshot": "9fc89647a2cf2e2aa667c085bbac20669cd8c38ce2188c7f6a321be7fac5ada1",
+      "pypi_1.4.1": "9fc89647a2cf2e2aa667c085bbac20669cd8c38ce2188c7f6a321be7fac5ada1"
+    },
+    "engine/sensors/tactile_shared.py": {
+      "snapshot": "3d48e917cbc9d583845053e176048d6a7a3ce3f18cfb85e28088a964a8ee6202",
+      "pypi_1.4.1": "3d48e917cbc9d583845053e176048d6a7a3ce3f18cfb85e28088a964a8ee6202"
+    },
+    "engine/sensors/sensor_manager.py": {
+      "snapshot": "766a55961ed2e6fc01b0dbdcb11446694d77ee7d2353a9c385843797529f81c0",
+      "pypi_1.4.1": "766a55961ed2e6fc01b0dbdcb11446694d77ee7d2353a9c385843797529f81c0"
+    },
+    "engine/sensors/base_sensor.py": {
+      "snapshot": "44ffa322361b3b24614ed099b8ed4a50441c8715369eb728c2cd968515b67f36",
+      "pypi_1.4.1": "3968cd241daa13e92f1463b866389aa1c11cfbfe7a09fcdb4ae2efb7ebe9eb1d"
+    },
+    "engine/simulator.py": {
+      "snapshot": "6db96c5caea853a8fb6f0514433019dc8421adcd7a4ea67c1ffec98193fee8c4",
+      "pypi_1.4.1": "cbf9d511bd34cdd08cbdaa21629a737b1ca276ace5c4acc07d389f288b55bd6d"
+    }
+  }
+}
