@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flex2 抓球触觉回放</title>
+<style>
+:root{color-scheme:light;--ink:#153238;--muted:#537176;--accent:#007d77;--line:#d2dfdc}
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:#edf3f1;color:var(--ink);font:15px/1.5 Inter,"Noto Sans CJK SC",system-ui,sans-serif}
+main{max-width:1440px;margin:auto;padding:24px clamp(16px,3.6vw,54px) 18px}
+header,.panelhead,.controls,.timeline,.readings{display:flex;align-items:center;gap:12px}
+header,.panelhead,.controls{justify-content:space-between;flex-wrap:wrap}header{margin-bottom:16px}
+h1,h2,p{margin:0}h1{font-weight:700;font-size:clamp(24px,3vw,36px);letter-spacing:-.04em}h2{font-size:17px}
+#meta,.hint,footer{font-size:12px;color:var(--muted)}#meta{font-family:"IBM Plex Mono",monospace}
+.grid{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(320px,1fr);gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.panelhead{padding:12px 16px;border-bottom:1px solid var(--line)}
+button,select{font:inherit;background:white;color:var(--ink);border:1px solid #b7cac7;border-radius:7px;padding:5px 10px;cursor:pointer}
+button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #18a59e;outline-offset:2px}
+button[aria-pressed=true],#play{background:var(--ink);border-color:var(--ink);color:white}#play{min-width:70px}
+#scenes{display:flex;gap:5px}.option,.controls,.timeline{font-size:13px}
+#stage{height:clamp(365px,49vh,550px);position:relative;background:radial-gradient(ellipse at 52% 43%,#30484d,#15292e 82%);overflow:hidden}
+#stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}#stage canvas:active{cursor:grabbing}
+#stageHint{position:absolute;left:13px;bottom:10px;color:#d7e4e3;font-size:12px;background:#142b31cf;padding:3px 8px;border-radius:5px;pointer-events:none}
+#noGL{position:absolute;inset:30% 12% auto;background:#f4f8f7;padding:15px;border-radius:8px}.controls{padding:9px 16px}
+input{accent-color:var(--accent)}.controls label{cursor:pointer}#atlas{width:100%;height:clamp(248px,32vh,354px);display:block;cursor:crosshair}
+.legend{display:flex;align-items:center;gap:8px;font:12px monospace;color:var(--muted);padding:0 16px 9px}
+#ramp{flex:1;height:6px;border-radius:4px;background:linear-gradient(90deg,#56747c,#35c5b4,#ffd060,#ff663f)}
+#details{border-top:1px solid var(--line);padding:9px 16px;font-size:13px;line-height:1.75}#selection{font-weight:650}#values,#clock{font-family:monospace}
+.playcard{margin-top:14px;padding:12px 16px}.timeline{flex-wrap:wrap}.timeline input{flex:1;min-width:100px}#clock{text-align:right;min-width:96px}
+.readings{gap:17px;font-size:13px;color:var(--muted);margin-top:9px;flex-wrap:wrap}.readings b{color:var(--ink);font-size:17px;font-family:monospace}
+#history{width:100%;height:65px;display:block;cursor:crosshair}footer{margin-top:10px}footer a{color:var(--accent)}
+@media(max-width:820px){.grid{grid-template-columns:1fr}#stage{height:360px}#atlas{height:265px}.timeline{gap:6px}main{padding-top:14px}}
+
+#probePanel{border-top:1px solid var(--line);padding:8px 16px;font-size:13px}summary{cursor:pointer;color:var(--accent);font-weight:600}
+.probegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:6px 0}.probegrid label{display:flex;align-items:center;gap:4px}.probegrid input{width:100%;min-width:0}
+#offset{color:var(--ink);font-family:monospace} .controls label,.timeline select{white-space:nowrap}
+#fallback {max-width:860px;margin:12px auto;padding:14px 20px}
+#fallback img {display:block;width:100%;height:auto;border-radius:8px;margin:8px 0}
+#fallback p {font-size:14px;color:var(--muted);margin:8px 0}
+#fallback details {border-top:1px solid var(--line);padding-top:6px}
+/* Lay out the canvases before the first paint. Reveal them only after a complete frame. */
+#interactive[aria-busy="true"] {position:absolute;top:0;left:0;width:100%;visibility:hidden;pointer-events:none}
+</style></head><body><main>
+<header><h1>Flex2 抓球触觉回放</h1><span id="meta"></span></header>
+<section class="card" id="fallback" aria-live="polite"><!--__STARTUP__--></section>
+<div id="interactive" aria-busy="true"><div class="grid"><section class="card">
+<div class="panelhead"><h2>手与球</h2><div id="scenes" aria-label="球位"></div></div>
+<div id="stage"><span id="stageHint">拖动旋转 · 滚轮缩放</span><p hidden id="noGL">浏览器未启用 WebGL，仍可播放触觉图和时间曲线。</p></div>
+<div class="controls"><label><input type="checkbox" id="showBall" checked> 显示球体</label><label><input type="checkbox" id="idle" checked> 显示未触发点</label><button id="reset" class="option">复位视角</button></div>
+<details id="probePanel"><summary>移动球试触</summary><p class="hint">固定当前手势，沿世界坐标移动球，查看接触开关和压入深度。</p>
+<div class="probegrid"><label>X<input id="dx" type="range" min="-35" max="35" step="0.25" value="0" aria-label="球心 X 偏移"></label><label>Y<input id="dy" type="range" min="-35" max="35" step="0.25" value="0" aria-label="球心 Y 偏移"></label><label>Z<input id="dz" type="range" min="-35" max="35" step="0.25" value="0" aria-label="球心 Z 偏移"></label></div><div id="offset"></div></details>
+</section><section class="card">
+<div class="panelhead"><h2>全掌触觉图</h2><select id="mode" class="option" aria-label="触觉读数">
+<option value="depth">压入深度 (mm)</option><option value="contact">接触开关</option><option value="normal">法向载荷估计 (N)</option><option value="shear">剪切力估计 (N)</option>
+</select></div>
+<canvas id="atlas" aria-label="张手参考位姿的触点，点击可固定选点"></canvas>
+<div class="legend"><span id="low"></span><span id="ramp"></span><span id="high"></span></div>
+<div id="details"><div id="selection"></div><div id="values"></div><span class="hint">点击触点固定读数，再点一次恢复自动选点</span></div>
+</section></div><section class="card playcard">
+<div class="timeline"><button id="play">播放</button><button id="first">首次接触</button><input id="frame" type="range" min="0" max="0" step="1" value="0" aria-label="回放帧"><span id="clock"></span><select id="speed" aria-label="播放速度"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div>
+<div class="readings"><span>已触发 <b id="active"></b> 点</span><span>最大压入 <b id="peak"></b> mm</span><span id="framenum"></span></div>
+<canvas id="history" aria-label="已触发点数随时间变化，点击可定位"></canvas>
+</section></div><footer>两组实验均使用固定球。手部网格随记录的关节角运动，颜色来自同帧的触点观测。力值为运动学估计。展示参考 <a href="https://neuroagents-lab.github.io/tactile-genesis/" target="_blank" rel="noreferrer">Tactile Genesis</a>。</footer>
+</main>
+<script type="application/json" id="payload">__REPLAY_DATA__</script>
+<!--__SCRIPTS__-->
+</body></html>

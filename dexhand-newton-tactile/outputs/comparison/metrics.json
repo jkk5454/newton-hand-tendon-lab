@@ -1,0 +1,136 @@
+{
+  "fingers": {
+    "rows": [
+      {
+        "method": "newton",
+        "peak_mm": 0.8923560380935669,
+        "distinct_taxels": 9,
+        "peak_simultaneous": 8,
+        "active_taxel_frames": 676,
+        "union_taxel_frames": 676,
+        "contact_iou": 1.0,
+        "depth_mae_union_mm": 0.0,
+        "peak_compression_N": 0.1570725440979004,
+        "peak_shear_N": 0.02497853897511959
+      },
+      {
+        "method": "tacmap",
+        "peak_mm": 10.997971534729004,
+        "distinct_taxels": 17,
+        "peak_simultaneous": 15,
+        "active_taxel_frames": 937,
+        "union_taxel_frames": 937,
+        "contact_iou": 0.7214514407684098,
+        "depth_mae_union_mm": 3.675403118133545
+      },
+      {
+        "method": "tacsl",
+        "peak_mm": 1.5285276174545288,
+        "distinct_taxels": 14,
+        "peak_simultaneous": 13,
+        "active_taxel_frames": 1083,
+        "union_taxel_frames": 1083,
+        "contact_iou": 0.6241920590951062,
+        "depth_mae_union_mm": 0.2803059220314026,
+        "peak_compression_N": 0.019595235586166382,
+        "peak_shear_N": 0.2706091105937958
+      }
+    ],
+    "force_vector_rmse_N": 0.1354730874300003,
+    "force_union_taxel_frames": 1178,
+    "front_only_tacsl_vs_newton_max_abs_mm": 1.862645149230957e-05,
+    "tacsl_backfacing_penetrating_samples": 408,
+    "tacmap_peak_frame": 33,
+    "tacmap_peak_taxel": 237,
+    "tacmap_peak_facing_cos": -0.08884047716856003,
+    "tacmap_peak_sdf_depth_mm": 0.5548708438873291,
+    "cpd_vs_exact_ray_max_abs_mm": 0.03908853977918625,
+    "tacmap_peak_module": "RT1",
+    "geometry_registration_max_m": 4.713081125373719e-08,
+    "frames": 105,
+    "source_sha256": "8dc0a0f98d1d78a533a5f6039f527cb435bda03d0e221e36860065d58228a71b",
+    "peak_angle_change_vs_original_rad": 0.009798233746550977,
+    "peak_depth_change_vs_original_mm": 0.05363672971725464,
+    "config": {
+      "stiffness": 180.0,
+      "normal_damping": 0.12,
+      "shear_damping": 0.8,
+      "friction": 0.7,
+      "engage_m": 0.0002,
+      "release_m": 0.0001
+    },
+    "radius_m": 0.03999999910593033,
+    "center_m": [
+      0.04500000178813934,
+      0.02500000037252903,
+      0.3149999976158142
+    ]
+  },
+  "palm": {
+    "rows": [
+      {
+        "method": "newton",
+        "peak_mm": 0.6513781547546387,
+        "distinct_taxels": 4,
+        "peak_simultaneous": 4,
+        "active_taxel_frames": 420,
+        "union_taxel_frames": 420,
+        "contact_iou": 1.0,
+        "depth_mae_union_mm": 0.0,
+        "peak_compression_N": 0.11722829192876816,
+        "peak_shear_N": 0.0022711502388119698
+      },
+      {
+        "method": "tacmap",
+        "peak_mm": 14.365248680114746,
+        "distinct_taxels": 15,
+        "peak_simultaneous": 14,
+        "active_taxel_frames": 1197,
+        "union_taxel_frames": 1197,
+        "contact_iou": 0.3508771929824561,
+        "depth_mae_union_mm": 5.379950523376465
+      },
+      {
+        "method": "tacsl",
+        "peak_mm": 1.5499740839004517,
+        "distinct_taxels": 22,
+        "peak_simultaneous": 22,
+        "active_taxel_frames": 1831,
+        "union_taxel_frames": 1831,
+        "contact_iou": 0.2293828509011469,
+        "depth_mae_union_mm": 0.4292346239089966,
+        "peak_compression_N": 0.11717022955417633,
+        "peak_shear_N": 0.27486443519592285
+      }
+    ],
+    "force_vector_rmse_N": 0.11691807955503464,
+    "force_union_taxel_frames": 2304,
+    "front_only_tacsl_vs_newton_max_abs_mm": 3.725290298461914e-05,
+    "tacsl_backfacing_penetrating_samples": 1569,
+    "tacmap_peak_frame": 26,
+    "tacmap_peak_taxel": 112,
+    "tacmap_peak_facing_cos": -0.09713977575302124,
+    "tacmap_peak_sdf_depth_mm": 1.248881220817566,
+    "cpd_vs_exact_ray_max_abs_mm": 0.024228356778621674,
+    "tacmap_peak_module": "TT1",
+    "geometry_registration_max_m": 4.828527977451813e-08,
+    "frames": 105,
+    "source_sha256": "46efb185c7be91b545419639f90c9f3510c5b03d22355d01d502a3fe0b1b4a73",
+    "peak_angle_change_vs_original_rad": 0.02016659965738654,
+    "peak_depth_change_vs_original_mm": 0.023890286684036255,
+    "config": {
+      "stiffness": 180.0,
+      "normal_damping": 0.12,
+      "shear_damping": 0.8,
+      "friction": 0.7,
+      "engage_m": 0.0002,
+      "release_m": 0.0001
+    },
+    "radius_m": 0.03999999910593033,
+    "center_m": [
+      0.046300001442432404,
+      0.017000000923871994,
+      0.28999999165534973
+    ]
+  }
+}

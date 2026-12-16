@@ -1,0 +1,22 @@
+/home/horde/Project/tactile-genesis/tactile_genesis/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/horde/Project/tactile-genesis/tactile_genesis/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Native collision counts per environment (min/max) torch.return_types.aminmax(
+min=tensor(0, device='cuda:0', dtype=torch.int32),
+max=tensor(29, device='cuda:0', dtype=torch.int32))
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA RTX PRO 4500 Blackwell Server Edition" (31 GiB, sm_120, mempool enabled)
+   Kernel cache:
+     /home/horde/Project/dexhand-newton-tactile/.cache/warp/1.17.0
+Module tactile a0bdeea load on device 'cuda:0' took 0.86 ms  (cached)
+Native collision counts per environment (min/max) torch.return_types.aminmax(
+min=tensor(0, device='cuda:0', dtype=torch.int32),
+max=tensor(29, device='cuda:0', dtype=torch.int32))
+Native collision counts per environment (min/max) torch.return_types.aminmax(
+min=tensor(8, device='cuda:0', dtype=torch.int32),
+max=tensor(51, device='cuda:0', dtype=torch.int32))
+{"batch": 256, "gpu": "NVIDIA RTX PRO 4500 Blackwell Server Edition", "genesis_version": "1.4.1", "genesis_source": "/home/horde/Project/tactile-genesis/Genesis/genesis/__init__.py", "sensor_sha256": "2ee0c81e41709ea5b4df1c8dbbb3e2f8ea27994decf5e08a6c2952f56e0ff01f", "torch": "2.14.0+cu130", "warp": "1.17.0", "newton_version": "1.8.0", "preset": "/home/horde/Project/tactile-genesis/tactile_genesis/conf/sensor/tactile_params.yaml", "preset_sha256": "5899d44960aa35263f60e1d7e3690b9e978860b8bfccd4f9641bd388e8a4e1e5", "force_params": {"normal_stiffness": 500.0, "normal_damping": 1.0, "normal_exponent": 1.2, "shear_scalar": 2.0, "twist_scalar": 2.0}, "inputs_sha256": {"fingers": "8dc0a0f98d1d78a533a5f6039f527cb435bda03d0e221e36860065d58228a71b", "palm": "46efb185c7be91b545419639f90c9f3510c5b03d22355d01d502a3fe0b1b4a73"}, "module_radius_mm": [1.3138890030314843, 1.365268782200026, 2.017972410196153, 1.3574359790550512, 1.5581796144579847, 1.4966242854170706, 1.3593648622738093, 1.5695738704539335, 1.5715218491979677, 1.3574422683598573, 1.5581791156485039, 1.4966276560799958, 1.3602230404156077, 1.5761793022914738, 1.5762604888333074], "genesis": {"reps": 20, "block_ms": [1.4806669496465474, 1.4796474999457132, 1.4762250502826646, 1.473691549472278, 1.479692949942546, 1.4748875495570246, 1.4722530999279115, 1.4810329004831146, 1.480677499785088], "single_ms": [1.4921739930287004, 1.5306650020647794, 1.4913930062903091, 1.519775003544055, 1.5442629955941811, 1.4902249968145043, 1.524023013189435, 1.5344739949796349, 1.5078440046636388, 1.4950540062272921, 1.50611498975195, 1.4898530062055215, 1.5260740037774667, 1.4789840060984716, 1.5449920028913766, 1.5606640081387013, 1.5264829999068752, 1.5307029971154407, 1.5219540073303506, 1.5096150018507615, 1.5530030068475753, 1.497265009675175, 1.519213998108171, 1.525604006019421, 1.5056529955472797], "amortized_ms": 1.4796474999457132, "sync_ms": 1.519775003544055}, "newton": {"reps": 300, "block_ms": [0.03206201334251091, 0.031818746647331864, 0.03176325330665956, 0.0317259200285965, 0.03161735333075436, 0.03162841666683865, 0.03174501999941034, 0.031679686702167, 0.03166472335578874], "single_ms": [0.041449995478615165, 0.04068799898959696, 0.04019899643026292, 0.040879996959120035, 0.040170009015128016, 0.04072999581694603, 0.04025899397674948, 0.04023000656161457, 0.04035899473819882, 0.04024899681098759, 0.04020900814794004, 0.040099999750964344, 0.03989900869783014, 0.03982899943366647, 0.040068989619612694, 0.04006999370176345, 0.04073900345247239, 0.040319006075151265, 0.03998899774160236, 0.04036999598611146, 0.04033900040667504, 0.04818900197278708, 0.040090002585202456, 0.04050000279676169, 0.04007000825367868], "amortized_ms": 0.0317259200285965, "sync_ms": 0.04024899681098759}}

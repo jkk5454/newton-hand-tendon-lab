@@ -1,0 +1,36 @@
+{
+  "renderer": "Newton ViewerRTX",
+  "ovrtx": "0.5.1",
+  "ovstage": "0.2.1.385922",
+  "newton": "1.8.0",
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "fps": 30,
+  "runs": [
+    {
+      "source": "comparison/fingers/grasp.npz",
+      "frames": 105,
+      "peak_frame": 24,
+      "peak_time_s": 0.8333333333333334,
+      "peak_depth_mm": 0.8923560380935669,
+      "peak_frame_contacts": 8
+    },
+    {
+      "source": "comparison/palm/grasp.npz",
+      "frames": 105,
+      "peak_frame": 3,
+      "peak_time_s": 0.13333333333333333,
+      "peak_depth_mm": 0.6513781547546387,
+      "peak_frame_contacts": 4
+    }
+  ],
+  "rtx_resolution": [
+    800,
+    640
+  ],
+  "video_resolution": [
+    1168,
+    640
+  ],
+  "tactile_atlas": "Newton / TacMap / TacSL",
+  "physics_resimulation": false
+}

@@ -1,0 +1,106 @@
+{
+  "mode": "scan",
+  "newton": "1.8.0",
+  "warp": "1.17.0",
+  "device": "cuda:0",
+  "frames": 510,
+  "taxels": 312,
+  "readout": {
+    "stiffness": 180.0,
+    "normal_damping": 0.12,
+    "shear_damping": 0.8,
+    "friction": 0.7,
+    "engage_m": 0.0002,
+    "release_m": 0.0001
+  },
+  "probe": "box",
+  "extents_m": [
+    0.008,
+    0.008,
+    0.012
+  ],
+  "fps": 60,
+  "tested_sites": 15,
+  "tested_modules": [
+    "PT1",
+    "TT1",
+    "TT2",
+    "FT1",
+    "FT2",
+    "FT3",
+    "MT1",
+    "MT2",
+    "MT3",
+    "RT1",
+    "RT2",
+    "RT3",
+    "LT1",
+    "LT2",
+    "LT3"
+  ],
+  "active_taxels": 71,
+  "peak_simultaneous": 7,
+  "peak_depth_mm": 3.9547858238220215,
+  "by_module": {
+    "PT1": {
+      "taxels": 112,
+      "contacted": 6
+    },
+    "TT1": {
+      "taxels": 33,
+      "contacted": 9
+    },
+    "TT2": {
+      "taxels": 12,
+      "contacted": 1
+    },
+    "FT1": {
+      "taxels": 24,
+      "contacted": 9
+    },
+    "FT2": {
+      "taxels": 8,
+      "contacted": 2
+    },
+    "FT3": {
+      "taxels": 8,
+      "contacted": 2
+    },
+    "MT1": {
+      "taxels": 24,
+      "contacted": 9
+    },
+    "MT2": {
+      "taxels": 8,
+      "contacted": 1
+    },
+    "MT3": {
+      "taxels": 8,
+      "contacted": 1
+    },
+    "RT1": {
+      "taxels": 24,
+      "contacted": 9
+    },
+    "RT2": {
+      "taxels": 8,
+      "contacted": 3
+    },
+    "RT3": {
+      "taxels": 8,
+      "contacted": 2
+    },
+    "LT1": {
+      "taxels": 19,
+      "contacted": 8
+    },
+    "LT2": {
+      "taxels": 8,
+      "contacted": 3
+    },
+    "LT3": {
+      "taxels": 8,
+      "contacted": 6
+    }
+  }
+}

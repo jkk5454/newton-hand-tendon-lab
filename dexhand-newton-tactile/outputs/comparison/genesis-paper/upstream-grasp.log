@@ -1,0 +1,215 @@
+/home/horde/Project/tactile-genesis/tactile_genesis/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/horde/Project/tactile-genesis/tactile_genesis/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[38;5;159m[Genesis] [06:20:14] [INFO] [38;5;121m╭───────────────────────────────────────────────╮[0m[38;5;159m[0m
+[38;5;159m[Genesis] [06:20:14] [INFO] [38;5;121m│┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈[0m[38;5;159m [38;5;121m[1m[3mGenesis[0m[38;5;159m [38;5;121m┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈│[0m[38;5;159m[0m
+[38;5;159m[Genesis] [06:20:14] [INFO] [38;5;121m╰───────────────────────────────────────────────╯[0m[38;5;159m[0m
+[38;5;159m[Genesis] [06:20:14] [INFO] Running on [38;5;121m[4m[NVIDIA RTX PRO 4500 Blackwell Server Edition][0m[38;5;159m with backend [38;5;121m[4mgs.cuda[0m[38;5;159m. Device memory: [38;5;121m[4m31.38[0m[38;5;159m GB.[0m
+[38;5;159m[Genesis] [06:20:14] [INFO] 🚀 Genesis initialized. 🔖 version: [38;5;121m[4m1.4.1[0m[38;5;159m, 🎨 theme: [38;5;121m[4mdark[0m[38;5;159m, 🌱 seed: [38;5;121m[4m0[0m[38;5;159m, 🐛 debug: [38;5;121m[4mFalse[0m[38;5;159m, 📏 precision: [38;5;121m[4m32[0m[38;5;159m, 🔥 performance: [38;5;121m[4mTrue[0m[38;5;159m, 💬 verbose: [38;5;121m[4mINFO[0m[38;5;159m[0m
+[38;5;159m[Eden 🍏] [06:20:14] [INFO] [38;5;121m╭──────────────────────────────────────────────╮[0m[38;5;159m[0m
+[38;5;159m[Eden 🍏] [06:20:14] [INFO] [38;5;121m│┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈[0m[38;5;159m [38;5;121m[1m[3m Eden [0m[38;5;159m [38;5;121m┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈┉┈│[0m[38;5;159m[0m
+[38;5;159m[Eden 🍏] [06:20:14] [INFO] [38;5;121m╰──────────────────────────────────────────────╯[0m[38;5;159m[0m
+fatal: not a git repository (or any of the parent directories): .git
+/home/horde/Project/tactile-genesis/tactile_genesis/.venv/bin/python: No module named pip
+fatal: not a git repository (or any of the parent directories): .git
+/home/horde/Project/tactile-genesis/tactile_genesis/.venv/bin/python: No module named pip
+[38;5;159m[Eden 🍏] [06:20:14] [INFO] 🍎 Eden ver: [38;5;121m[4m[0m[38;5;159m, 🌏 Genesis ver: [38;5;121m[4m[0m[38;5;159m.[0m
+[38;5;159m[Eden 🍏] [06:20:14] [INFO] 💽 Log directory: [38;5;121m[4m/home/horde/Project/tactile-genesis/tactile_genesis/.tmp/runtime/26Nov26T062014-0mcqjp50[0m[38;5;159m (created on first use)[0m
+/home/horde/Project/tactile-genesis/tactile_genesis/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+[38;5;159m[Eden 🍏] [06:20:15] [INFO] Setting seed: 42[0m
+[38;5;226m[Genesis] [06:20:15] [WARNING] Viewer option 'env_separate_rigid' is deprecated and will be removed in a future release. Please use 'split_envs' instead.[0m
+[38;5;159m[Genesis] [06:20:15] [INFO] Scene [38;5;121m[3m<a806d85>[0m[38;5;159m created.[0m
+[38;5;159m[Genesis] [06:20:19] [INFO] Adding [38;5;121m<gs.engine.entities.RigidEntity>[0m[38;5;159m. idx: [38;5;121m0[0m[38;5;159m, uid: [38;5;121m[3m<3f00f96>[0m[38;5;159m, morph: [38;5;121m<gs.morphs.Box>[0m[38;5;159m, material: [38;5;121m<gs.materials.Rigid>[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:24] [INFO] Adding [38;5;121m<gs.engine.entities.RigidEntity>[0m[38;5;159m. idx: [38;5;121m1[0m[38;5;159m, uid: [38;5;121m[3m<a2b58f4>[0m[38;5;159m, morph: [38;5;121m<gs.morphs.Box>[0m[38;5;159m, material: [38;5;121m<gs.materials.Rigid>[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:24] [INFO] Adding [38;5;121m<gs.engine.entities.RigidEntity>[0m[38;5;159m. idx: [38;5;121m2[0m[38;5;159m, uid: [38;5;121m[3m<dd00ba6>[0m[38;5;159m, morph: [38;5;121m<gs.morphs.Box>[0m[38;5;159m, material: [38;5;121m<gs.materials.Rigid>[0m[38;5;159m.[0m
+[38;5;226m[Genesis] [06:20:26] [WARNING] Mesh is not watertight. Falling back to convex hull for estimating inertial properties.[0m
+[38;5;226m[Genesis] [06:20:26] [WARNING] Mesh is not watertight. Falling back to convex hull for estimating inertial properties.[0m
+[38;5;159m[Genesis] [06:20:26] [INFO] Adding [38;5;121m<gs.engine.entities.RigidEntity>[0m[38;5;159m. idx: [38;5;121m3[0m[38;5;159m, uid: [38;5;121m[3m<515946a>[0m[38;5;159m, morph: [38;5;121m<gs.morphs.MJCF(file='/home/horde/Project/tactile-genesis/tactile_genesis/src/assets/hands/allegro/xela_v4/right_hand_floating.xml')>[0m[38;5;159m, material: [38;5;121m<gs.materials.Rigid>[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:26] [INFO] Building scene [38;5;121m[3m<a806d85>[0m[38;5;159m...[0m
+[38;5;226m[Genesis] [06:20:30] [WARNING] Neutral robot position (qpos0) exceeds joint limits.[0m
+[W 11/26/26 06:20:31.055 366306] QuadrantsWarning
+While compiling `ext_arr_to_tensor_c14_11`, File "/home/horde/Project/tactile-genesis/tactile_genesis/.venv/lib/python3.12/site-packages/quadrants/_kernels.py", line 94, in ext_arr_to_tensor:
+        tensor[I] = arr[I - offset]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Assign may lose precision: i32 <- i64
+[38;5;226m[Genesis] [06:20:35] [WARNING] Filtered out geometry pairs causing self-collision for the neutral configuration (qpos0): (19, 21), (28, 31), (38, 41), (48, 51). Consider tuning Morph option 'decompose_robot_error_threshold' or specify dedicated collision meshes. This behavior can be disabled by setting Morph option 'enable_neutral_collision=True'.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m0[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m1[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m2[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m3[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m4[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m5[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m7[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m8[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:42] [INFO] Preprocessing geom idx [38;5;121m[4m9[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m10[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m11[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m12[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m13[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m14[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m15[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m16[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m17[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m18[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:43] [INFO] Preprocessing geom idx [38;5;121m[4m19[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:44] [INFO] Preprocessing geom idx [38;5;121m[4m22[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:44] [INFO] Preprocessing geom idx [38;5;121m[4m24[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:44] [INFO] Preprocessing geom idx [38;5;121m[4m25[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:44] [INFO] Preprocessing geom idx [38;5;121m[4m27[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:44] [INFO] Preprocessing geom idx [38;5;121m[4m28[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:45] [INFO] Preprocessing geom idx [38;5;121m[4m30[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:45] [INFO] Preprocessing geom idx [38;5;121m[4m31[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:45] [INFO] Preprocessing geom idx [38;5;121m[4m52[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:45] [INFO] Preprocessing geom idx [38;5;121m[4m53[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:45] [INFO] Preprocessing geom idx [38;5;121m[4m54[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:45] [INFO] Preprocessing geom idx [38;5;121m[4m55[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:46] [INFO] Preprocessing geom idx [38;5;121m[4m57[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:46] [INFO] Preprocessing geom idx [38;5;121m[4m58[0m[38;5;159m.[0m
+[38;5;159m[Genesis] [06:20:49] [INFO] Compiling simulation kernels...[0m
+[38;5;159m[Genesis] [06:21:26] [INFO] Building visualizer...[0m
+[38;5;159m[Eden 🍏] [06:21:37] [INFO] Environment Summary:
+Number of environments: 2
+Step time step: 0.025 s
+Simulation time step: 0.005 s
+Decimation: 5
+Managers:
+<ActionManager> contains 2 active terms.
++---------------------------------------------------------------+
+|                Active Action Terms (shape: 22)                |
++-------+---------------------+-----------+---------------------+
+| Index | Name                | Dimension |               Slice |
++-------+---------------------+-----------+---------------------+
+|   0   | dofs_pos_controller |        16 |  slice(0, 16, None) |
+|   1   | ee_controller       |         6 | slice(16, 22, None) |
++-------+---------------------+-----------+---------------------+
+<EventManager> contains 2 active terms.
++----------------------------------------+
+|  Active Event Terms in Mode: 'reset'   |
++-------+---------------------+----------+
+| Index | Name                | Priority |
++-------+---------------------+----------+
+|   0   | place_obj           |    0     |
+|   1   | obj_friction        |    0     |
+|   2   | obj_mass            |    0     |
+|   3   | dofs_randomize_bias |    0     |
+|   4   | pd_gains            |    0     |
+|   5   | motor_strength      |    0     |
+|   6   | deadband            |    0     |
+|   7   | kick                |    0     |
+|   8   | backlash            |    0     |
++-------+---------------------+----------+
++-----------------------------------------------------------+
+|           Active Event Terms in Mode: 'interval'          |
++-------+--------------+----------+-------------------------+
+| Index | Name         | Priority | Interval time range (s) |
++-------+--------------+----------+-------------------------+
+|   0   | torque_noise |    0     |      (0.005, 0.005)     |
++-------+--------------+----------+-------------------------+
+<ObservationManager> contains 7 groups.
++-----------------------------------------------------------------------+
+| Active Observation Terms in Group: 'tactile_sensors' (shape: (5520,)) |
++-------------+-------------------------------------+-------------------+
+|    Index    | Name                                |       Shape       |
++-------------+-------------------------------------+-------------------+
+|      0      | tactile_sensors                     |      (5520,)      |
++-------------+-------------------------------------+-------------------+
++-------------------------------------------------------------+
+| Active Observation Terms in Group: 'proprio' (shape: (54,)) |
++--------------+-----------------------------+----------------+
+|    Index     | Name                        |     Shape      |
++--------------+-----------------------------+----------------+
+|      0       | dofs_pos                    |     (16,)      |
+|      1       | dofs_vel                    |     (16,)      |
+|      2       | last_action                 |     (22,)      |
++--------------+-----------------------------+----------------+
++---------------------------------------------------------+
+| Active Observation Terms in Group: 'goal' (shape: (3,)) |
++---------------+-----------------------+-----------------+
+|     Index     | Name                  |      Shape      |
++---------------+-----------------------+-----------------+
+|       0       | goal_pos              |       (3,)      |
++---------------+-----------------------+-----------------+
++------------------------------------------------------------------+
+| Active Observation Terms in Group: 'priv_proprio' (shape: (71,)) |
++-------------+-------------------------------------+--------------+
+|    Index    | Name                                |    Shape     |
++-------------+-------------------------------------+--------------+
+|      0      | dofs_pos                            |    (16,)     |
+|      1      | dofs_vel                            |    (16,)     |
+|      2      | last_action                         |    (22,)     |
+|      3      | contact                             |    (12,)     |
+|      4      | surface_distance                    |     (5,)     |
++-------------+-------------------------------------+--------------+
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'priv_obj_state' (shape: (9,)) |
++-------------------+--------------------------+--------------------+
+|       Index       | Name                     |       Shape        |
++-------------------+--------------------------+--------------------+
+|         0         | obj_pos                  |        (3,)        |
+|         1         | obj_rot                  |        (6,)        |
++-------------------+--------------------------+--------------------+
++-------------------------------------------------------------------+
+| Active Observation Terms in Group: 'priv_obj_props' (shape: (4,)) |
++---------------+----------------------------------+----------------+
+|     Index     | Name                             |     Shape      |
++---------------+----------------------------------+----------------+
+|       0       | obj_size                         |      (2,)      |
+|       1       | obj_friction                     |      (1,)      |
+|       2       | obj_mass                         |      (1,)      |
++---------------+----------------------------------+----------------+
++----------------------------------------------------------------+
+| Active Observation Terms in Group: 'priv_shape' (shape: (63,)) |
++-------------+-----------------------------------+--------------+
+|    Index    | Name                              |    Shape     |
++-------------+-----------------------------------+--------------+
+|      0      | surface_vectors                   |    (63,)     |
++-------------+-----------------------------------+--------------+
+<MetricManager> contains 1 active terms.
++----------------------------------------------------------------------------------------------------+
+|                                           Metrics Terms                                            |
++-------+-----------+-------------------+-----------+--------------+------------+--------------------+
+| Index | Name      | Success Threshold | Direction | Success Mode | Cumulative | Counts For Success |
++-------+-----------+-------------------+-----------+--------------+------------+--------------------+
+|   0   | objective |        1.0        |    hib    |   interval   |   False    |        True        |
++-------+-----------+-------------------+-----------+--------------+------------+--------------------+
+<CommandManager> contains 1 active terms.
++-------------------------------------+
+|         Active Command Terms        |
++-------+----------+------------------+
+| Index | Name     |       Type       |
++-------+----------+------------------+
+|   0   | goal_pos | UniformT3Command |
++-------+----------+------------------+
+<RewardManager> contains 10 active terms.
++---------------------------------------+
+|          Active Reward Terms          |
++-------+----------------------+--------+
+| Index | Name                 | Weight |
++-------+----------------------+--------+
+|   0   | approach             |   0.01 |
+|   1   | lift                 |    1.0 |
+|   2   | goal_progress        |   0.01 |
+|   3   | held                 |    1.0 |
+|   4   | dropped              |  -30.0 |
+|   5   | action_rate_penalty  |   -1.0 |
+|   6   | joint_vel_penalty    | -0.001 |
+|   7   | joint_limits_penalty |   -1.0 |
+|   8   | torque_penalty       |  -0.01 |
+|   9   | work_penalty         |  -0.05 |
++-------+----------------------+--------+
+<TerminationManager> contains 2 active terms.
++-------------------------------+
+|    Active Termination Terms   |
++-------+------------+----------+
+| Index | Name       | Time Out |
++-------+------------+----------+
+|   0   | time_out   |   True   |
+|   1   | obj_fallen |  False   |
++-------+------------+----------+
+[0m
+/home/horde/Project/tactile-genesis/tactile_genesis/.venv/lib/python3.12/site-packages/quadrants/lang/ast/ast_transformers/function_def_transformer.py:715: DeprecationWarning: ast.Str is deprecated and will be removed in Python 3.14; use ast.Constant instead
+  return index == 0 and isinstance(stmt, ast.Expr) and isinstance(stmt.value, (ast.Constant, ast.Str))
+PASS grasp_lift/allegro: 22 actions, observations ['tactile_sensors', 'proprio', 'goal', 'priv_proprio', 'priv_obj_state', 'priv_obj_props', 'priv_shape']
+[38;5;159m[Genesis] [06:22:00] [INFO] 💤 Exiting Genesis and caching compiled kernels...[0m

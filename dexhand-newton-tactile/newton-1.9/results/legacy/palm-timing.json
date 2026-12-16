@@ -1,0 +1,23 @@
+{
+  "module": "PT1",
+  "common_taxels": 102,
+  "pose_seconds": 1.0,
+  "batch": 1,
+  "synchronized_eager_ms": {
+    "native_deformation_status": {
+      "median": 0.1738478895276785,
+      "p10": 0.17147697508335114,
+      "p90": 0.1905481331050396
+    },
+    "finite_detect_depth_switch": {
+      "median": 0.07982994429767132,
+      "p10": 0.07906905375421047,
+      "p90": 0.0871787779033184
+    },
+    "point_depth_switch_force": {
+      "median": 0.03736908547580242,
+      "p10": 0.03625988028943539,
+      "p90": 0.04237005487084389
+    }
+  }
+}

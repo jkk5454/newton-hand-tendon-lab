@@ -35,7 +35,10 @@ def build(args):
         if not self_collision:
             for i in range(len(b.shape_flags)):
                 b.shape_flags[i] &= ~int(newton.ShapeFlags.COLLIDE_SHAPES)
-        cfg = material(kh=args.kh, mu=args.mu, resolution=getattr(args, 'contact_sdf_resolution', None) or 32)
+        full_hand = getattr(args, 'tactile_1_9', False)
+        cfg = material(kh=args.kh, mu=args.mu, resolution=getattr(args, 'contact_sdf_resolution', None) or (64 if full_hand else 32))
+        if full_hand:
+            cfg.margin = 0.0
         pads = []
         if args.contact_geometry=='tacta':
             from tacta_geometry import add_tacta_contacts

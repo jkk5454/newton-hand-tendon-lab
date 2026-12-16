@@ -51,7 +51,19 @@ bash run_official.sh grasp --viz none
 - Isaac Sim：实际运行原始控制 demo，并另外记录其 `apply_action` 目标及物理求解后的关节角度。完整 20 秒包含张开、握拳、捏合、挥腕和张开。输出 `outputs/official/isaacsim.npz`。
 - Isaac Lab：运行原始 `tactile_grasp`，记录 840 步 / 3.5 秒的目标、关节状态、球位置与五组触觉读数。输出 `outputs/official/grasp.npz`。原始代码逐步重写关节状态，并在每步后重新放置动态球，记录器保留这些行为。
 
-RGB-D / ToF 看板和 312 个 taxel 的成像、SDK 接口没有迁移到 Newton。本次重点是关节动作与抓握控制；Newton 的指腹合力也不冒充 Tacta 的逐 taxel 输出。
+### Newton 1.9 全手法向触觉
+
+抓球场景增加 `--tactile-1-9` 选项。该模式从连杆 CAD 获取法线并重建 1.5 mm 皮层，皮层与球体 SDF 最大分辨率为 128 / 64。15 个模块共享动力学接触的几何和材料。逐点输出法向形变与状态，连杆合力单独记录。实验使用 Newton 原生传感器，厂商的 Tacta SDK 和 RGB-D / ToF 成像属于独立功能。
+
+按[实验方案](../dexhand-newton-tactile/newton-1.9/EXPERIMENT.md)准备环境后，从本目录执行。
+
+```bash
+PY19=.runtime/newton-1.9/bin/python
+"$PY19" verify_full_hand_tactile.py --output outputs/tactile-1.9
+"$PY19" demo.py --scene grasp --tactile-1-9 --seconds 3.5 --tag full_hand_1_9_grasp
+```
+
+第一条命令验证 312 点压放和仓库内两段位姿回放。第二条生成 `outputs/full_hand_1_9_grasp.json`，顶层 `taxel_slices` 给出模块的半开编号区间，每帧 `tactile_1_9` 包含 `deformation_m` 与 `status`。统计已解形变时只使用状态恰为 `HIT` 的读数。[全手实验报告](../dexhand-newton-tactile/newton-1.9/README.md) · [交互图解](../dexhand-newton-tactile/newton-1.9/report.html)
 
 ## 从 Shadow Hand 迁移时改变了什么
 

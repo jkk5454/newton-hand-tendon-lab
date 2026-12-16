@@ -1,0 +1,252 @@
+{
+  "newton": "1.9.0rc1",
+  "warp": "1.20.0",
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "pad_resolution": 128,
+  "ball_resolution": 64,
+  "kh_Pa_per_m": 20000000.0,
+  "ball_radius_m": 0.04,
+  "skin_thickness_m": 0.0015,
+  "reference_search_m": 0.0005,
+  "contact_on_off_mm": [
+    0.2,
+    0.1
+  ],
+  "taxel_slices": {
+    "PT1": [
+      0,
+      112
+    ],
+    "TT1": [
+      112,
+      145
+    ],
+    "TT2": [
+      145,
+      157
+    ],
+    "FT1": [
+      157,
+      181
+    ],
+    "FT2": [
+      181,
+      189
+    ],
+    "FT3": [
+      189,
+      197
+    ],
+    "MT1": [
+      197,
+      221
+    ],
+    "MT2": [
+      221,
+      229
+    ],
+    "MT3": [
+      229,
+      237
+    ],
+    "RT1": [
+      237,
+      261
+    ],
+    "RT2": [
+      261,
+      269
+    ],
+    "RT3": [
+      269,
+      277
+    ],
+    "LT1": [
+      277,
+      296
+    ],
+    "LT2": [
+      296,
+      304
+    ],
+    "LT3": [
+      304,
+      312
+    ]
+  },
+  "presses": {
+    "modules": {
+      "PT1": {
+        "taxels": 112,
+        "valid_references": 112,
+        "max_reference_offset_mm": 0.011124838143587112,
+        "passes": 112
+      },
+      "TT1": {
+        "taxels": 33,
+        "valid_references": 33,
+        "max_reference_offset_mm": 0.012566015124320984,
+        "passes": 33
+      },
+      "TT2": {
+        "taxels": 12,
+        "valid_references": 12,
+        "max_reference_offset_mm": 0.020876534283161163,
+        "passes": 12
+      },
+      "FT1": {
+        "taxels": 24,
+        "valid_references": 24,
+        "max_reference_offset_mm": 0.01380628440529108,
+        "passes": 24
+      },
+      "FT2": {
+        "taxels": 8,
+        "valid_references": 8,
+        "max_reference_offset_mm": 0.013685056939721107,
+        "passes": 8
+      },
+      "FT3": {
+        "taxels": 8,
+        "valid_references": 8,
+        "max_reference_offset_mm": 0.01601017266511917,
+        "passes": 8
+      },
+      "MT1": {
+        "taxels": 24,
+        "valid_references": 24,
+        "max_reference_offset_mm": 0.013568413443863392,
+        "passes": 24
+      },
+      "MT2": {
+        "taxels": 8,
+        "valid_references": 8,
+        "max_reference_offset_mm": 0.014489618130028248,
+        "passes": 8
+      },
+      "MT3": {
+        "taxels": 8,
+        "valid_references": 8,
+        "max_reference_offset_mm": 0.015866534784436226,
+        "passes": 8
+      },
+      "RT1": {
+        "taxels": 24,
+        "valid_references": 24,
+        "max_reference_offset_mm": 0.013862836174666882,
+        "passes": 24
+      },
+      "RT2": {
+        "taxels": 8,
+        "valid_references": 8,
+        "max_reference_offset_mm": 0.013633256778120995,
+        "passes": 8
+      },
+      "RT3": {
+        "taxels": 8,
+        "valid_references": 8,
+        "max_reference_offset_mm": 0.01609218493103981,
+        "passes": 8
+      },
+      "LT1": {
+        "taxels": 19,
+        "valid_references": 19,
+        "max_reference_offset_mm": 0.01196280401200056,
+        "passes": 19
+      },
+      "LT2": {
+        "taxels": 8,
+        "valid_references": 8,
+        "max_reference_offset_mm": 0.015075022354722023,
+        "passes": 8
+      },
+      "LT3": {
+        "taxels": 8,
+        "valid_references": 8,
+        "max_reference_offset_mm": 0.01225496269762516,
+        "passes": 8
+      }
+    },
+    "taxels": 312,
+    "passes": 312,
+    "levels_mm": [
+      -0.5,
+      0.4,
+      0.8,
+      -0.5
+    ],
+    "failed_indices_zero_based": [],
+    "resolved_depth_range_mm": [
+      [
+        0.18589793145656586,
+        0.21304060518741608
+      ],
+      [
+        0.38794007897377014,
+        0.4333062171936035
+      ]
+    ]
+  },
+  "replays": {
+    "fingers": {
+      "source_sha256": "8dc0a0f98d1d78a533a5f6039f527cb435bda03d0e221e36860065d58228a71b",
+      "frames": 105,
+      "taxels": 312,
+      "flags": {
+        "HIT": 1105,
+        "NO_REFERENCE": 0,
+        "UNRESOLVED": 0,
+        "GEOMETRIC_MISS": 73,
+        "DEPTH_LIMIT": 0
+      },
+      "NONE": 31582,
+      "peak_active": 11,
+      "peak_resolved_depth_mm": 0.7189727425575256,
+      "ever_active": 11,
+      "modules_with_hit": [
+        "TT1",
+        "FT3",
+        "MT2",
+        "RT1"
+      ],
+      "geometric_miss_indices_zero_based": [
+        240
+      ],
+      "geometric_miss_lower_bound_range_mm": [
+        1.4974333047866821,
+        1.4974333047866821
+      ]
+    },
+    "palm": {
+      "source_sha256": "46efb185c7be91b545419639f90c9f3510c5b03d22355d01d502a3fe0b1b4a73",
+      "frames": 105,
+      "taxels": 312,
+      "flags": {
+        "HIT": 2145,
+        "NO_REFERENCE": 0,
+        "UNRESOLVED": 0,
+        "GEOMETRIC_MISS": 158,
+        "DEPTH_LIMIT": 0
+      },
+      "NONE": 30457,
+      "peak_active": 12,
+      "peak_resolved_depth_mm": 0.6449248194694519,
+      "ever_active": 14,
+      "modules_with_hit": [
+        "PT1",
+        "TT1",
+        "FT1",
+        "MT1",
+        "LT1"
+      ],
+      "geometric_miss_indices_zero_based": [
+        113,
+        119
+      ],
+      "geometric_miss_lower_bound_range_mm": [
+        1.496396541595459,
+        1.5005759000778198
+      ]
+    }
+  }
+}

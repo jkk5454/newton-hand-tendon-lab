@@ -1,0 +1,21 @@
+{
+  "newton_commit": "ff283c1ce2279bbcb2a021974d0fe3867e014c97",
+  "newton": "1.9.0rc1",
+  "warp": "1.20.0",
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "recording_source_newton": "1.8.0",
+  "pressure_gradient_Pa_per_m": {
+    "pad": 20000000.0,
+    "ball": 20000000.0
+  },
+  "gel_thickness_m": 0.0015,
+  "ball_radius_m": 0.04,
+  "input_hashes": {
+    "palm/grasp.npz": "46efb185c7be91b545419639f90c9f3510c5b03d22355d01d502a3fe0b1b4a73",
+    "fingers/grasp.npz": "8dc0a0f98d1d78a533a5f6039f527cb435bda03d0e221e36860065d58228a71b",
+    "aligned-probes/palm.npz": "2981b659aa2c59e461813893cc4acff7ccf10bede8bbf3d297dabbafe696f940",
+    "aligned-probes/fingers.npz": "bd55cd8be39a51da6e6872e1a20c25d1de064e0941064aa6007ad41974d46a4d"
+  },
+  "diagnostics": "status -1 denotes an uninitialized sensor. valid requires an initialized sensor with a reference on every frame. Contact uses HIT alone with 0.20/0.10 mm hysteresis. The split option retries ambiguous modules in smaller subsets.",
+  "timing": "One eager update per synchronized sample, 101 interleaved samples after warmup, GPU-resident pose and sensor outputs, fixed PT1 pose at t=1s. Finite method includes module detection. No rendering, dynamics, graph capture, CPU transfer or hysteresis postprocessing for the native sensor."
+}
