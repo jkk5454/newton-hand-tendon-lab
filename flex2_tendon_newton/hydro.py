@@ -22,13 +22,13 @@ def material(kh=2e7, mu=0.7, resolution=32):
 
 
 class HydroContact:
-    def __init__(self, model, pairs=None):
+    def __init__(self, model, pairs=None, *, rigid_contact_max=16384):
         self.model = model
         # Keep all patch samples to retain distributed friction moments.
         config = HydroelasticSDF.Config(reduce_contacts=False, output_contact_surface=True)
         self.pipeline = newton.CollisionPipeline(model, broad_phase="explicit",
             shape_pairs_filtered=wp.array(pairs, dtype=wp.vec2i) if pairs is not None else None,
-            reduce_contacts=False, rigid_contact_max=16384, max_triangle_pairs=32768,
+            reduce_contacts=False, rigid_contact_max=rigid_contact_max, max_triangle_pairs=32768,
             sdf_hydroelastic_config=config)
         if self.pipeline.hydroelastic_sdf is None:
             raise RuntimeError("HydroelasticSDF has no active shape pairs")

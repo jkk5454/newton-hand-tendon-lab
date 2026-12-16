@@ -67,9 +67,15 @@ class Simulation:
             self.drive=BowdenDrive(self.passive,m.joint_dof_count,self.geometry,
                 radius=args.radius,coupling=args.coupling,compensation=args.compensation=='on',config=args.bowden_config)
         self.hydro=None
+        full_hand = getattr(args, 'tactile_1_9', False)
         if pairs:
             from hydro import HydroContact
-            self.hydro=HydroContact(m,pairs)
+            # The 128-resolution full-hand skins generate denser pressure patches.
+            self.hydro=HydroContact(m, pairs, rigid_contact_max=131072 if full_hand else 16384)
+        self.tactile_1_9 = None
+        if full_hand:
+            from full_hand_tactile import FullHandTactile
+            self.tactile_1_9 = FullHandTactile(m, self.hydro.pipeline, self.pad_labels, pairs)
         self.grasp_control=None
         if self.hydro and args.grasp_controller=='force-stop':
             from grasp_control import GraspController
@@ -151,6 +157,9 @@ class Simulation:
             prefixes=('TT','FT','MT','RT','LT') if self.args.contact_geometry=='tacta' else ('TH','FF','MF','RF','LF')
             row['group_force_N']=[max((row['pad_force_N'][i] for i,n in enumerate(self.pad_labels) if n.startswith(prefix)),default=0.) for prefix in prefixes]
             row['object_position']=poses[self.object_id,:3].tolist()
+        if self.tactile_1_9:
+            depth, status = self.tactile_1_9.read(self.s)
+            row['tactile_1_9'] = {'deformation_m': depth.tolist(), 'status': status.tolist()}
         if self.grasp_control:
             row['grasp_strength']=self.grasp_control.strength.numpy().tolist()
             row['frozen_strength']=self.grasp_control.frozen.numpy().tolist()
@@ -205,6 +214,8 @@ def main():
                    help="Enable rigid self-contact between the hand's imported colliders")
     p.add_argument('--object',choices=('fixed','free'),default='fixed')
     p.add_argument('--contact-geometry',choices=('tacta','tips'),default='tacta')
+    p.add_argument('--tactile-1-9', action='store_true',
+                   help='Use CAD-derived skins and record 312 native Newton 1.9 normal deformation channels')
     p.add_argument('--grasp-controller',choices=('replay','force-stop'),default='replay')
     p.add_argument('--contact-stop-force',type=float,default=.01,
                    help='Newton skin contact threshold in N; not calibrated to the vendor Tacta threshold')
@@ -230,6 +241,8 @@ def main():
     p.add_argument('--rtx-environment',default='studio');p.add_argument('--hide-tendons',action='store_true')
     p.add_argument('--show-contact-surface',action='store_true');p.add_argument('--tag')
     args=p.parse_args()
+    if args.tactile_1_9 and (args.scene != 'grasp' or args.contact_geometry != 'tacta'):
+        p.error('--tactile-1-9 requires --scene grasp --contact-geometry tacta')
     if args.substeps is None:
         args.substeps = 16 if args.wrist_sweep else 32 if args.drive == 'native' and args.scene == 'gestures' else 128
     if args.wrist_sweep and (args.scene != 'gestures' or args.drive not in ('native','none')):
@@ -260,6 +273,7 @@ def main():
         seconds=(4.0 if args.wrist_sweep else sim.reference.duration) if args.seconds is None else args.seconds
         frames=round(seconds*args.fps) if seconds else None
         tag=args.tag or f'{args.reference}_{args.solver}_{args.drive}_{args.compensation}'
+        if not args.tag and args.tactile_1_9:tag += '_tactile_1_9'
         if not args.tag and args.wrist_sweep:tag+='_wrist_sweep'
         if not args.tag and args.grasp_controller=='force-stop':tag+='_force_stop'
         out=ROOT/'outputs';out.mkdir(exist_ok=True)
@@ -314,6 +328,8 @@ def main():
             'direct_joint_count':int(np.count_nonzero(sim.model.joint_target_ke.numpy())),
             'passive_position_stiffness':sim.model.joint_target_ke.numpy()[sim.passive].tolist(),
             'rendering':render_info,'wall_seconds':time.perf_counter()-start,'history':list(history)}
+        if sim.tactile_1_9:
+            result['taxel_slices'] = sim.tactile_1_9.slices
         if sim.drive:result['transmission']=sim.drive.metadata()
         if sim.wrist_drive or args.wrist_sweep:
             result['wrist_routing'] = {'joint_names': ['WR1', 'WR2'], 'sweep': args.wrist_sweep,

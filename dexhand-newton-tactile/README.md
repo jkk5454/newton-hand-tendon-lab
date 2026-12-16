@@ -1,5 +1,13 @@
 # DexHand Newton 全掌触觉沙盒
 
+## Newton 1.9 等压面法
+
+[实验报告](newton-1.9/README.md) · [实验方案与复现命令](newton-1.9/EXPERIMENT.md) · [离线交互报告](newton-1.9/report.html) · [验证数据](newton-1.9/results/validation.json)
+
+新实验在连杆 CAD 重建的 15 个闭合皮层上运行原生 `SensorTactile`。全部 312 个触点通过了逐点压入和释放。复用下方两条抓球轨迹时，测量保留厂商点位和编号，法线取自对应连杆的外侧面。在线抓球通过 [Flex2 的 `--tactile-1-9` 入口](../flex2_tendon_newton/demo.py) 运行。运行前请按实验方案准备独立的 1.9 环境。
+
+## Newton 1.8 触觉沙盒
+
 > 完整对比报告（含 4,096–16,384 手大批量扩展实验与 Tactile Genesis 原文 3×/20× 倍率拆解）：[Markdown 版](NEWTON_TACTILE_REPORT.md) · [离线 HTML 版](NEWTON_TACTILE_REPORT.html)
 
 在 Newton 1.8.0 的 Flex2 腱驱右手上，把厂商给定的 312 个触点随连杆运动，在每个触点读取物体表面距离、压入量、接触开关和三轴力估计。掌面 PT1 有 112 个触点，拇指 45 个，食指、中指和无名指各 40 个，小指 35 个，共 15 个模块。覆盖范围是厂商布置的掌侧皮肤与指节区域。触点索引保留 YAML 模块顺序和各模块的原始行顺序。

@@ -1,13 +1,27 @@
 # Newton Hand Tendon Lab (`feature/newton-tactile`)
 
-基于 NVIDIA Newton 的灵巧手腱驱控制与全掌触觉仿真实验仓库，涵盖 Shadow Hand、Xynova Flex2 腱驱控制、腕指耦合抓取，以及 **`feature/newton-tactile` 分支新增的 Flex2 全掌触觉仿真、跨仿真器对比基准与可视化套件**。
+本仓库用 NVIDIA Newton 模拟 Shadow Hand 和 Xynova Flex2 的腱驱控制、腕指耦合和抓取。触觉实验覆盖 Flex2 右手的 15 个模块、312 个触点，包含掌面 112 点、拇指 45 点、食指至无名指各 40 点、小指 35 点。
 
-## `feature/newton-tactile` 分支新增内容
+## Newton 1.9 等压面法 · Flex2 全手实验
 
-本分支在 `main` 腱驱仿真基础上新增了 `dexhand-newton-tactile/`，在 Newton 的 Flex2 腱驱右手上实现了厂商原始布局的 **15 模块、312 触点**（掌面 PT1 112 点、拇指 45 点、食/中/无名指各 40 点、小指 35 点）GPU/Warp 触觉仿真，并提供完整的跨引擎对照实验与离线可视化工具：
+[实验报告](dexhand-newton-tactile/newton-1.9/README.md) · [实验方案与复现命令](dexhand-newton-tactile/newton-1.9/EXPERIMENT.md) · [交互报告 HTML](dexhand-newton-tactile/newton-1.9/report.html) · [分模块结果](dexhand-newton-tactile/newton-1.9/results/validation.json)
+
+Newton 1.9.0rc1 的 `SensorTactile` 沿触点内法线搜索指垫与物体压力相等的位置，输出法向形变和求解状态。重建连杆 CAD 法线和皮层边缘后，**15 个模块整组初始化成功，312 个触点全部通过逐点压入与释放测试**。两条固定姿态回放共 65,520 条读数，其中 231 条在皮层内未解出等压面，已单独标记为 `GEOMETRIC_MISS`。
+
+掌面贴球第 1.00 秒，PT1 全部 112 个触点中，7 点解出正形变，3 点达到接通条件。下载仓库后用浏览器打开交互报告，可查看同一帧的四种触觉读数和逐点差异。
+
+按实验方案准备独立的 Python 3.12 和 CUDA 环境后，从仓库根目录运行以下命令。
+
+```bash
+PY19=flex2_tendon_newton/.runtime/newton-1.9/bin/python
+"$PY19" flex2_tendon_newton/verify_full_hand_tactile.py --output flex2_tendon_newton/outputs/tactile-1.9
+"$PY19" flex2_tendon_newton/demo.py --scene grasp --tactile-1-9 --seconds 3.5 --tag full_hand_1_9_grasp
+```
+
+## Newton 1.8 几何触觉与跨引擎对照
 
 - **两套 Warp 触觉读数**：
-  - **默认点探针（`SurfaceTaxels`）**：支持解析球面与封闭三角网格，输出触点世界坐标、表面间隙、朝向筛选后的压入深度、带滞回（0.20 / 0.10 mm）的接触开关，以及含法向弹簧阻尼与库仑限幅的局部三轴力估计。
+  - **无虚拟半径、仅计正面穿入（`SurfaceTaxels`）**：支持解析球面与封闭三角网格，输出触点世界坐标、表面间隙、朝向筛选后的压入深度、带滞回（0.20 / 0.10 mm）的接触开关，以及含法向弹簧阻尼与库仑限幅的局部三轴力估计。
   - **有限半径探针（`SphereDepthProbes`）**：按模块最近邻点距中位数的一半设定探针半径（1.31–2.02 mm），在 Warp 中检测球与 1.5 mm 闭合皮肤网格相交并输出深度与接触开关，与 Tactile Genesis 的几何定义对齐。
 - **跨仿真器配对回放与 GPU 基准**：在同一组 Flex2 动力学抓球轨迹（指部抓球、掌面贴球各 105 帧 / 3.5 s）上对比 Newton、Sharpa TacMap（CPD）、Isaac Lab TacSL（SDF 力场）与 Genesis 1.4.1（发行版及 Tactile Genesis 论文源码快照），统计接触 IoU、深度/力场差异以及 1–16,384 手并行的延迟、吞吐和显存增量，并附带对 Tactile Genesis 原文 3×/20× 倍率来源的逐项核对。
 - **离线 3D 交互回放、OVRTX 渲染与实验报告**：仓库内已附带预生成的结果数据、图表、H.264 视频、离线 [HTML 完整报告](dexhand-newton-tactile/NEWTON_TACTILE_REPORT.html) 以及免环境即可在浏览器或 VS Code 打开的 3D 交互回放。
@@ -37,7 +51,8 @@
 ```text
 .
 ├── dexhand-newton-tactile/          # [feature/newton-tactile 新增] Flex2 全掌触觉仿真与对比套件
-│   ├── tactile.py                   # 默认点探针 SurfaceTaxels（Warp 核、球面/网格查询、局部三轴力）
+│   ├── newton-1.9/                  # SensorTactile 实验报告、方案、独立依赖与验证数据
+│   ├── tactile.py                   # 无虚拟半径、仅计正面穿入的 SurfaceTaxels（Warp 核、球面/网格查询、局部三轴力）
 │   ├── sphere_probes.py             # 有限半径探针 SphereDepthProbes（对齐 Tactile Genesis 定义）
 │   ├── run.py                       # 统一 CLI 入口：explore / scan / grasp 录制与校验
 │   ├── explore.py                   # 桌面端滑块交互压头沙盒
@@ -73,6 +88,8 @@
 
 ## 安装与准备模型
 
+以下安装脚本使用根目录固定的 Newton 1.8 环境。等压面实验使用 [Newton 1.9 独立安装步骤](dexhand-newton-tactile/newton-1.9/EXPERIMENT.md)。
+
 验证平台为 Linux x86-64、Python 3.12 和 NVIDIA CUDA GPU。在仓库根目录执行安装脚本，创建 `.venv`、安装固定依赖，并自动下载校验 Shadow Hand 与 Flex2 资产（Flex2 原始发布包约 355 MB，含 312 点触觉布局与派生无 mimic URDF）：
 
 ```bash
@@ -94,7 +111,7 @@ bash scripts/setup.sh
 
 ---
 
-## `feature/newton-tactile` 使用指南
+## Newton 1.8 触觉沙盒使用指南
 
 以下命令默认在 `dexhand-newton-tactile/` 目录下执行，先设定 Python 解释器变量：
 

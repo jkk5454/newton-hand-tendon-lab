@@ -1,0 +1,258 @@
+{
+  "failed_module_count": 12,
+  "whole_module_failures": {
+    "TT1": "Reference projection failed for 6 taxels; the sensor SDF is ambiguous or invalid near those taxels",
+    "FT1": "Reference projection failed for 5 taxels; the sensor SDF is ambiguous or invalid near those taxels",
+    "FT2": "8 of 8 taxels have no undeformed sensor surface within reference_search=0.005 m along their normals; check the taxel frame and normals",
+    "FT3": "8 of 8 taxels have no undeformed sensor surface within reference_search=0.005 m along their normals; check the taxel frame and normals",
+    "MT1": "Reference projection failed for 4 taxels; the sensor SDF is ambiguous or invalid near those taxels",
+    "MT2": "8 of 8 taxels have no undeformed sensor surface within reference_search=0.005 m along their normals; check the taxel frame and normals",
+    "MT3": "8 of 8 taxels have no undeformed sensor surface within reference_search=0.005 m along their normals; check the taxel frame and normals",
+    "RT1": "Reference projection failed for 5 taxels; the sensor SDF is ambiguous or invalid near those taxels",
+    "RT2": "8 of 8 taxels have no undeformed sensor surface within reference_search=0.005 m along their normals; check the taxel frame and normals",
+    "RT3": "8 of 8 taxels have no undeformed sensor surface within reference_search=0.005 m along their normals; check the taxel frame and normals",
+    "LT1": "Reference projection failed for 2 taxels; the sensor SDF is ambiguous or invalid near those taxels",
+    "LT3": "8 of 8 taxels have no undeformed sensor surface within reference_search=0.005 m along their normals; check the taxel frame and normals"
+  },
+  "untested_taxels": [
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    281,
+    282,
+    283,
+    284,
+    285,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311
+  ],
+  "uninitialized_taxel_count": 110,
+  "fingers": {
+    "valid_taxels": 140,
+    "valid_per_module": {
+      "PT1": 102,
+      "TT1": 6,
+      "TT2": 4,
+      "FT1": 5,
+      "FT2": 0,
+      "FT3": 0,
+      "MT1": 8,
+      "MT2": 0,
+      "MT3": 0,
+      "RT1": 5,
+      "RT2": 0,
+      "RT3": 0,
+      "LT1": 8,
+      "LT2": 2,
+      "LT3": 0
+    },
+    "flags": {
+      "HIT": 0,
+      "NO_REFERENCE": 6510,
+      "UNRESOLVED": 1,
+      "GEOMETRIC_MISS": 163,
+      "DEPTH_LIMIT": 0
+    },
+    "hydro": {
+      "peak_active_whole": 0,
+      "peak_active_valid": 0,
+      "peak_mm_whole": 0.0,
+      "peak_mm_valid": 0.0
+    },
+    "point": {
+      "peak_active_whole": 8,
+      "peak_active_valid": 2,
+      "peak_mm_whole": 0.8923560380935669,
+      "peak_mm_valid": 0.7535927295684814
+    },
+    "finite": {
+      "peak_active_whole": 39,
+      "peak_active_valid": 6,
+      "peak_mm_whole": 2.885969877243042,
+      "peak_mm_valid": 2.118861436843872
+    },
+    "iou_hydro_finite_valid": 0.0,
+    "iou_hydro_point_valid": 0.0,
+    "shared_PT1": {
+      "reference_taxels": 102,
+      "channels": {
+        "native": {
+          "peak_active": 0,
+          "peak_mm": 0.0
+        },
+        "point": {
+          "peak_active": 0,
+          "peak_mm": 0.0
+        },
+        "finite": {
+          "peak_active": 0,
+          "peak_mm": 0.0
+        }
+      }
+    }
+  },
+  "palm": {
+    "valid_taxels": 140,
+    "valid_per_module": {
+      "PT1": 102,
+      "TT1": 6,
+      "TT2": 4,
+      "FT1": 5,
+      "FT2": 0,
+      "FT3": 0,
+      "MT1": 8,
+      "MT2": 0,
+      "MT3": 0,
+      "RT1": 5,
+      "RT2": 0,
+      "RT3": 0,
+      "LT1": 8,
+      "LT2": 2,
+      "LT3": 0
+    },
+    "flags": {
+      "HIT": 525,
+      "NO_REFERENCE": 6510,
+      "UNRESOLVED": 0,
+      "GEOMETRIC_MISS": 0,
+      "DEPTH_LIMIT": 0
+    },
+    "hydro": {
+      "peak_active_whole": 1,
+      "peak_active_valid": 1,
+      "peak_mm_whole": 0.22820207476615906,
+      "peak_mm_valid": 0.22820207476615906
+    },
+    "point": {
+      "peak_active_whole": 4,
+      "peak_active_valid": 2,
+      "peak_mm_whole": 0.6513781547546387,
+      "peak_mm_valid": 0.4730634391307831
+    },
+    "finite": {
+      "peak_active_whole": 64,
+      "peak_active_valid": 19,
+      "peak_mm_whole": 2.9152355194091797,
+      "peak_mm_valid": 1.786948800086975
+    },
+    "iou_hydro_finite_valid": 0.05564559697460832,
+    "iou_hydro_point_valid": 0.49047619047619045,
+    "shared_PT1": {
+      "reference_taxels": 102,
+      "channels": {
+        "native": {
+          "peak_active": 1,
+          "peak_mm": 0.22820207476615906
+        },
+        "point": {
+          "peak_active": 2,
+          "peak_mm": 0.4730634391307831
+        },
+        "finite": {
+          "peak_active": 14,
+          "peak_mm": 1.786948800086975
+        }
+      }
+    }
+  }
+}

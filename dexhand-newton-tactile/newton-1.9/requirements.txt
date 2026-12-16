@@ -1,0 +1,12 @@
+# Standalone headless Flex2 experiment, Python 3.12, Linux x86-64
+newton[importers] @ git+https://github.com/newton-physics/newton.git@ff283c1ce2279bbcb2a021974d0fe3867e014c97
+warp-lang==1.20.0
+numpy==2.5.5
+scipy==1.18.1
+trimesh==5.2.1
+rtree==1.4.1
+networkx==3.7
+PyYAML==6.0.3
+resolve-robotics-uri-py==0.7.0
+newton-usd-schemas==0.9.0
+usd-core==26.11

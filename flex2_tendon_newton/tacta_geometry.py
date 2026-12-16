@@ -49,15 +49,25 @@ def skin(points,normals,thickness=.0015):
 def add_tacta_contacts(builder,bodies,args):
     root=DEMO_ASSETS/'tactile'
     mapping=yaml.safe_load((root/'module_binding_template.yaml').read_text())
-    resolution=getattr(args,'contact_sdf_resolution',None) or 64
+    full_hand = getattr(args, 'tactile_1_9', False)
+    resolution=getattr(args,'contact_sdf_resolution',None) or (128 if full_hand else 64)
+    if full_hand:
+        from tactile_skin import load_full_hand_pads
+        full_pads = load_full_hand_pads()
     cfg=material(args.kh,args.mu,resolution=resolution)
     cfg.sdf_max_resolution=None
     cfg.sdf_narrow_band_range=(-.1,.1)
+    if full_hand:
+        cfg.margin = 0.0
     pads=[];body_ids=[];labels=[]
     for name,spec in mapping['right_hand_default_modules'].items():
-        points=np.load(root/spec['points_npy']).astype(float)*mapping['point_scale']
-        normals=np.load(root/spec['normals_npy']).astype(float)
-        vertices,faces=skin(points,normals)
+        if full_hand:
+            pad = full_pads[name]
+            vertices, faces = pad.vertices, pad.faces
+        else:
+            points=np.load(root/spec['points_npy']).astype(float)*mapping['point_scale']
+            normals=np.load(root/spec['normals_npy']).astype(float)
+            vertices,faces=skin(points,normals)
         body=bodies[spec['parent_link']]
         mesh=newton.Mesh(vertices=vertices,indices=faces.flatten())
         mesh.build_sdf(max_resolution=resolution,narrow_band_range=(-.005,.005),margin=.0005,

@@ -1,0 +1,183 @@
+{
+  "module": "PT1",
+  "taxel_index_base": 0,
+  "time_s": 1.0,
+  "frame_zero_based": 29,
+  "resolutions_pad_ball": [
+    64,
+    32
+  ],
+  "on_above_mm": 0.2,
+  "release_at_or_below_mm": 0.1,
+  "recorded_frames": 105,
+  "shared_reference_count": 102,
+  "positive_hydroelastic_HIT_PT1": [
+    6,
+    7,
+    8,
+    13,
+    14
+  ],
+  "readings": {
+    "7": {
+      "native": {
+        "depth_mm": 0.22332594380714,
+        "active": true,
+        "max_depth_mm_through_frame": 0.2282020723214373
+      },
+      "point": {
+        "depth_mm": 0.4639141261577606,
+        "active": true,
+        "max_depth_mm_through_frame": 0.4730634391307831
+      },
+      "finite": {
+        "depth_mm": 1.7777994507923722,
+        "active": true,
+        "max_depth_mm_through_frame": 1.7869487637653947
+      }
+    },
+    "8": {
+      "native": {
+        "depth_mm": 0.18002607976086438,
+        "active": false,
+        "max_depth_mm_through_frame": 0.18431706121191382
+      },
+      "point": {
+        "depth_mm": 0.402987003326416,
+        "active": true,
+        "max_depth_mm_through_frame": 0.41179358959198
+      },
+      "finite": {
+        "depth_mm": 1.7168723279610276,
+        "active": true,
+        "max_depth_mm_through_frame": 1.7256751889362931
+      }
+    }
+  },
+  "active_pt1": {
+    "native": {
+      "all": [
+        7
+      ],
+      "shared": [
+        7
+      ]
+    },
+    "point": {
+      "all": [
+        0,
+        1,
+        7,
+        8
+      ],
+      "shared": [
+        7,
+        8
+      ]
+    },
+    "finite": {
+      "all": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        23,
+        24
+      ],
+      "shared": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        23,
+        24
+      ]
+    }
+  },
+  "pad_sdf_check": {
+    "reference_search_half_width_mm": 5,
+    "equally_spaced_samples_per_normal_after_clipping_to_sdf_domain": 4001,
+    "sign": "positive outside the undeformed pad",
+    "boundary_definition": "top vertex shared by an extruded side triangle",
+    "excluded": {
+      "0": {
+        "min_sampled_sdf_mm": 0.03655388951301575,
+        "top_mesh_boundary": true
+      },
+      "1": {
+        "min_sampled_sdf_mm": 0.0632973462343216,
+        "top_mesh_boundary": true
+      },
+      "2": {
+        "min_sampled_sdf_mm": 0.08974048495292664,
+        "top_mesh_boundary": true
+      },
+      "9": {
+        "min_sampled_sdf_mm": 0.09509367495775223,
+        "top_mesh_boundary": true
+      },
+      "15": {
+        "min_sampled_sdf_mm": 0.010399815626442432,
+        "top_mesh_boundary": false
+      },
+      "20": {
+        "min_sampled_sdf_mm": 0.051979053765535355,
+        "top_mesh_boundary": true
+      },
+      "79": {
+        "min_sampled_sdf_mm": 0.05623358115553856,
+        "top_mesh_boundary": true
+      },
+      "101": {
+        "min_sampled_sdf_mm": 0.2005283534526825,
+        "top_mesh_boundary": true
+      },
+      "102": {
+        "min_sampled_sdf_mm": 0.001277609379030764,
+        "top_mesh_boundary": false
+      },
+      "111": {
+        "min_sampled_sdf_mm": 0.06600397080183029,
+        "top_mesh_boundary": true
+      }
+    },
+    "excluded_at_resolutions_128_64": [
+      0,
+      1,
+      2,
+      9,
+      15,
+      20,
+      79,
+      101,
+      111
+    ]
+  },
+  "files": {
+    "native": "palm-64-32-split.npz",
+    "high_res": "palm-128-64-split.npz",
+    "point": "../../../outputs/comparison/palm/grasp.npz",
+    "finite": "../../../outputs/comparison/aligned-probes/palm.npz"
+  }
+}
