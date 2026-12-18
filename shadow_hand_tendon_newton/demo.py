@@ -376,7 +376,7 @@ class Demo:
                 support_normal_load_N=float(normal_forces.sum()))
             self.last_thumb_sample = record["thumb"]
         if self.bowden:
-            record["bowden"] = {"desired_N": self.bowden.requested.numpy()[0].tolist(),
+            record["bowden"] = {**self.bowden.sample_ports(), "desired_N": self.bowden.requested.numpy()[0].tolist(),
                 "motor_m": self.bowden.motor.numpy()[0].tolist(), "joint_f_Nm": self.control.joint_f.numpy().tolist()}
         return record
 

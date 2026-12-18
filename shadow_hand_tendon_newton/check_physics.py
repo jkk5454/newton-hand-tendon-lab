@@ -53,7 +53,9 @@ def check_bowden():
     # Exact Capstan ratio when all other losses are disabled.
     p = Parameters(slack=0, backlash=0, dahl_force=0)
     drive.actual_gpu.assign(p.array()); drive.memory.zero_(); drive.apply(q, qd, f)
-    expected = (180*.012+.1)*np.exp(-p.mu*p.wrap)
+    ratio = np.exp(-p.mu*p.wrap)
+    expected = 2*(p.stiffness*.012+p.preload)*ratio/(1+ratio)
+    np.testing.assert_allclose(drive.tension_in.numpy()[0,::2], expected/ratio, rtol=1e-5)
     np.testing.assert_allclose(drive.tension.numpy()[0,::2], expected, rtol=1e-5)
     # R(q) matches numerical derivative of cable length at nonzero angles.
     angles = np.array([.6,1.0]*4,dtype=np.float32);q.assign(angles);drive.apply(q,qd,f)

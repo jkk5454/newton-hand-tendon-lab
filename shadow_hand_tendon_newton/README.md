@@ -165,8 +165,8 @@ bash run_contact_bowden.sh --viewer --seconds 0 --cylinder-palm-offset-mm 0 --th
 ```text
 收放线目标 + 实测 q、qd
   → 可选前馈逆补偿（独立估计参数及历史）
-  → 行程饱和 → play 回差 + Dahl 迟滞 → 单向松弛
-  → Capstan 传力损失 → 非负张力 T
+  → 行程限位 → 受载回差 → 双段弹性与松弛
+  → 双向 Capstan 黏着或滑动 → 非负出口张力 T
   → R(q) = -∂L/∂q，τ = R(q)ᵀ T → control.joint_f
 ```
 
@@ -180,14 +180,14 @@ bash run_ovrtx.sh --solver vbd --transmission native --contact hydro --viewer --
 bash run_ovrtx.sh --solver vbd --transmission bowden --bowden-compensation on --viewer --seconds 0
 ```
 
-Capstan 使用拉动方向的 `exp(-mu × wrap_angle(q))` 衰减近似；play 表示回差，Dahl 状态表示有记忆的迟滞。它没有完整建模双向反驱、粘滑转换、电机转子或护套分布形变。`--disable-tendons` 在 Bowden 模式也会禁用传动。
+[双段传动模型](../wrist_tendon_lab/BOWDEN.md)在收线滑动时满足 `Tout/Tin = exp(−μθ)`，在反向滑动时满足 `Tout/Tin = exp(+μθ)`，黏着时允许两者之间的比值。Dahl 摩擦只进入电机侧驱动力。`--disable-tendons` 在 Bowden 模式也会禁用传动。
 
 通过 `--bowden-config bowden_params.json` 分开设置 `actual`（仿真传动）与 `estimate`（补偿估计）。补偿只读取命令、q/qd 和自身估计历史，不读取实际传动的内部迟滞状态。配置项如下：
 
 - `stiffness`：线缆等效刚度 N/m；`damping`：目标张力的速度阻尼 N·s/m。
 - `mu`：护套等效摩擦系数；`wrap`：固定总包角 rad；`wrap_gain`：随关节弯曲增加的包角系数。
 - `slack`：松弛长度 m；`backlash`：play 回差半宽 m。
-- `dahl_force`：迟滞力幅值 N；`dahl_length`：迟滞状态变化的位移尺度 m。
+- `dahl_force`：电机侧摩擦幅值 N；`dahl_length`：迟滞状态变化的位移尺度 m。
 - `preload`：预张力参数 N；`max_force`：输出张力限幅 N；`max_travel`：电机收放线行程限幅 m。
 
 这些参数是实验值，**未经过真实 Shadow Hand / 鲍登线辨识**。当前 Sim-to-Real 成果是可标定的传动和补偿接口；迁移到实物仍需采集电机行程、关节角度及张力数据进行辨识与验证。
@@ -201,11 +201,11 @@ Capstan 使用拉动方向的 `exp(-mu × wrap_angle(q))` 衰减近似；play �
 bash verify_contact_bowden.sh
 ```
 
-`outputs/hydro_bowden/checks_all.json` 记录抗扭、材料刚度缩放、单向松弛、Capstan 比例、R(q) 数值微分、虚功映射、迟滞、环境独立重置和补偿误差的检查。固定关节收放线测试的张力 RMSE：匹配参数时由 0.885 N 降至 0.011 N；加入摩擦、松弛、回差及刚度参数误差后由 1.034 N 降至 0.208 N。这些是模拟传动测试，不是整手轨迹误差或实物成绩。
+`outputs/hydro_bowden/checks_all.json` 记录抗扭、材料刚度缩放、单向松弛、Capstan 比例、R(q) 数值微分、虚功映射、迟滞、环境独立重置和补偿误差的检查。固定关节收放线时，采用双段模型且参数匹配，补偿将出口张力 RMSE 从 0.479 N 降到 0.000001 N 以下。设定摩擦、松弛、回差与刚度误差后由 0.572 N 降到 0.144 N。结果仅用于检查仿真前馈。文中已有抓握、穿透和接触视频记录沿用此前版本。
 
 球 / 平面扭转测试得到 852 个接触面片，法向力 1.365 N，绕法线的阻力矩约 0.00352 N·m；摩擦系数置零后该力矩降至约 3.7e-8 N·m，kh 加倍后法向力约加倍。没有使用单点抗扭项。
 
-本机 RTX PRO 4500 Blackwell 上，**10,000 个环境 / 80,000 条腱的补偿 Kernel** 测得中位耗时约 8.7 μs / 次。计时使用 CUDA Event，不包含碰撞、刚体求解、IK、传输和渲染；不代表一万只手的完整仿真速度。完整接触演示明显慢于实时，视频的 30 fps 是播放帧率。
+本机 RTX PRO 4500 Blackwell 上，**10,000 个环境 / 80,000 条腱的补偿 Kernel** 测得双段模型中位耗时约 10.4 μs / 次。计时使用 CUDA Event，不包含碰撞、刚体求解、IK、传输和渲染；不代表一万只手的完整仿真速度。完整接触演示明显慢于实时，视频的 30 fps 是播放帧率。
 
 本次修正保留了 `outputs/hydro_bowden/validation.json` 与该目录视频中的**旧胶囊代理**历史结果，不能用旧视频判断当前贴合效果；重新执行 `verify_contact_bowden.sh` 会覆盖该目录为新模型结果。独立的修正验证位于 `outputs/surface_alignment/`：
 

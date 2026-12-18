@@ -140,7 +140,7 @@ class Simulation:
         if self.wrist_drive:
             row['wrist_tendons'] = self.wrist_drive.sample(self.model, self.solver, self.s)
         if self.drive:
-            row.update(tension=self.drive.tension.numpy()[0].tolist(),
+            row.update(**self.drive.sample_ports(), tension=self.drive.tension.numpy()[0].tolist(),
                 desired=self.drive.requested.numpy()[0].tolist(),motor=self.drive.motor.numpy()[0].tolist(),
                 coupling_tension=self.drive.coupling_tension.numpy()[0].tolist(),joint_f=self.control.joint_f.numpy()[:23].tolist())
             if not np.isfinite(row['tension']).all():raise RuntimeError('Non-finite tension')

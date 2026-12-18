@@ -6,37 +6,19 @@ a calibrated-parameter model interface, not an identified real Shadow drive.
 """
 from dataclasses import dataclass, asdict
 import json
+from pathlib import Path
+import sys
 import numpy as np
 import warp as wp
 
 
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from wrist_tendon_lab.bowden_model import CableParameters, actuate, sample_ports, span
+
+
 @dataclass
-class Parameters:
-    stiffness: float = 180.0       # N/m
-    mu: float = 0.12
-    wrap: float = 3.14159265       # fixed sheath bends [rad]
-    wrap_gain: float = 0.15
-    slack: float = 0.0005          # m
-    backlash: float = 0.0004       # m, play half-width
-    dahl_force: float = 0.15       # N
-    dahl_length: float = 0.0007    # m
-    preload: float = 0.1          # N
-    max_force: float = 8.0        # N
-    max_travel: float = 0.05      # m
-    damping: float = 0.2          # desired distal impedance [N s/m]
-
-    def array(self):
-        values = np.array(list(asdict(self).values()), dtype=np.float32)
-        if not np.isfinite(values).all() or np.any(values < 0) or min(self.stiffness, self.dahl_length, self.max_force, self.max_travel) <= 0:
-            raise ValueError("Invalid Bowden parameters")
-        return values
-
-
-@wp.func
-def span(q: float, a: float, b: float, r: float):
-    length = wp.sqrt(wp.max(1e-10, a*a+b*b+2.0*a*b*wp.cos(q)+2.0*r*r*(1.0-wp.cos(q))-2.0*r*(a+b)*wp.sin(q)))
-    moment = ((a*b-r*r)*wp.sin(q)+r*(a+b)*wp.cos(q))/length
-    return wp.vec2(length-a-b, moment)
+class Parameters(CableParameters):
+    stiffness: float = 180.0  # N/m
 
 
 @wp.kernel
@@ -44,7 +26,7 @@ def transmission(q: wp.array[float], qd: wp.array[float], indices: wp.array2d[in
                  command: wp.array[float], actual: wp.array[float], estimate: wp.array[float],
                  radius: float, stroke: float, compensate: int, reset: wp.array[int],
                  memory: wp.array3d[float], tension: wp.array2d[float],
-                 requested: wp.array2d[float], motor: wp.array2d[float],
+                 requested: wp.array2d[float], tension_in: wp.array2d[float], motor_effort: wp.array2d[float],
                  routing: wp.array3d[float], joint_f: wp.array[float]):
     env, finger = wp.tid()
     i, j = indices[env, 2*finger], indices[env, 2*finger+1]
@@ -60,44 +42,9 @@ def transmission(q: wp.array[float], qd: wp.array[float], indices: wp.array2d[in
         routing[env, cable, 0] = ra
         routing[env, cable, 1] = rb
         ideal_x = sign*stroke*command[env]
-        desired = wp.clamp(estimate[0]*(ideal_x+dl)+estimate[8]-estimate[11]*(ra*qd[i]+rb*qd[j]), 0.0, estimate[9])
-        requested[env, cable] = desired
-        old_x = float(memory[env, cable, 0])
-        old_y = float(memory[env, cable, 1])
-        z = float(memory[env, cable, 2])
-        z_hat = float(memory[env, cable, 3])
-        y_hat = float(memory[env, cable, 4])
-        if reset[env] != 0:
-            old_x, old_y, z, z_hat = 0.0, 0.0, 0.0, 0.0
-            y_hat = 0.0
-        x = ideal_x
-        if compensate != 0 and desired > 0.0:
-            eta_hat = wp.exp(-estimate[1]*(estimate[2]+estimate[3]*(wp.abs(qa)+wp.abs(qb))))
-            # Feedforward inverse with a prior-state Dahl estimate. Physical
-            # limits and unmatched parameters intentionally leave residual error.
-            x = (desired/eta_hat+estimate[6]*z_hat/estimate[7]-estimate[8])/estimate[0] + estimate[4]-dl
-            direction = wp.sign(x-y_hat)
-            x += direction*estimate[5]
-        x = wp.clamp(x, -actual[10], actual[10])
-        dx = x-old_x
-        direction = wp.sign(dx)
-        z = direction*actual[7] + (z-direction*actual[7])*wp.exp(-wp.abs(dx)/actual[7])
-        z_hat = direction*estimate[7] + (z_hat-direction*estimate[7])*wp.exp(-wp.abs(dx)/estimate[7])
-        y = wp.clamp(old_y, x-actual[5], x+actual[5])
-        y_hat = wp.clamp(y_hat, x-estimate[5], x+estimate[5])
-        elongation = y+dl+actual[8]/actual[0]-actual[4]
-        proximal = float(0)
-        if elongation > 0.0:
-            proximal = wp.max(0.0, actual[0]*elongation-actual[6]*z/actual[7])
-        eta = wp.exp(-actual[1]*(actual[2]+actual[3]*(wp.abs(qa)+wp.abs(qb))))
-        distal = wp.clamp(eta*proximal, 0.0, actual[9])
+        distal = actuate(env, cable, ideal_x, dl, wp.abs(qa)+wp.abs(qb), ra*qd[i]+rb*qd[j],
+                         actual, estimate, compensate, reset[env], memory, requested, tension_in, motor_effort)
         tension[env, cable] = distal
-        motor[env, cable] = x
-        memory[env, cable, 0] = x
-        memory[env, cable, 1] = y
-        memory[env, cable, 2] = z
-        memory[env, cable, 3] = z_hat
-        memory[env, cable, 4] = y_hat
         tau_a += ra*distal
         tau_b += rb*distal
     joint_f[i] = tau_a
@@ -120,15 +67,20 @@ class BowdenDrive:
         self.radius, self.stroke, self.compensation = radius, stroke, compensation
         self.command = wp.zeros(self.worlds)
         self.reset = wp.zeros(self.worlds, dtype=int)
-        self.memory = wp.zeros((self.worlds, 8, 5))
-        self.tension, self.requested, self.motor = [wp.zeros((self.worlds, 8)) for _ in range(3)]
+        self.memory = wp.zeros((self.worlds, 8, 6))
+        self.motor, self.inlet, self.transport = (self.memory[:, :, i] for i in range(3))
+        self.tension, self.requested, self.tension_in, self.motor_effort = [wp.zeros((self.worlds, 8)) for _ in range(4)]
         self.routing = wp.zeros((self.worlds, 8, 2))
 
     def apply(self, q, qd, joint_f):
         wp.launch(transmission, dim=(self.worlds, 4), inputs=[q, qd, self.indices, self.command,
             self.actual_gpu, self.estimate_gpu, self.radius, self.stroke, int(self.compensation),
-            self.reset, self.memory, self.tension, self.requested, self.motor, self.routing, joint_f])
+            self.reset, self.memory, self.tension, self.requested, self.tension_in, self.motor_effort,
+            self.routing, joint_f])
+
+    def sample_ports(self):
+        return sample_ports(self)
 
     def metadata(self):
-        return {"actual": asdict(self.actual), "estimate": asdict(self.estimate),
+        return {"model": "bowden_two_span_v2", "actual": asdict(self.actual), "estimate": asdict(self.estimate),
                 "compensation": bool(self.compensation), "identified_from_hardware": False}

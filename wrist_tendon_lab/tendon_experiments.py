@@ -266,20 +266,20 @@ def bowden_run(hand, kind, cap=3., stop_deg=None, **changes):
         eps = 2e-5
         arm_fd = -(shaft_lengths(qpair+eps, geometry[0], drive.radius) -
                    shaft_lengths(qpair-eps, geometry[0], drive.radius)) / (2*eps)
-        memory = drive.memory.numpy()[0,0]
         p = drive.actual
-        dl = shaft_lengths(qpair, geometry[0], drive.radius).sum()-sum(geometry[0,:2]+geometry[0,1:])
-        elongation = memory[1]+dl+p.preload/p.stiffness-p.slack
-        proximal = max(0., p.stiffness*elongation-p.dahl_force*memory[2]/p.dahl_length) if elongation > 0 else 0.
-        rows.append(dict(t=t, motor_mm=float(memory[0]*1000), travel_play_mm=float(memory[1]*1000),
-            tension_N=tension.tolist(), proximal_N=float(proximal), angles_deg=np.degrees(qpair).tolist(),
+        rows.append(dict(t=t, motor_mm=float(drive.motor.numpy()[0,0]*1000),
+            travel_play_mm=float(drive.inlet.numpy()[0,0]*1000),
+            guide_mm=float(drive.transport.numpy()[0,0]*1000),
+            motor_effort_N=float(drive.motor_effort.numpy()[0,0]),
+            tension_N=tension.tolist(), proximal_N=float(drive.tension_in.numpy()[0,0]),
+            angles_deg=np.degrees(qpair).tolist(),
             arm_mm=(routing*1000).tolist(), tau_mNm=(tau*1000).tolist(),
             tau_bound_mNm=(np.abs(routing).sum(axis=0)*p.max_force*1000).tolist(),
             map_error_mNm=float(np.abs(tau-expected).max()*1000), fd_error_mm=float(np.abs(arm_fd-routing[0]).max()*1000),
             opposing_load_mNm=float(load_k*max(0.,qpair[1])*1000),
             direct_input_Nm=float(np.abs(ctrl.joint_f.numpy()[list(set(range(model.joint_dof_count))-set(dofs))]).max()),
             body_q=None if kind == 'fixture' else s.body_q.numpy().tolist()))
-    return {'frames':rows, 'params':drive.metadata()['actual'], 'stop_deg':stop_deg, 'kind':kind, 'distal_spring_Nm_per_rad':load_k,
+    return {'frames':rows, 'model':drive.metadata()['model'], 'params':drive.metadata()['actual'], 'stop_deg':stop_deg, 'kind':kind, 'distal_spring_Nm_per_rad':load_k,
             'solver':None if kind == 'fixture' else type(solver).__name__}
 
 

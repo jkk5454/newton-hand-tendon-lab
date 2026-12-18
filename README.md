@@ -5,6 +5,7 @@
 - [Shadow Hand](shadow_hand_tendon_newton/README.md)包含开合、圆柱抓取、接触检查与 USD 导出。
 - [Xynova Flex2](flex2_tendon_newton/README.md)包含官方手势复现、腱驱迁移、球体抓取、触觉接触皮层与对照录制。
 - [腕指耦合实验](wrist_tendon_lab/README.md)包含共享腱路、自碰撞接入、几何扫描和验证脚本。
+- [双向腱绳传动与标定复核](wrist_tendon_lab/BOWDEN.md)说明锁指收放线、双端张力、换向黏着、能量检查及新旧数据兼容性。
 
 ## 安装与准备模型
 

@@ -176,10 +176,10 @@ class Film:
         if stage=='bowden':
             info=self.report[stage]
             self.g.text(d,(855,154),'包角与摩擦改变远端可用拉力',25,INK,True)
-            self.g.text(d,(855,216),f"轻摩擦 / 大包角高摩擦 · 张力传递 {info['stats'][0]['value']}% → {info['stats'][3]['value']}%",22,GOLD,True)
+            self.g.text(d,(855,216),f"轻摩擦 / 大包角高摩擦 · 收线滑动 {info['stats'][0]['value']}% → {info['stats'][3]['value']}%",22,GOLD,True)
             self.g.text(d,(855,269),'保持指节角固定，追踪同一行程的收线与放线。',19,MUTED)
             self.curve(d,info['charts'][1])
-            caption='Bowden 工况用于比较自定义 Warp 传动模型。摩擦和回差参数为放大工况。'
+            caption='两端张力比只在滑动时达到边界。换向后先黏着，反向滑动时出口张力更大。'
         else:
             a=self.report[stage]['index']
             self.g.text(d,(855,154),'按关节名称及控制类型写入',25,INK,True)

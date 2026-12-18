@@ -48,6 +48,8 @@ def slack(native):
 
 
 def adaptation(loaded,bowden):
+    if any(c.get('model') != 'bowden_two_span_v2' for c in (loaded['load_low'], loaded['load_high'], bowden['free_3'])):
+        raise ValueError('Regenerate bowden and loaded data with tendon_experiments.py')
     free = bowden['free_3']['frames']
     stop = bowden['stop_3']['frames']
     low = loaded['load_low']['frames']
@@ -78,36 +80,48 @@ def adaptation(loaded,bowden):
                 line('DIP 弹簧负载幅值 · 3 N 档',high,'opposing_load_mNm'))])
 
 
-def gap_at_equal_motion(rows):
-    t,x,z = [y(rows,s) for s in ('t','motor_mm','tension_N')]
-    z=z[:,0]
-    u = t<1.4
-    v = t>1.75
-    keys = np.linspace(x.min(),x.max(),300)
-    return float(np.max(np.abs(np.interp(keys,x[u],z[u]) - np.interp(keys,x[v][::-1],z[v][::-1]))))
-
-
 def bowden_study(d):
     cases = [('base','μ=.035, θ=1.5'), ('high_mu','μ=.55, θ=1.5'),
              ('high_wrap','μ=.035, θ=6'), ('high_bend','μ=.55, θ=6')]
     vals = []
     for case, name in cases:
         v = d[case]
-        proximal = y(v['frames'],'proximal_N')
-        distal = y(v['frames'],'tension_N')[:,0]
-        p = v['params']
-        keep = proximal>.1
-        measured = np.median(distal[keep]/proximal[keep])
-        capstan = np.exp(-p['mu']*p['wrap'])
-        assert abs(measured-capstan)<1e-4
-        vals.append(stat(name, round(measured*100,2),'%'))
-    p = [(n, d[k]['frames']) for k,n in (('base','基线'),('play','回差半宽 4.5 mm'),('dahl','Dahl 力 1.1 N'))]
-    return dict(stats=vals+[stat('回差工况同程最大张力差',round(gap_at_equal_motion(p[1][1]),2),'N'),
-                           stat('Dahl 工况同程最大张力差',round(gap_at_equal_motion(p[2][1]),2),'N')],
-        charts=[graph('各包角和摩擦条件的远端张力','仿真时间 (s)','远端张力 (N)',
-                *(line(n,d[k]['frames'],'tension_N',0) for k,n in cases)),
-                graph('收线—放线方向反转时的力–位移迟滞','电机行程 (mm)','远端张力 (N)',
-                *(line(n,rows,'tension_N',0,x='motor_mm') for n,rows in p))])
+        if v.get('model') != 'bowden_two_span_v2':
+            raise ValueError('Regenerate bowden and loaded data with tendon_experiments.py')
+        rows, p = v['frames'], v['params']
+        proximal = y(rows,'proximal_N')
+        distal = y(rows,'tension_N')[:,0]
+        x = y(rows,'travel_play_mm')
+        ds = np.diff(y(rows,'guide_mm'), prepend=rows[0]['guide_mm'])
+        r = np.exp(-p['mu']*p['wrap'])  # fixed posture, wrap_gain = 0
+        assert np.min(distal-r*proximal) >= -2e-5 and np.min(proximal-r*distal) >= -2e-5
+        loaded = (proximal>.001) & (distal>.001)
+        pull, release = loaded & (ds>1e-6), loaded & (ds < -1e-6)
+        assert pull.any() and release.any(), case
+        forward = distal[pull]/proximal[pull]
+        reverse = distal[release]/proximal[release]
+        np.testing.assert_allclose(forward, r, rtol=2e-4)
+        np.testing.assert_allclose(reverse, 1/r, rtol=2e-4)
+        assert max(proximal[0],proximal[-1],distal[0],distal[-1]) < 1e-5
+        work = np.sum(.5*(proximal[:-1]+proximal[1:])*np.diff(x))
+        assert work > 0, (case, work)
+        vals.append(stat('收线滑动 · '+name, round(np.median(forward)*100,2),'%'))
+        if case == 'high_mu':
+            example = rows
+            extra = [stat('反向滑动 · μ=.55, θ=1.5',round(np.median(reverse)*100,2),'%'),
+                     stat('入口循环功 · μ=.55, θ=1.5',round(work,2),'mJ')]
+    return dict(stats=vals+extra, charts=[
+        graph('各包角和摩擦条件的远端张力','仿真时间 (s)','远端张力 (N)',
+              *(line(n,d[k]['frames'],'tension_N',0) for k,n in cases)),
+        graph('收放线双端张力 · μ=.55, θ=1.5','入口行程 (mm)','张力 (N)',
+              line('入口',example,'proximal_N',x='travel_play_mm'),
+              line('出口',example,'tension_N',0,x='travel_play_mm')),
+        graph('回差对起拉行程的影响','电机行程 (mm)','入口行程 (mm)',
+              *(line(n,d[k]['frames'],'travel_play_mm',x='motor_mm')
+                for k,n in [('base','半宽 0.15 mm'),('play','半宽 4.5 mm')])),
+        graph('Dahl 摩擦对电机驱动力的影响','电机行程 (mm)','驱动力 (N)',
+              *(line(n,d[k]['frames'],'motor_effort_N',x='motor_mm')
+                for k,n in [('base','无电机摩擦'),('dahl','Dahl 力 1.1 N')]))])
 
 
 def interface(a):

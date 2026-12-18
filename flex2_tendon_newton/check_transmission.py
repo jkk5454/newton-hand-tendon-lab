@@ -2,9 +2,10 @@
 import json
 import numpy as np
 import warp as wp
-from common import ROOT
+from pathlib import Path
 from transmission import BowdenDrive
 
+ROOT=Path(__file__).resolve().parent
 wp.config.kernel_cache_dir=str(ROOT/'.runtime/warp_cache')
 wp.config.enable_backward=False
 GEOMETRY=np.array([[.016502088,.0135,.015]]*3+[[.01561042,.012500007,.020]],np.float32)
@@ -37,6 +38,10 @@ def main():
         two=BowdenDrive(np.arange(16).reshape(2,8),16,GEOMETRY,compensation=True)
         q2=wp.zeros(16);v2=wp.zeros(16);f2=wp.zeros(16);targets=wp.full(16,.5)
         two.apply(q2,v2,targets,f2);before=two.memory.numpy().copy()
+        # A held, equilibrated drive should not drift. Move only the neighbor.
+        two.apply(q2,v2,targets,f2)
+        np.testing.assert_allclose(two.memory.numpy(),before,atol=1e-7)
+        targets.assign(np.array([.5]*8+[.8]*8,np.float32))
         two.reset.assign([1,0]);two.apply(q2,v2,targets,f2)
         np.testing.assert_allclose(two.memory.numpy()[0],before[0],atol=1e-7)
         assert not np.array_equal(two.memory.numpy()[1],before[1]),'Neighbor history should advance normally'
@@ -56,6 +61,7 @@ def main():
             'benchmark':{'environments':worlds,'driven_bowden_cables':worlds*8,'passive_coupling_cables':worlds*8,
                 'median_kernel_ms':float(np.median(samples)),'samples_ms':samples,
                 'device':wp.get_device().name,'scope':'transmission kernel only, excludes full physics and rendering'},'pass':True}
+        (ROOT/'outputs').mkdir(exist_ok=True)
         (ROOT/'outputs/transmission_check.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))
 
 
